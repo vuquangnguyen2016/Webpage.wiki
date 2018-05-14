@@ -1,1 +1,57 @@
 ## VU QUANG NGUYEN
+<!-- VU QUANG NGUYEN -->
+<!--Brand Name and Images -->
+
+
+![logo_bm_vi](https://user-images.githubusercontent.com/36990033/40000248-8e99522a-57b5-11e8-851f-d37785841b2e.png)
+![logo-khtn](https://user-images.githubusercontent.com/36990033/40000249-8ecf475e-57b5-11e8-8056-087976ea1bca.png)
+![12039641_1673175359565269_2650281145995703616_n](https://user-images.githubusercontent.com/36990033/40000250-8f040a8e-57b5-11e8-963f-793794fc5d2f.jpg)
+![vu quang nguyen](https://user-images.githubusercontent.com/36990033/40000251-8f409fb2-57b5-11e8-873a-8175a616d314.png)
+![brand_name_vqn_16 04 2018](https://user-images.githubusercontent.com/36990033/40000252-8f791dce-57b5-11e8-99e0-1de2a043f91f.png)
+![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40000253-8ff4256e-57b5-11e8-9e76-998258cb7eb0.jpg)
+![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40000325-bd8ac924-57b5-11e8-92ee-7037b122f243.jpg)
+<!--The End-->
+
+
+<!-- KI THUAT HAT NHAN-->
+
+![20180419_080412](https://user-images.githubusercontent.com/36990033/40000365-d9168714-57b5-11e8-8f98-0116f9cba4ee.jpg)
+![20180419_080416](https://user-images.githubusercontent.com/36990033/40000366-d94c98f4-57b5-11e8-9dee-aea9ff47c8c8.jpg)
+![20180419_192318](https://user-images.githubusercontent.com/36990033/40000367-d980690e-57b5-11e8-8f0d-e2d9f2f7d059.jpg)
+![20180419_150246](https://user-images.githubusercontent.com/36990033/40000368-d9b26cc4-57b5-11e8-9bce-d8403431e7dc.jpg)
+![20180419_115021](https://user-images.githubusercontent.com/36990033/40000369-d9e6ce38-57b5-11e8-8445-4a8e7c02c87d.jpg)
+![20180502_152457](https://user-images.githubusercontent.com/36990033/40000371-da76b8d6-57b5-11e8-8efc-dadbb1ab548c.jpg)
+![20180504_143312](https://user-images.githubusercontent.com/36990033/40000372-dab2b390-57b5-11e8-97f0-de9b9e1b1b9a.jpg)
+![20180504_143053](https://user-images.githubusercontent.com/36990033/40000373-daee9ebe-57b5-11e8-898f-cf1df4fb88e6.jpg)
+![20180511_141044](https://user-images.githubusercontent.com/36990033/40000374-db20ac9c-57b5-11e8-8044-b54e5d7e1f31.jpg)
+![20180511_141049](https://user-images.githubusercontent.com/36990033/40000376-db57abf2-57b5-11e8-9009-f72965244db6.jpg)
+![20180511_141101](https://user-images.githubusercontent.com/36990033/40000377-db8cf154-57b5-11e8-986b-0c961a089f62.jpg)
+![b2](https://user-images.githubusercontent.com/36990033/40000378-dbc8b16c-57b5-11e8-9d7b-561e3f7ea2ad.png)
+
+<!--LA THANH TRUC-->
+![vlhn15-1513212-lathanhtruc](https://user-images.githubusercontent.com/36990033/40000379-dbfdd5fe-57b5-11e8-8840-ba0c554e27ef.jpg)
+![20180419_115027](https://user-images.githubusercontent.com/36990033/40000380-dc3030da-57b5-11e8-96d3-a890cfccf401.jpg)
+![20180420_181405](https://user-images.githubusercontent.com/36990033/40000381-dc695a40-57b5-11e8-9ae9-16fbe36079fa.jpg)
+![20180419_184242](https://user-images.githubusercontent.com/36990033/40000382-dc9b4f1e-57b5-11e8-879d-5e68aa96e9ef.jpg)
+![20180419_112510](https://user-images.githubusercontent.com/36990033/40000383-dcdf0858-57b5-11e8-8681-24043640b02e.jpg)
+![20180421_074324](https://user-images.githubusercontent.com/36990033/40000384-dd1629be-57b5-11e8-9d86-dbb4464100fc.jpg)
+
+<--PHAM THI NGOC HIEU va VO HOA PHUONG-->
+![26167925_1980243102249337_8285233048944631356_n](https://user-images.githubusercontent.com/36990033/40000672-9d596736-57b6-11e8-939b-008b9de8c5c1.jpg)
+![21430060_1931138327159815_2216595652081512841_n](https://user-images.githubusercontent.com/36990033/40000673-9d8d0c1c-57b6-11e8-9cf6-529369de1251.jpg)
+![13043306_1705642293042754_38360892795559227_n](https://user-images.githubusercontent.com/36990033/40000676-9ddc6a78-57b6-11e8-967a-e1666797cfdc.jpg)
+![13327409_542839979257809_3391645732978045660_n](https://user-images.githubusercontent.com/36990033/40000677-9e182e50-57b6-11e8-96fb-5cd23513083d.jpg)
+![23215493_785049211703550_7208110624548223889_o](https://user-images.githubusercontent.com/36990033/40000678-9e98e61c-57b6-11e8-9bde-325192bb1659.jpg)
+![23316348_318855311856629_1751768324362754839_n](https://user-images.githubusercontent.com/36990033/40000681-9eccf588-57b6-11e8-9e15-af754e9e907a.jpg)
+![18057759_734584390055090_5150337501317913225_n](https://user-images.githubusercontent.com/36990033/40000682-9f19f5ea-57b6-11e8-8128-ec3ae5abee0c.jpg)
+![27857800_2001774280096219_2573781426529684434_n](https://user-images.githubusercontent.com/36990033/40000683-9f4d3676-57b6-11e8-9848-7ae49ec58bbd.jpg)
+![12115698_1941713829386063_8341365970969689547_n](https://user-images.githubusercontent.com/36990033/40000684-9f7f65d8-57b6-11e8-8811-c15a92d4fe6d.jpg)
+![29542514_940715162787015_5966241981306119091_n](https://user-images.githubusercontent.com/36990033/40000686-9fb4ff04-57b6-11e8-8980-f8d730c2d596.jpg)
+![20156049_907632522761946_8820313652688866916_n](https://user-images.githubusercontent.com/36990033/40000687-9fed5f7a-57b6-11e8-94d7-c2265f40713f.jpg)
+![27331924_913810308810834_4047158897080630965_n](https://user-images.githubusercontent.com/36990033/40000688-a0264772-57b6-11e8-8915-c707391bd1e8.jpg)
+
+
+
+
+
+
