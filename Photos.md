@@ -1,5 +1,5 @@
 # VU QUANG NGUYEN
-<!--LA THANH TRUC-1513212->
+<!--LA THANH TRUC-1513212-->
 ![la thanh truc](https://user-images.githubusercontent.com/36990033/40186552-9648e762-5a1f-11e8-9459-4cdfc1940de9.JPG)
 
 <!-- VU QUANG NGUYEN -->
