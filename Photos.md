@@ -1,6 +1,5 @@
 # VU QUANG NGUYEN
-<!--LA THANH TRUC-1513212-->
-![la thanh truc](https://user-images.githubusercontent.com/36990033/40186552-9648e762-5a1f-11e8-9459-4cdfc1940de9.JPG)
+
 
 <!-- VU QUANG NGUYEN -->
 <!--Brand Name and Images -->
@@ -53,7 +52,8 @@
 ![20156049_907632522761946_8820313652688866916_n](https://user-images.githubusercontent.com/36990033/40000687-9fed5f7a-57b6-11e8-94d7-c2265f40713f.jpg)
 ![27331924_913810308810834_4047158897080630965_n](https://user-images.githubusercontent.com/36990033/40000688-a0264772-57b6-11e8-8915-c707391bd1e8.jpg)
 
-
+<!--LA THANH TRUC-1513212-->
+![la thanh truc](https://user-images.githubusercontent.com/36990033/40186552-9648e762-5a1f-11e8-9459-4cdfc1940de9.JPG)
 
 
 
