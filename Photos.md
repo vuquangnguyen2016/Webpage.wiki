@@ -11,7 +11,7 @@
 ![vu quang nguyen](https://user-images.githubusercontent.com/36990033/40000251-8f409fb2-57b5-11e8-873a-8175a616d314.png)
 ![brand_name_vqn_16 04 2018](https://user-images.githubusercontent.com/36990033/40000252-8f791dce-57b5-11e8-99e0-1de2a043f91f.png)
 ![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40000253-8ff4256e-57b5-11e8-9e76-998258cb7eb0.jpg)
-![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40000325-bd8ac924-57b5-11e8-92ee-7037b122f243.jpg)
+
 <!--The End-->
 
 
