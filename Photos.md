@@ -57,4 +57,25 @@
 
 
 
+<!--La Thanh Truc - 18.05.2018 -->
 
+
+![20180515_113214](https://user-images.githubusercontent.com/36990033/40237740-8423f362-5adb-11e8-8262-df07063d6ca1.jpg)
+![20180515_113222](https://user-images.githubusercontent.com/36990033/40237741-845ce6cc-5adb-11e8-962e-d95e8f4cc908.jpg)
+![20180517_124617](https://user-images.githubusercontent.com/36990033/40237743-849b9520-5adb-11e8-8a6b-3503657f6f02.jpg)
+![20180518_101041](https://user-images.githubusercontent.com/36990033/40237744-84d0cc2c-5adb-11e8-8d0a-528df9db1452.jpg)
+![20180518_101048](https://user-images.githubusercontent.com/36990033/40237746-8503aa02-5adb-11e8-80a2-62cbdeb5ccc0.jpg)
+![20180518_101115](https://user-images.githubusercontent.com/36990033/40237748-8539838e-5adb-11e8-8e20-f67628ff4f52.jpg)
+![20180518_101408](https://user-images.githubusercontent.com/36990033/40237749-8571dca2-5adb-11e8-8806-d1eaefc99bf8.jpg)
+![20180518_101412](https://user-images.githubusercontent.com/36990033/40237750-85a80df4-5adb-11e8-9891-6aa660a22338.jpg)
+![20180518_101423](https://user-images.githubusercontent.com/36990033/40237752-85e63b42-5adb-11e8-96bd-e33d52a129fe.jpg)
+![20180518_102835](https://user-images.githubusercontent.com/36990033/40237753-86182ecc-5adb-11e8-946a-e91ccde4e34a.jpg)
+![20180518_103544](https://user-images.githubusercontent.com/36990033/40237754-8651b552-5adb-11e8-8d92-5d4a4d6cc500.jpg)
+![20180518_103801](https://user-images.githubusercontent.com/36990033/40237755-8683c31c-5adb-11e8-9b30-5d6c0296b9bb.jpg)
+![20180518_103812](https://user-images.githubusercontent.com/36990033/40237756-86b84128-5adb-11e8-993c-c3920303c155.jpg)
+![20180518_104009](https://user-images.githubusercontent.com/36990033/40237757-86ee1a64-5adb-11e8-83f0-bc762cd17bf9.jpg)
+![20180518_105315](https://user-images.githubusercontent.com/36990033/40237759-87232ab0-5adb-11e8-8a18-c9fccf4597c2.jpg)
+![20180518_135627](https://user-images.githubusercontent.com/36990033/40237760-87563cc0-5adb-11e8-9d6e-b5b179e31a65.jpg)
+
+
+<!--The End-->
