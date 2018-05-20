@@ -1,4 +1,4 @@
-###Tai lieu học kì 6 
+## Tai lieu học kì 6 
 [GoogleDrive-HOC KI 6 - 2018](https://drive.google.com/open?id=16kBJ-Ka8JUt1-RFpNXwYrPoCtf6El2Dy)
 1. **A2--Phân tích số liệu hạt nhân**: [Link download](https://drive.google.com/open?id=1X-lysr9C6_zR7daUjW4umSrpbwh3KaRh)
 2. **A3 - An toàn phóng xạ**: [Link download](https://drive.google.com/open?id=1THvlic4PeibNCiSAu4yAB3XBy3u-mSTY)
