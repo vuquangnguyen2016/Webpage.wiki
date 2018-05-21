@@ -4,6 +4,16 @@
 |_TRUNG TAM_| _Direction_ |
 |:---: |:---:|
 |La Thanh Truc | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#la-thanh-truc---1513212)|
+## VU QUANG NGUYEN  - 1523030
+![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40307517-09827df0-5d2d-11e8-818c-42934c097ccc.jpg)
+![brand_name_vqn_16 04 2018](https://user-images.githubusercontent.com/36990033/40307518-09b5fd06-5d2d-11e8-86fe-4a38fedbcd62.png)
+![logo_bm_vi](https://user-images.githubusercontent.com/36990033/40307519-09eae408-5d2d-11e8-9563-30e583eff9d8.png)
+![logo-khtn](https://user-images.githubusercontent.com/36990033/40307520-0a1c4dea-5d2d-11e8-988c-4a411f58b579.png)
+![untitled-1](https://user-images.githubusercontent.com/36990033/40307521-0a4ce5ea-5d2d-11e8-945e-b0c64794d321.png)
+
+
+
+
 
 ## LA THANH TRUC - 1513212
 ![40000378-dbc8b16c-57b5-11e8-9d7b-561e3f7ea2ad](https://user-images.githubusercontent.com/36990033/40307099-6fc56002-5d2b-11e8-9153-0229aa4f98b2.png)
