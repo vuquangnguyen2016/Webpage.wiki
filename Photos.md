@@ -4,7 +4,7 @@
 <!-- VU QUANG NGUYEN -->
 <!--Brand Name and Images -->
 
-
+### Bo Mon VLHN - KTHN (2015 - 2019)
 ![logo_bm_vi](https://user-images.githubusercontent.com/36990033/40000248-8e99522a-57b5-11e8-851f-d37785841b2e.png)
 ![logo-khtn](https://user-images.githubusercontent.com/36990033/40000249-8ecf475e-57b5-11e8-8056-087976ea1bca.png)
 ![12039641_1673175359565269_2650281145995703616_n](https://user-images.githubusercontent.com/36990033/40000250-8f040a8e-57b5-11e8-963f-793794fc5d2f.jpg)
@@ -14,7 +14,7 @@
 
 <!--The End-->
 
-
+#### KI THUAT HAT NHAN
 <!-- KI THUAT HAT NHAN-->
 
 ![20180419_080412](https://user-images.githubusercontent.com/36990033/40000365-d9168714-57b5-11e8-8f98-0116f9cba4ee.jpg)
@@ -56,7 +56,7 @@
 ![la thanh truc](https://user-images.githubusercontent.com/36990033/40186552-9648e762-5a1f-11e8-9459-4cdfc1940de9.JPG)
 
 
-
+## La Thanh Truc - 18.05.2018
 <!--La Thanh Truc - 18.05.2018 -->
 
 
