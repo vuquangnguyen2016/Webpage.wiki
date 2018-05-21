@@ -3,6 +3,7 @@
 
 |_TRUNG TAM_| _Direction_ |
 |:---: |:---:|
+|HINH ANH NAM 2017|[LINK](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#hinh-anh-cua-nam-2017)|
 |TU THIEN TRA VINH|[link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#tra-vinh---tu-thien)|
 |THUC HANH | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#thuc-hanh-chuyen-de)|
 |La Thanh Truc | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#la-thanh-truc---1513212)|
