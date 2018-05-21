@@ -1,6 +1,10 @@
 ### VU QUANG NGUYEN 2018
 ## TRUNG TAM DU LIEU  - HINH ANH
 
+|_TRUNG TAM_| _Direction_ |
+|:---: |:---:|
+|La Thanh Truc | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#la-thanh-truc---1513212)|
+
 ## LA THANH TRUC - 1513212
 ![40000378-dbc8b16c-57b5-11e8-9d7b-561e3f7ea2ad](https://user-images.githubusercontent.com/36990033/40307099-6fc56002-5d2b-11e8-9153-0229aa4f98b2.png)
 ![40000379-dbfdd5fe-57b5-11e8-8840-ba0c554e27ef](https://user-images.githubusercontent.com/36990033/40307100-7002db62-5d2b-11e8-8763-9b2c0375efb5.jpg)
