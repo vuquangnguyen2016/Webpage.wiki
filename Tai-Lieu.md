@@ -7,3 +7,4 @@
 5. **A6 - Công nghệ bức xạ**: [Link download](https://drive.google.com/open?id=1oAtC1fJHHkxckJdN_uQVhplbo7rokuNz)
 6. **A7 - THỰC TẬP CHUYÊN ĐỀ 1**: [Link download](https://drive.google.com/open?id=1tfl_cbyrac0QUtIneGzhJTgqmXQDXCA1)
 7. **A8 - Đề thi** [Link download](https://drive.google.com/open?id=122Tk6NITkSuh81juPFMgO6S8ko0xGVmC)
+8. **Latex [Link](https://drive.google.com/open?id=1rpQzDkBnN3boB3MILyr0jkwlYO92v6Da)
