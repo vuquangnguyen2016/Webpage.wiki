@@ -3,7 +3,7 @@
 
 |_TRUNG TAM_| _Direction_ |
 |:---: |:---:|
-|TU THIEN TRA VINH|[link]()|
+|TU THIEN TRA VINH|[link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#tra-vinh---tu-thien)|
 |THUC HANH | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#thuc-hanh-chuyen-de)|
 |La Thanh Truc | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#la-thanh-truc---1513212)|
 |Vu Quang Nguyen | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#vu-quang-nguyen----1523030)|
