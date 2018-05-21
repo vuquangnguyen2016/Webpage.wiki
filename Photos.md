@@ -101,8 +101,7 @@
 ## CUOI KI CONG NGHE BUC XA 19.05.2018- QUA VUI
 ![20180519_093512](https://user-images.githubusercontent.com/36990033/40306293-438fd2c2-5d28-11e8-8e92-ac6319db473a.jpg)
 ![20180519_093517](https://user-images.githubusercontent.com/36990033/40306294-43bf3cce-5d28-11e8-9975-03052101b3ec.jpg)
-i
-![20180519_102951](https://user-images.githubusercontent.com/36990033/40306295-43edf32a-5d28-11e8-876e-525f59cceed4.jpg)m
+![20180519_102951](https://user-images.githubusercontent.com/36990033/40306295-43edf32a-5d28-11e8-876e-525f59cceed4.jpg)
 ![20180519_102955](https://user-images.githubusercontent.com/36990033/40306297-441c7d26-5d28-11e8-831c-26b24297b335.jpg)
 ![20180519_104041](https://user-images.githubusercontent.com/36990033/40306298-444c7ca6-5d28-11e8-9819-e5a3516a7b7e.jpg)
 ![20180519_110056](https://user-images.githubusercontent.com/36990033/40306a299-4481906c-5d28-11e8-946d-14cd6011923c.jpg)
