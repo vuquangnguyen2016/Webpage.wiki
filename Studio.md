@@ -15,7 +15,7 @@
 ![logo_bm_vi](https://user-images.githubusercontent.com/36990033/40307519-09eae408-5d2d-11e8-9563-30e583eff9d8.png)
 ![logo-khtn](https://user-images.githubusercontent.com/36990033/40307520-0a1c4dea-5d2d-11e8-988c-4a411f58b579.png)
 ![untitled-1](https://user-images.githubusercontent.com/36990033/40307521-0a4ce5ea-5d2d-11e8-945e-b0c64794d321.png)
-
+![signature](https://user-images.githubusercontent.com/36990033/40543739-ecbbeb68-604f-11e8-9375-5a3eda4c41bd.jpg)
 ## TRA VINH - TU THIEN
 ![20180519_175350](https://user-images.githubusercontent.com/36990033/40308106-4ff949e2-5d2f-11e8-8f69-f373482e3580.jpg)
 ![20180519_191121](https://user-images.githubusercontent.com/36990033/40308107-50302c78-5d2f-11e8-94f1-52b6064f7713.jpg)
