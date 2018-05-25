@@ -1,5 +1,32 @@
 ### Vu Quang Nguyen 
 #### 01208611883 - Ki Thuat Hat Nhan
+---------------------------------------------------------------------
+COMMING UP.
+---------------------------------------------------------------------
+##  LICH THI CUOI KI
+ROOM|DATE | HOUR | SUBJECT|
+|:--:|:--:|:--:|:--:|
+|--|26.05.2018|--|PPT {THUC HANH}|
+|I89|29.05.2018|12.30|Seminar UD KTHN MT|
+|<!--ROOM-->|16.06.2018|15.40|CO SO VAT LY TRONG XA TRI|
+|<!--ROOM-->|--|--|XU LI VA PHAN TICH SO LIEU THUC NGHIEM HAT NHAN|
+|<!--ROOM-->|--|--|UNG DUNG TIN HOC TRONG VLHN|
+|<!--ROOM-->|15.06.2018|09.00|AN TOAN BUC XA VA LIEU LUONG|
+|<!--ROOM-->|16.06.2018|13.30|VAT LY NEUTRON VA LO PHAN UNG|
+|<!--ROOM-->|16.06.2018|15.40|CO SO VAT LY TRONG XA TRI|
+|<!--ROOM-->|18.06.2018|15.40|<VLH110> VAT LY THONG KE|
+|<!--ROOM-->|19.06.2018|13.30|KI THUAT PHAN TICH HAT NHAN|
+|<!--ROOM-->|19.06.2018|15.40|PHUONG PHAP TINH|
+|<!--ROOM-->|21.06.2018|15.40|VAT LI CHAT RAN|
+|<!--ROOM-->|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLTK -> VLHN)|
+|<!--ROOM-->|28.06.2018|09.55|{VLH108} DIEN DONG LUC|
+|<!--ROOM-->|29.06.2018|09.55|{17CSH1}XAC SUAT THONG KE|
+|<!--ROOM-->|08.07.2018|--|THUC TAP DA LAT|
+
+
+---------------------------------------------------------------------
+
+
 [![VU QUANG NGUYEN](http://img.youtube.com/vi/HHKDGmVJuFo/0.jpg)](http://www.youtube.com/watch?v=HHKDGmVJuFo "MUOI DIEU TU NHAC NHO")
 
 <!--http://embedyoutube.org/-->
