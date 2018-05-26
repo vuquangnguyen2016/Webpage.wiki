@@ -1,4 +1,5 @@
 ### Vu Quang Nguyen 
+[!VUQUANGNGUYEN](https://www.youtube.com/channel/UCupLBeTb9U5aXK3o8qIPR-g)
 #### 01208611883 - Ki Thuat Hat Nhan
 ---------------------------------------------------------------------
 COMMING UP.
@@ -29,7 +30,7 @@ ROOM|DATE | HOUR | SUBJECT|
 
 
 ---------------------------------------------------------------------
-
+[!VUQUANGNGUYEN](https://www.youtube.com/channel/UCupLBeTb9U5aXK3o8qIPR-g)
 
 [![VU QUANG NGUYEN](http://img.youtube.com/vi/HHKDGmVJuFo/0.jpg)](http://www.youtube.com/watch?v=HHKDGmVJuFo "MUOI DIEU TU NHAC NHO")
 
