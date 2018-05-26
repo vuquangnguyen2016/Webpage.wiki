@@ -2,6 +2,10 @@
 #### 01208611883 - Ki Thuat Hat Nhan
 ---------------------------------------------------------------------
 COMMING UP.
+Đã có thông báo đăng ký học kỳ hè. Các bạn lưu ý theo dõi trong link dưới nhé
+* Thời gian đăng ký: 19/06 - 21/06
+* Thời gian học: 02/07 - 09-08
+* Dự kiến thi: 13/08 - 19/08
 ---------------------------------------------------------------------
 ##  LICH THI CUOI KI
 ROOM|DATE | HOUR | SUBJECT|
