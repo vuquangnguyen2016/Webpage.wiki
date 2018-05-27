@@ -157,7 +157,7 @@
 
 
 
-## LA THANH TRUC - 1513212
+## KHONG GIAN BA CHIEU- 1513212
 ![40000378-dbc8b16c-57b5-11e8-9d7b-561e3f7ea2ad](https://user-images.githubusercontent.com/36990033/40307099-6fc56002-5d2b-11e8-9153-0229aa4f98b2.png)
 ![40000379-dbfdd5fe-57b5-11e8-8840-ba0c554e27ef](https://user-images.githubusercontent.com/36990033/40307100-7002db62-5d2b-11e8-8763-9b2c0375efb5.jpg)
 ![20180518_101041](https://user-images.githubusercontent.com/36990033/40307101-70364b96-5d2b-11e8-9db5-46d45af51420.jpg)
