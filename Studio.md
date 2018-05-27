@@ -16,6 +16,16 @@
 ![logo-khtn](https://user-images.githubusercontent.com/36990033/40307520-0a1c4dea-5d2d-11e8-988c-4a411f58b579.png)
 ![untitled-1](https://user-images.githubusercontent.com/36990033/40307521-0a4ce5ea-5d2d-11e8-945e-b0c64794d321.png)
 ![signature](https://user-images.githubusercontent.com/36990033/40543739-ecbbeb68-604f-11e8-9375-5a3eda4c41bd.jpg)
+
+<!--NHA TUI-->
+![20180527_074957](https://user-images.githubusercontent.com/36990033/40581465-05dd27d6-6183-11e8-9007-5b76d43d7883.jpg)
+![20180527_075026](https://user-images.githubusercontent.com/36990033/40581466-0622630a-6183-11e8-85aa-7f40fca637e7.jpg)
+![20180527_075039](https://user-images.githubusercontent.com/36990033/40581467-0661e21e-6183-11e8-8149-34a8daa628ea.jpg)
+<!--The end-->
+
+
+
+
 ## TRA VINH - TU THIEN
 ![20180519_175350](https://user-images.githubusercontent.com/36990033/40308106-4ff949e2-5d2f-11e8-8f69-f373482e3580.jpg)
 ![20180519_191121](https://user-images.githubusercontent.com/36990033/40308107-50302c78-5d2f-11e8-94f1-52b6064f7713.jpg)
