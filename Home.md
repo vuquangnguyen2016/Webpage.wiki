@@ -39,3 +39,7 @@ ROOM|DATE | HOUR | SUBJECT|
 ![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40000253-8ff4256e-57b5-11e8-9e76-998258cb7eb0.jpg)
 
 <!--[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)-->
+```latex
+Các hạt nhân phóng xạ nguyên thủy có từ lúc tạo ra vũ trụ. Có chu kỳ bán rã lớn, khoảng hàng trăm triệu năm ,tuy nhiên chúng trải qua hàng chục lần bán rã nên hầu như không còn tồn tại chỉ có những hạt nhân có chu kỳ bán rã so sánh ngang với độ tuổi trái đất thì còn tồn tại như: 238-U,235-U,232-Th. Nhưng các sản phẩm của những hạt nhân này không bền tiếp tục phân rã ra các tạo thành ba họ phóng xạ trong tự nhiên: Thorium 232Th (4n), Uranium 238U (4n+2), Actinium 235U (4n+3).
+
+```
