@@ -170,7 +170,29 @@
 ![20180521_165144](https://user-images.githubusercontent.com/36990033/40307111-71cd9e00-5d2b-11e8-91dd-3f1a0a97cfbe.jpg)
 ![20180511_141054](https://user-images.githubusercontent.com/36990033/40307410-91217c08-5d2c-11e8-83fc-0057e1fabae6.jpg)
 ![20180511_141044](https://user-images.githubusercontent.com/36990033/40307411-91539b20-5d2c-11e8-90fc-adf34cb52683.jpg)
+#### THUC HANH BAI 12 - 24.05.2018
 
+![20180525_102951](https://user-images.githubusercontent.com/36990033/40581234-49505a02-617d-11e8-988f-be1d9348c54e.jpg)
+![20180525_102958](https://user-images.githubusercontent.com/36990033/40581235-4992dd96-617d-11e8-8a95-74ba69957692.jpg)
+![20180525_103015](https://user-images.githubusercontent.com/36990033/40581236-4a17009e-617d-11e8-816e-019dea07ced5.jpg)
+![20180525_103026](https://user-images.githubusercontent.com/36990033/40581237-4a53be3a-617d-11e8-8e73-357f74599990.jpg)
+![20180523_151708](https://user-images.githubusercontent.com/36990033/40581238-4a955aca-617d-11e8-8cb7-e28fde7a91c7.jpg)
+![20180523_151722](https://user-images.githubusercontent.com/36990033/40581239-4ad049b4-617d-11e8-8f33-a4740bcfaf4b.jpg)
+![20180524_151407](https://user-images.githubusercontent.com/36990033/40581240-4b0bdb0a-617d-11e8-9cdf-7d94be1e0499.jpg)
+![20180524_151423](https://user-images.githubusercontent.com/36990033/40581241-4b44f836-617d-11e8-8b61-787f70b18630.jpg)
+![20180524_151433](https://user-images.githubusercontent.com/36990033/40581242-4b81674e-617d-11e8-8fd8-d4b54cc0c5b8.jpg)
+![20180524_151437](https://user-images.githubusercontent.com/36990033/40581243-4bbd827e-617d-11e8-8e37-b31237e89eca.jpg)
+![20180525_085314](https://user-images.githubusercontent.com/36990033/40581244-4bf92392-617d-11e8-8036-6efb9ca851f0.jpg)
+![20180525_085647](https://user-images.githubusercontent.com/36990033/40581245-4c5823ba-617d-11e8-98ba-d48f3e86a2c9.jpg)
+![20180525_091206](https://user-images.githubusercontent.com/36990033/40581246-4c995a24-617d-11e8-9bf3-76021d101d1a.jpg)
+![20180525_091226](https://user-images.githubusercontent.com/36990033/40581247-4cd80d46-617d-11e8-9de1-d5b88b4b2484.jpg)
+![20180525_091304](https://user-images.githubusercontent.com/36990033/40581248-4d10cd48-617d-11e8-97b0-30cfc5032fc6.jpg)
+![20180525_091317](https://user-images.githubusercontent.com/36990033/40581249-4d4bb5d4-617d-11e8-8094-968b5f1c8c59.jpg)
+![20180525_091341](https://user-images.githubusercontent.com/36990033/40581250-4d87e0b8-617d-11e8-9dac-09a31000cdb0.jpg)
+![20180525_091427](https://user-images.githubusercontent.com/36990033/40581251-4dc0bb86-617d-11e8-9b05-d929f2be1bf3.jpg)
+![20180525_092342](https://user-images.githubusercontent.com/36990033/40581252-4dfbe2f6-617d-11e8-98d4-9f77084e2ef9.jpg)
+![20180525_092355](https://user-images.githubusercontent.com/36990033/40581253-4e3618ae-617d-11e8-9ecb-3e29bb1d5ca1.jpg)
+![20180525_092405](https://user-images.githubusercontent.com/36990033/40581254-4e7d9e2c-617d-11e8-9f53-9547a062e572.jpg)
 
 ### HINH ANH CUA NAM 2017
 
