@@ -519,3 +519,21 @@
 ![20180525_092355](https://user-images.githubusercontent.com/36990033/40581253-4e3618ae-617d-11e8-9ecb-3e29bb1d5ca1.jpg)
 ![20180525_092405](https://user-images.githubusercontent.com/36990033/40581254-4e7d9e2c-617d-11e8-9f53-9547a062e572.jpg)
 
+
+<!-- LA THANH TRUC 28052018-->
+
+
+![20180528_131652](https://user-images.githubusercontent.com/36990033/40611738-cc8779da-62a1-11e8-8ba2-e2d492157e81.jpg)
+![20180528_142002](https://user-images.githubusercontent.com/36990033/40611739-ccc573d4-62a1-11e8-8278-d1bddd72898d.jpg)
+![20180528_094258](https://user-images.githubusercontent.com/36990033/40611742-cd088d0e-62a1-11e8-9435-c0594297aee5.jpg)
+![20180528_130314](https://user-images.githubusercontent.com/36990033/40611743-cd4500ea-62a1-11e8-8879-ab7b45fde015.jpg)
+![20180528_093344](https://user-images.githubusercontent.com/36990033/40611744-cd7fb4f6-62a1-11e8-8290-77771b550cac.jpg)
+![20180528_093511](https://user-images.githubusercontent.com/36990033/40611746-cdc11d56-62a1-11e8-856e-2ec268c45f50.jpg)
+![20180528_142038](https://user-images.githubusercontent.com/36990033/40611747-cdfd4740-62a1-11e8-896c-73b89078995d.jpg)
+![20180528_142116](https://user-images.githubusercontent.com/36990033/40611748-ce38ed18-62a1-11e8-92ab-78ad0b49a0a9.jpg)
+![20180528_142211](https://user-images.githubusercontent.com/36990033/40611749-ce74f966-62a1-11e8-8afc-9809fdf20cc8.jpg)
+![20180528_142050](https://user-images.githubusercontent.com/36990033/40611750-ceb2a662-62a1-11e8-9a61-056d7ed9247d.jpg)
+![20180528_131701](https://user-images.githubusercontent.com/36990033/40611751-ceef6a3e-62a1-11e8-8f26-a47c7f4d25f1.jpg)
+### EM TRUC NGAY 28.05.2018
+[![TRUC-28.05.2018](http://img.youtube.com/vi/l5J1NCWAmFQ/0.jpg)](https://www.youtube.com/watch?v=l5J1NCWAmFQ "LA THANH TRUC")
+
