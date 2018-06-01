@@ -1,6 +1,6 @@
 # APOLOGIZE LETTER
 
-```
+
 General opinion: 
 
 To Whom It May Concern,
@@ -9,7 +9,7 @@ I looking forward to complete profile as soon as possible. In these days is the 
 
 Hope you will accept this. We are once sorry for the inconvnience caused
 
-```
+
 ```
 We hope that you will pardon this mistake and will continue to be a trusted customer
 like you have been for the last 5 years
