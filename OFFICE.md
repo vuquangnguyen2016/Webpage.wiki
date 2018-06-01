@@ -18,3 +18,35 @@ Thanking you
 
 Nguyen
 ```
+
+# RECOMMENDATION LETTER
+```
+THE 24th VIETNAM SCHOOL OF PHYSICS (VSOP22)
+Quy Nhon, 20 – 31  August 2018
+
+RECOMMENDATION FORM
+1.	Full Name : 		PhD. Võ Hồng Hải
+2.	Position: 		Lecturer.
+3.	Affiliation: 		Department of Nuclear Physics, Faculty of Physics and Engineering Physics, University of Science Ho Chi Minh city, Vietnam National University, Vietnam.
+4.	Address: 		227 Nguyen Van Cu street, District 5, Ward 4, Ho Chi Minh city
+5.	Email: 		vhhai@hcmus.edu.vn	Phone: (+84) 903-830-100 
+
+
+
+General opinion: 
+
+To Whom It May Concern,
+My name is Vo Hong Hai, PhD. I am working for Department of Nuclear Physics, Faculty of Physics and Engineering Physics, University of Science Ho Chi Minh city, Vietnam National University, Vietnam.
+I am happy to write this recommendation letter for student of Vu Quang Nguyen in support of his application to the VSOP24 program. Mr Nguyen has been studied in Nuclear Physics Department since September 2015. For two years, he has finished some classes related to the Nuclear Physics such as Theory of Nuclear Physics, Method and Instrument of Detecting Radiation, Radioactivity Physics, Neutron Physics, Nuclear Reactor, Nuclear Application, Analysis of Nuclear Data, Radiation Protection and Dose Optimization, etc. In his junior year, Mr. Nguyen has joined to Club English of Department of Nuclear Physics. Moreover he’s fond of  some seminars about Nuclear Physics & Origin of the Elements (Prof. Dao Tien Khoa), Standard Model, Large Hadron Collider and Cosmology of some members in the department.  
+
+Since September 2017, the subject is named Method and Instrument of Detecting Radiation,  Mr Nguyen has has been guided by me.  He has overcome my challenges, such as, seminar about Scintillator detector, task,.etc.  He demonstrated his oral articulateness in the discussion sections that were an  integral part of the course. Besides, he has also participated in research with students in class under the guidance of teachers. Through the period of time working with me  and other teachers, such as  Ph.D Tran Thien Thanh, Ph.D Le Cong Hao, Mr Thai has proved him to be a good student with impressive scientific attitude with hard-working, under pressure, self-motivation, etc.
+Based on his performance in the course and his experiment skills, I feel he has enough ability to participate in the VSOP24 program and can finish all the jobs in the course well. It would give Mr Nguyen more knowledge in nuclear physics and particle physics for his higher study. If you would like to discuss further about Mr. Nguyen, please feel free to contact me at my email address: vhhai@hcmuns.edu.vn
+Sincerely,
+
+
+Dr. Vo Hong Hai,
+Lecturer, Faculty of Physics and Engineering Physics, University of Science,
+Vietnam National University – Ho Chi Minh City, Vietnam.
+	
+```
+
