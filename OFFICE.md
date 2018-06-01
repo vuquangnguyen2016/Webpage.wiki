@@ -1,4 +1,15 @@
 # APOLOGIZE LETTER
+
+```
+General opinion: 
+
+To Whom It May Concern,
+I am very sad to write letter to the organizers – VSOP24th. This is a unique opportunity to expand understanding and to learn about Physics with The leading international professors. I hope that you will pardon this mistake. 
+I looking forward to complete profile as soon as possible. In these days is the time that I am really busy for  studying and examining. I had noted the issue this profile. I have forgotten that the academic transcript needed to be added in  my profile. We understand that you had to face inconvenience and we are extremely sorry about that. I would like to submit my transcript online. Three days later, I will get an academic transcript  to Office of Academic Affairs. I will enclose the following as soon as possible. 
+
+Hope you will accept this. We are once sorry for the inconvnience caused
+
+```
 ```
 We hope that you will pardon this mistake and will continue to be a trusted customer
 like you have been for the last 5 years
