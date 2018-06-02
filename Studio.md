@@ -534,6 +534,7 @@
 ![20180528_142211](https://user-images.githubusercontent.com/36990033/40611749-ce74f966-62a1-11e8-8afc-9809fdf20cc8.jpg)
 ![20180528_142050](https://user-images.githubusercontent.com/36990033/40611750-ceb2a662-62a1-11e8-9a61-056d7ed9247d.jpg)
 ![20180528_131701](https://user-images.githubusercontent.com/36990033/40611751-ceef6a3e-62a1-11e8-8f26-a47c7f4d25f1.jpg)
+![1374792_666820283341922_1413838697_n](https://user-images.githubusercontent.com/36990033/40881793-a0388182-66fa-11e8-8a6c-a2dab07f3f81.jpg)
 ### EM TRUC NGAY 28.05.2018
 [![LA THANH TRUC](http://img.youtube.com/vi/l5J1NCWAmFQ/0.jpg)](http://www.youtube.com/watch?v=l5J1NCWAmFQ "LA THANH TRUC")
 
