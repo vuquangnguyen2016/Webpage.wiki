@@ -542,6 +542,18 @@
 
 [![TRUC](http://img.youtube.com/vi/jHsHmWDXBuY/0.jpg)](http://www.youtube.com/watch?v=jHsHmWDXBuY "LA THANH TRUC")
 
+<!--TRUC THOI HOC CAP 3-->
+![1374792_666820283341922_1413838697_n](https://user-images.githubusercontent.com/36990033/40881793-a0388182-66fa-11e8-8a6c-a2dab07f3f81.jpg)
+![1451597_666820456675238_1999607671_n](https://user-images.githubusercontent.com/36990033/40881816-16e38b6a-66fb-11e8-9610-19ee85947475.jpg)
+![1456048_666820366675247_1027440881_n](https://user-images.githubusercontent.com/36990033/40881817-172d0b50-66fb-11e8-8f66-313c64880657.jpg)
+![3421_237508679727100_1869236186_n](https://user-images.githubusercontent.com/36990033/40885756-cc3678a0-6756-11e8-99c3-394bc0ec1bb8.jpg)
+![5964_237507143060587_1884191002_n](https://user-images.githubusercontent.com/36990033/40885757-ccc99dba-6756-11e8-8a3c-637ef6cf9e39.jpg)
+![7580_237505029727465_1991606066_n](https://user-images.githubusercontent.com/36990033/40885758-cdcd7fd8-6756-11e8-8947-d37464bd8420.jpg)
+![8453_237507296393905_623633473_n](https://user-images.githubusercontent.com/36990033/40885760-ce44ac7a-6756-11e8-8c7e-d2476a7a4b5d.jpg)
+![31470_237508433060458_546580174_n](https://user-images.githubusercontent.com/36990033/40885761-ce8b6fb6-6756-11e8-92a3-af6436131caa.jpg)
+![300268_237507086393926_116012291_n](https://user-images.githubusercontent.com/36990033/40885762-cefce2cc-6756-11e8-9163-10220a713778.jpg)
+![535747_237504859727482_1509704291_n](https://user-images.githubusercontent.com/36990033/40885763-cf5605fa-6756-11e8-90ba-697ee63a37ba.jpg)
+![559282_237506979727270_372952163_n](https://user-images.githubusercontent.com/36990033/40885764-cfa6fba4-6756-11e8-9e76-89040e248904.jpg)
 
 
 
