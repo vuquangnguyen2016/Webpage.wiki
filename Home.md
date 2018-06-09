@@ -11,16 +11,17 @@ COMMING UP.
 ##  LICH THI CUOI KI
 ROOM|DATE | HOUR | SUBJECT|
 |:--:|:--:|:--:|:--:|
-|--|26.05.2018|--|PPT {THUC HANH}|
-|I89|29.05.2018|12.30|Seminar UD KTHN MT|
+<!--|--|26.05.2018|--|PPT {THUC HANH}|-->
+<!--|I89|29.05.2018|12.30|Seminar UD KTHN MT|-->
 |--|11.06.2018|--|Các nguyên lý cơ bản của chủ nghĩa Mac Lenin|
-|H1|18.06.2018|09.30|Phân tích số liệu trong Hạt nhân|
+
 |<!--ROOM-->|12.06.2018|--|CAC PHUONG PHAP TOAN LY|
 |<!--ROOM-->|--|--|Ứng dụng tin học trong VLHN|
 |E403|13.06.2018|13.30|Cơ sở vật lý trong chuẩn đoán hình ảnh |
 |H1 - C31|15.06.2018|09.00|An toàn bức xạ và liều lượng|
 |<!--ROOM-->|16.06.2018|13.30|VAT LY NEUTRON VA LO PHAN UNG|
 |C33|16.06.2018|15.40|Cơ sở vật lý trong xạ trị|
+|H1|18.06.2018|09.30|Phân tích số liệu trong Hạt nhân|
 |<!--ROOM-->|18.06.2018|15.40|<VLH110> VAT LY THONG KE|
 |C23|19.06.2018|13.30|KI THUAT PHAN TICH HAT NHAN|
 |<!--ROOM-->|19.06.2018|15.40|PHUONG PHAP TINH|
