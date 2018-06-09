@@ -12,7 +12,7 @@ COMMING UP.
 ROOM|DATE | HOUR | SUBJECT|
 |:--:|:--:|:--:|:--:|
 |--|26.05.2018|--|PPT {THUC HANH}|
-|I89|29.05.2018|12.30|Seminar UD KTHN MT|
+|H1|29.05.2018|12.30|Seminar UD KTHN MT|
 |--|11.06.2018|--|Các nguyên lý cơ bản của chủ nghĩa Mac Lenin|
 |<!--ROOM-->|12.06.2018|--|CAC PHUONG PHAP TOAN LY|
 |<!--ROOM-->|--|--|Ứng dụng tin học trong VLHN|
@@ -23,7 +23,8 @@ ROOM|DATE | HOUR | SUBJECT|
 |H1|18.06.2018|09.30|Phân tích số liệu trong Hạt nhân|
 |<!--ROOM-->|18.06.2018|15.40| VAT LY THONG KE|
 |C23|19.06.2018|13.30|KI THUAT PHAN TICH HAT NHAN|
-|<!--ROOM-->|19.06.2018|15.40|PHUONG PHAP TINH|
+|C23|19.06.2018|13.30|Cơ thể học và sinh lý học|
+|<!--ROOM-->|20.06.2018|09.55|Phương pháp tính|
 |<!--ROOM-->|21.06.2018|15.40|VAT LI CHAT RAN|
 |<!--ROOM-->|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLTK -> VLHN)|
 |<!--ROOM-->|23.06.2018|--|Seminar Xạ trị  - Bệnh viện Ung Bướu|
