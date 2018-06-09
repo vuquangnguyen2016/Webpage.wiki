@@ -14,7 +14,6 @@ ROOM|DATE | HOUR | SUBJECT|
 |--|26.05.2018|--|PPT {THUC HANH}|
 |I89|29.05.2018|12.30|Seminar UD KTHN MT|
 |--|11.06.2018|--|Các nguyên lý cơ bản của chủ nghĩa Mac Lenin|
-
 |<!--ROOM-->|12.06.2018|--|CAC PHUONG PHAP TOAN LY|
 |<!--ROOM-->|--|--|Ứng dụng tin học trong VLHN|
 |E403|13.06.2018|13.30|Cơ sở vật lý trong chuẩn đoán hình ảnh |
