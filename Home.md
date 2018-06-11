@@ -8,7 +8,7 @@ COMMING UP.
 * Thời gian học: 02/07 - 09-08
 * Dự kiến thi: 13/08 - 19/08
 ---------------------------------------------------------------------
-#  LICH THI CUOI KI - copyright Vu Quang Nguyen corp
+#  LICH THI CUOI KI - 2018
 ROOM|DATE | HOUR | SUBJECT|
 |:--:|:--:|:--:|:--:|
 |--|26.05.2018|--|PPT {THUC HANH}|
