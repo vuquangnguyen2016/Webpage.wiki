@@ -18,7 +18,7 @@ ROOM|DATE | HOUR | SUBJECT|
 |<!--ROOM-->|--|--|Ứng dụng tin học trong VLHN|
 |E403|13.06.2018|13.30|Cơ sở vật lý trong chuẩn đoán hình ảnh |
 |H1 - C31|15.06.2018|09.00|An toàn bức xạ và liều lượng|
-|<!--ROOM-->|16.06.2018|13.30|VAT LY NEUTRON VA LO PHAN UNG|
+|C31|16.06.2018|13.30|VAT LY NEUTRON VA LO PHAN UNG|
 |C33|16.06.2018|15.40|Cơ sở vật lý trong xạ trị|
 |H1|18.06.2018|09.30|Phân tích số liệu trong Hạt nhân|
 |<!--ROOM-->|18.06.2018|15.40| VAT LY THONG KE|
