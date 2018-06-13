@@ -11,10 +11,10 @@ COMMING UP.
 #  LICH THI CUOI KI - 2018
 ROOM|DATE | HOUR | SUBJECT|
 |:--:|:--:|:--:|:--:|
-|--|26.05.2018|--|PPT {THUC HANH}|
-|H1|29.05.2018|12.30|Seminar UD KTHN MT|
-|--|11.06.2018|--|Các nguyên lý cơ bản của chủ nghĩa Mac Lenin|
-|<!--ROOM-->|12.06.2018|--|CAC PHUONG PHAP TOAN LY|
+|--|26.05.2018|--|<!--PPT {THUC HANH}-->|
+|H1|29.05.2018|12.30|<!--Seminar UD KTHN MT-->|
+|--|11.06.2018|--|<!--Các nguyên lý cơ bản của chủ nghĩa Mac Lenin-->|
+|<!--ROOM-->|12.06.2018|--| <!--CAC PHUONG PHAP TOAN LY-->|
 |<!--ROOM-->|--|--|Ứng dụng tin học trong VLHN|
 |E403|13.06.2018|13.30|Cơ sở vật lý trong chuẩn đoán hình ảnh |
 |H1 - C31|15.06.2018|09.00|An toàn bức xạ và liều lượng|
@@ -26,7 +26,7 @@ ROOM|DATE | HOUR | SUBJECT|
 |C23|19.06.2018|13.30|Cơ thể học và sinh lý học|
 |<!--ROOM-->|20.06.2018|09.55|Phương pháp tính|
 |<!--ROOM-->|21.06.2018|15.40|VAT LI CHAT RAN|
-|<!--ROOM-->|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLTK -> VLHN)|
+|<!--ROOM-->|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLYK -> VLHN)|
 |<!--ROOM-->|23.06.2018|--|Seminar Xạ trị  - Bệnh viện Ung Bướu|
 |<!--ROOM-->|28.06.2018|09.55| DIEN DONG LUC|
 |<!--ROOM-->|29.06.2018|09.55|XAC SUAT THONG KE|
