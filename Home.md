@@ -16,7 +16,7 @@ ROOM|DATE | HOUR | SUBJECT|
 |--|<!--11.06.2018-->|--|<!--Các nguyên lý cơ bản của chủ nghĩa Mac Lenin-->|
 |<!--ROOM-->|<!--12.06.2018-->|--| <!--CAC PHUONG PHAP TOAN LY-->|
 |<!--ROOM-->|--|--|<!--Ứng dụng tin học trong VLHN-->|
-|<!--E403|<!--13.06.2018|<!--13.30|<!--Cơ sở vật lý trong chuẩn đoán hình ảnh--> |
+|<!--E403-->|<!--13.06.2018-->|<!--13.30-->|<!--Cơ sở vật lý trong chuẩn đoán hình ảnh--> |
 |<!--H1 - H2-->|<!--15.06.2018-->|<!--09.00-->|<!--An toàn bức xạ và liều lượng--> |
 |C31|16.06.2018|13.30|VAT LY NEUTRON VA LO PHAN UNG|
 |C33|16.06.2018|15.40|Cơ sở vật lý trong xạ trị|
