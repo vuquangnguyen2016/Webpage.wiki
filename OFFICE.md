@@ -83,3 +83,12 @@ Vietnam National University – Ho Chi Minh City, Vietnam.
 	
 ```
 
+
+```java
+
+LE NGOC THAI: 7.5/10.0
+NGUYEN NGOC HAN NY: 6.5/10.0
+LE DO LOC: 8.5/10.00
+VU QUANG NGUYEN: 8.0/10.0
+LA THANH TRUC: 03.00 / 10.00 
+```
