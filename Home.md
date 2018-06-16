@@ -8,6 +8,19 @@ COMMING UP.
 * Thời gian học: 02/07 - 09-08
 * Dự kiến thi: 13/08 - 19/08
 ---------------------------------------------------------------------
+## DA LAT - 2018 
+ Đà Lạt
+
+* 15.06 - 07.07.2018
+* NGUYEN DIEN QUOC BAO - 01238338567
+
+STK-Agribank Binh Thanh:
+6380215012601 -> 2.800.000 VND
+
+* Phiếu thu - Tiêu đề:
+HovaTen_MSSV [VD: Nguyen Ngoc Han Ny_1523034]
+
+
 #  LICH THI CUOI KI - 2018
 ROOM|DATE | HOUR | SUBJECT|
 |:--:|:--:|:--:|:--:|
