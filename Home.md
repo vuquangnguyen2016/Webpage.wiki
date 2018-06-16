@@ -21,11 +21,11 @@ ROOM|DATE | HOUR | SUBJECT|
 |<!--C31-->|<!--16.06.2018-->|<!--13.30-->|<!--VAT LY NEUTRON VA LO PHAN UNG-->|
 |<!--C33-->|<!--16.06.2018-->|<!--15.40-->|<!--Cơ sở vật lý trong xạ trị-->|
 |B36|18.06.2018|09.30|Phân tích số liệu trong Hạt nhân <br/> 07.30 (Đại -> Ny)  - 09.30 (Sang -> VLHN)|
-|<!--ROOM-->|18.06.2018|15.40| VAT LY THONG KE|
+|C23|18.06.2018|15.40| VAT LY THONG KE|
 |C23|19.06.2018|13.30|KI THUAT PHAN TICH HAT NHAN|
 |C23|19.06.2018|13.30|Cơ thể học và sinh lý học|
 |<!--ROOM-->|20.06.2018|09.55|Phương pháp tính|
-|<!--ROOM-->|21.06.2018|15.40|VAT LI CHAT RAN|
+|C41|21.06.2018|15.40|VAT LI CHAT RAN|
 |<!--ROOM-->|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLYK -> VLHN)|
 |<!--ROOM-->|23.06.2018|--|Seminar Xạ trị  - Bệnh viện Ung Bướu|
 |<!--ROOM-->|28.06.2018|09.55| DIEN DONG LUC|
