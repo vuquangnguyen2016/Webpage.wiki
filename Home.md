@@ -17,8 +17,9 @@ COMMING UP.
 STK-Agribank Binh Thanh:
 #### 6380215012601_ -> 2.800.000 VND
 
-* Phiếu thu - Tiêu đề:
+* Phiếu thu 
 HovaTen_MSSV [VD: Nguyen Ngoc Han Ny_1523034]
+Tieu đề: Đóng tiền thực tập Đà Lạt
 
 
 #  LICH THI CUOI KI - 2018
