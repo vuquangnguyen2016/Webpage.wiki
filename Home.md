@@ -26,7 +26,7 @@ ROOM|DATE | HOUR | SUBJECT|
 |C23|19.06.2018|13.30|Cơ thể học và sinh lý học|
 |<!--ROOM-->|20.06.2018|09.55|Phương pháp tính|
 |C41|21.06.2018|15.40|VAT LI CHAT RAN|
-|<!--ROOM-->|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLYK -> VLHN)|
+|P.NCS - H1 - PTN|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLYK -> VLHN)|
 |<!--ROOM-->|23.06.2018|--|Seminar Xạ trị  - Bệnh viện Ung Bướu|
 |<!--ROOM-->|28.06.2018|09.55| DIEN DONG LUC|
 |<!--ROOM-->|29.06.2018|09.55|XAC SUAT THONG KE|
