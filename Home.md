@@ -14,13 +14,13 @@ COMMING UP.
 * #### 15.06 - 07.07.2018
 * #### NGUYEN DIEN QUOC BAO -  01238338567
 
-STK-Agribank Binh Thanh:
-#### 6380215012601_ -> 2.800.000 VND
+STK-Agribank Binh Thanh: **6380215012601** -> 2.800.000 VND
+
 
 * Phiếu thu 
 HovaTen_MSSV [VD: Nguyen Ngoc Han Ny_1523034]
 
-Tieu đề: Đóng tiền thực tập Đà Lạt
+Tieu đề: **Đóng tiền thực tập Đà Lạt**
 
 
 #  LICH THI CUOI KI - 2018
