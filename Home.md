@@ -36,8 +36,8 @@ ROOM|DATE | HOUR | SUBJECT|
 |<!--H1 - H2-->|<!--15.06.2018-->|<!--09.00-->|<!--An toàn bức xạ và liều lượng--> |
 |<!--C31-->|<!--16.06.2018-->|<!--13.30-->|<!--VAT LY NEUTRON VA LO PHAN UNG-->|
 |<!--C33-->|<!--16.06.2018-->|<!--15.40-->|<!--Cơ sở vật lý trong xạ trị-->|
-|B36|18.06.2018|09.30|Phân tích số liệu trong Hạt nhân <br/> 07.30 (Đại -> Ny)  - 09.30 (Sang -> VLHN)|
-|C23|18.06.2018|15.40| VAT LY THONG KE|
+|<!--B36-->|<!--18.06.2018-->|<!--09.30-->|<!--Phân tích số liệu trong Hạt nhân <br/> 07.30 (Đại -> Ny)  - 09.30 (Sang -> VLHN)-->|
+|<!--C23-->|<!--18.06.2018-->|<!--15.40-->| <!--VAT LY THONG KE-->|
 |C23|19.06.2018|13.30|KI THUAT PHAN TICH HAT NHAN|
 |C23|19.06.2018|13.30|Cơ thể học và sinh lý học|
 |<!--ROOM-->|20.06.2018|09.55|Phương pháp tính|
