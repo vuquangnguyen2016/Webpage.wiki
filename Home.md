@@ -38,14 +38,14 @@ ROOM|DATE | HOUR | SUBJECT|
 |<!--C33-->|<!--16.06.2018-->|<!--15.40-->|<!--Cơ sở vật lý trong xạ trị-->|
 |<!--B36-->|<!--18.06.2018-->|<!--09.30-->|<!--Phân tích số liệu trong Hạt nhân <br/> 07.30 (Đại -> Ny)  - 09.30 (Sang -> VLHN)-->|
 |<!--C23-->|<!--18.06.2018-->|<!--15.40-->| <!--VAT LY THONG KE-->|
-|C23|19.06.2018|13.30|KI THUAT PHAN TICH HAT NHAN|
-|C23|19.06.2018|13.30|Cơ thể học và sinh lý học|
-|<!--ROOM-->|20.06.2018|09.55|Phương pháp tính|
-|C41|21.06.2018|15.40|VAT LI CHAT RAN|
-|P.NCS - H1 - PTN|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (KHTN -> VLYK -> VLHN)|
-|<!--ROOM-->|23.06.2018|--|Seminar Xạ trị  - Bệnh viện Ung Bướu|
-|<C22|28.06.2018|09.55| DIEN DONG LUC|
-|E105|29.06.2018|09.55|La Thanh Truc - XAC SUAT THONG KE|
+|<!--C23-->|<!--19.06.2018-->|<!--13.30-->|<!--KI THUAT PHAN TICH HAT NHAN-->|
+|<!--C23-->|<!--19.06.2018-->|<!--13.30-->|<!--Cơ thể học và sinh lý học-->|
+|<!--F205-->|<!--20.06.2018-->|<!--09.55-->|<!--Phương pháp tính-->|
+|<!--C41-->|<!--21.06.2018-->|<!--15.40-->|<!--VAT LI CHAT RAN-->|
+|P.NCS - H1 - PTN|22.06.2018|08.00|THUC TAP CHUYEN DE 1 (08.00 KHTN -> 10.00 VLYK -> 13.00 VLHN)|
+|<!--ROOM-->|23.06.2018|08.00|Seminar Xạ trị  - Bệnh viện Ung Bướu|
+|C22|28.06.2018|09.55| NVC - DIEN DONG LUC|
+|E105|29.06.2018|09.55|Linh Trung - XAC SUAT THONG KE|
 |<!--ROOM-->|08.07.2018|--|THUC TAP DA LAT|
 
 
