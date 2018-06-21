@@ -44,9 +44,8 @@ ROOM|DATE | HOUR | SUBJECT|
 |<!--C41-->|<!--21.06.2018-->|<!--15.40-->|<!--VAT LI CHAT RAN-->|
 |P.NCS - H1 - PTN|22.06.2018|08.00|THUC TAP CHUYEN DE 1 <br/> (08.00 KHTN -> 10.00 VLYK -> 13.00 VLHN)|
 |<!--ROOM-->|23.06.2018|08.00|Seminar Xạ trị  - Bệnh viện Ung Bướu|
-|Bộ môn |22.06 - 07.07.2018 |--| Đóng tiền thực tập|
 |E105|29.06.2018|09.55|Linh Trung - XAC SUAT THONG KE|
-|Bộ môn |22.06 - 07.07.2018 |--| Đóng tiền thực tập|
+|Bộ môn |22.06.2018 - 07.07.2018 |--| Đóng tiền thực tập|
 |<!--ROOM-->|08.07.2018|--|THUC TAP DA LAT|
 
 
