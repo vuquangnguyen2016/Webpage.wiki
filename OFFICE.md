@@ -88,6 +88,7 @@ Vietnam National University – Ho Chi Minh City, Vietnam.
 
 ```tex
 AN TOAN BUC XA - 2018
+
 \\ LE NGOC THAI: 7.5/10.0
 \\ NGUYEN NGOC HAN NY: 6.5/10.0
 \\ DO LOC: 8.5/10.00
@@ -98,6 +99,8 @@ AN TOAN BUC XA - 2018
 
 
 ```tex
+## PHAN TICH XU LY SO LIEU
+
 Lớp KTHN			
 			
 Họ Tên	Điểm giữa kỳ 	Điểm cuối kỳ	Tổng
