@@ -103,20 +103,20 @@ AN TOAN BUC XA - 2018
 
 Lớp KTHN			
 			
-Họ Tên	Điểm giữa kỳ 	Điểm cuối kỳ	Tổng
-Đỗ Thành Nhân	2.5	4	6.5
+Họ Tên	                Điểm giữa kỳ 	Điểm cuối kỳ	Tổng
+Đỗ Thành Nhân	        2.5	4	6.5
 Trương Công Anh Tuấn	3	1.5	4.5
 Phan Thị Ngọc Diễm	3	4	7
-Lưu Chí Thanh	Vắng		
+Lưu Chí Thanh	        Vắng		
 Trần Lê Quốc Đại	2.5	2.5	5
-Nguyễn Văn Giai	3	4	7
-Phạm Duy Hân	3	4	7
+Nguyễn Văn Giai	        3	4	7
+Phạm Duy Hân	        3	4	7
 Nguyễn Thị Thu Hiền	1	3	4
 Nguyễn Đoàn Hoàng Huy	3	5.5	8.5
-Phan Quốc Huy	2	2	4
-Đỗ Văn Huỳnh	3	4	7
+Phan Quốc Huy	        2	2	4
+Đỗ Văn Huỳnh	        3	4	7
 Nguyễn Thị Thuỳ Linh	2	4	6
-Đặng Văn Long	1.5	6	7.5
+Đặng Văn Long	        1.5	6	7.5
 Lê Đỗ Lộc	3	6	9
 Lý Nhật Minh	3	6	9
 Nguyễn Nhật Nam	1.5	3	4.5
@@ -124,26 +124,27 @@ Vũ Quang Nguyên	3	6	9
 Trịnh Nguyễn Yến Nhi	2.5	3.5	6
 Nguyễn Ngọc Hàn Ny	3	5	8
 Nguyễn Phước Dư Sang	3	4.5	7.5
-Nguyễn Tấn Sang	1	5	6
-Lê Ngọc Thái	2	5.5	7.5
-Trương Thị Tiến	1	5.5	6.5
-Phạm Hữu Tuấn	0	5	5
+Nguyễn Tấn Sang	        1	5	6
+Lê Ngọc Thái	        2	5.5	7.5
+Trương Thị Tiến	        1	5.5	6.5
+Phạm Hữu Tuấn	        0	5	5
 
 
-Họ Tên	Điểm giữa kỳ 	Điểm cuối kỳ	Tổng kết
-Nguyễn Thị Huế	1	3	4
-Hoàng Thị Nhung	1	3.5	4.5
-Đặng Kế Quí	1	4	5
+
+
+Nguyễn Thị Huế	         1	3	4
+Hoàng Thị Nhung	         1	3.5	4.5
+Đặng Kế Quí	         1	4	5
 Phan Thị Ngọc Hân	2.5	4	6.5
 Nguyễn Thị THuỳ Linh	1.5	3.5	5
 Nguyễn Thanh Luân	2.5	3.5	6
 Nguyễn Thị Ngọc Mai	2	4.5	6.5
 Huỳnh Lê Thu Thảo	2.5	6.5	9
-Bùi Ngọc Thiện	3	6.5	9.5
-Ngô Bảo Trâm	1	4.5	5.5
-Trần Hữu Trọng	1	vắng	
-Dương Hồng Trúc	1.5	4	5.5
-Lã Thanh Trúc	1.5	3.5	5
+Bùi Ngọc Thiện	        3	6.5	9.5
+Ngô Bảo Trâm	        1	4.5	5.5
+Trần Hữu Trọng	        1	vắng	
+Dương Hồng Trúc	        1.5	4	5.5
+Lã Thanh Trúc	        1.5	3.5	5
 Nguyễn Thị Thảo Vy	2.5	6	8.5
 
 ```
