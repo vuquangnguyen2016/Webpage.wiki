@@ -128,10 +128,6 @@ Nguyễn Tấn Sang	        1	5	6
 Lê Ngọc Thái	        2	5.5	7.5
 Trương Thị Tiến	        1	5.5	6.5
 Phạm Hữu Tuấn	        0	5	5
-
-
-
-
 Nguyễn Thị Huế	         1	3	4
 Hoàng Thị Nhung	         1	3.5	4.5
 Đặng Kế Quí	         1	4	5
