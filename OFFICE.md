@@ -156,7 +156,6 @@ Nguyễn Thị Thảo Vy	2.5	6	8.5
 |1523014| NGUYEN THI THU HIEN | |  |
 |1523017| NGUYEN DOAN HOANG HUY | |  |
 |1523019| DO VAN HUYNH |0163 677 6773 |  |
-|1523023| NGUYEN THI THUY LINH | |  |
 |1523024| DANG VAN LONG | |  |
 |1523026| LE DO LOC | 0932619810|  |
 |1523027| LY NHAT MINH |0163 677 6773 | - VLYK |
@@ -184,4 +183,7 @@ Nguyễn Thị Thảo Vy	2.5	6	8.5
 |1513052| Pham Thi Ngoc Hieu  |0164 332 3463 |VLUD|
 |---| Phan Luu Anh Nhan  |01223858312 |VLUD|
 |1513007| Tran Thi Thuy An |0944158316 | https://www.instagram.com/ahn.wii/ - VLCR |
+|1513007| Nguyen Thi Tuoi |+84 96 756 90 04|- VLCR |
+
+
 
