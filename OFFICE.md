@@ -177,13 +177,14 @@ Nguyễn Thị Thảo Vy	2.5	6	8.5
 |1513211| DUONG HONG TRUC | |  |
 |1513212| LA THANH TRUC | 0933810845| thanhtrucla270397@gmail.com |
 |1513230| NGUYEN THI THAO VY | |  |
-|--| Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
-|--| Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
-|--| Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
 |1513052| Pham Thi Ngoc Hieu  |0164 332 3463 |VLUD|
 |---| Phan Luu Anh Nhan  |01223858312 |VLUD|
 |1513007| Tran Thi Thuy An |0944158316 | https://www.instagram.com/ahn.wii/ - VLCR |
 |1513007| Nguyen Thi Tuoi |+84 96 756 90 04|- VLCR |
+|--| Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
+|--| Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
+|--| Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
+|--| Tran Thien Thanh |09 08 57 58 51 |  |
 
 
 
