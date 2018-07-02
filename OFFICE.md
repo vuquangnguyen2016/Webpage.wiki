@@ -117,10 +117,10 @@ Phan Quốc Huy	        2	2	4
 Đỗ Văn Huỳnh	        3	4	7
 Nguyễn Thị Thuỳ Linh	2	4	6
 Đặng Văn Long	        1.5	6	7.5
-Lê Đỗ Lộc	3	6	9
-Lý Nhật Minh	3	6	9
-Nguyễn Nhật Nam	1.5	3	4.5
-Vũ Quang Nguyên	3	6	9
+Lê Đỗ Lộc	        3	6	9
+Lý Nhật Minh	        3	6	9
+Nguyễn Nhật Nam	         1.5	3	4.5
+Vũ Quang Nguyên	         3	6	9
 Trịnh Nguyễn Yến Nhi	2.5	3.5	6
 Nguyễn Ngọc Hàn Ny	3	5	8
 Nguyễn Phước Dư Sang	3	4.5	7.5
