@@ -181,10 +181,13 @@ Nguyễn Thị Thảo Vy	2.5	6	8.5
 |---| Phan Luu Anh Nhan  |01223858312 |VLUD|
 |1513007| Tran Thi Thuy An |0944158316 | https://www.instagram.com/ahn.wii/ - VLCR |
 |1513007| Nguyen Thi Tuoi |+84 96 756 90 04|- VLCR |
-|--| Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
-|--| Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
-|--| Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
-|--| Tran Thien Thanh |09 08 57 58 51 |  |
+|--|MS. Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
+|--|MS. Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
+|--|MS.  Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
+|--|Ph.D Tran Thien Thanh |09 08 57 58 51 |  |
+|--|Ph.D Le Hong Hai |0903830100 |  |
+
+
 
 
 
