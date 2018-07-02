@@ -86,7 +86,7 @@ Vietnam National University – Ho Chi Minh City, Vietnam.
 
 
 
-```tex
+```latex
 AN TOAN BUC XA - 2018
 
 \\ LE NGOC THAI: 7.5/10.0
