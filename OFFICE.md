@@ -85,8 +85,7 @@ Vietnam National University – Ho Chi Minh City, Vietnam.
 
 
 
-
-```latex
+```htlm
 AN TOAN BUC XA - 2018
 
 \\ LE NGOC THAI: 7.5/10.0
@@ -94,7 +93,6 @@ AN TOAN BUC XA - 2018
 \\ DO LOC: 8.5/10.00
 \\ VU QUANG NGUYEN: 8.0/10.0
 \\ LA THANH TRUC: 03.00 / 10.00 
-
 ```
 
 
