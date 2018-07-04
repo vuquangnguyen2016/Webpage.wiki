@@ -34,6 +34,8 @@ Tieu đề: **Đóng tiền thực tập Đà Lạt**
 ![36674978_674683792875940_3356036897624293376_n](https://user-images.githubusercontent.com/36990033/42267975-9993a6fa-7fa4-11e8-8b8d-e76d9ff81398.jpg)
 ![36615726_674683586209294_4839798191148761088_n](https://user-images.githubusercontent.com/36990033/42267976-9a12e5f0-7fa4-11e8-9887-b0664171e788.jpg)
 ![36620569_674683659542620_4861480659232751616_n](https://user-images.githubusercontent.com/36990033/42267977-9a48d462-7fa4-11e8-87d2-a62637d04c20.jpg)
+![36594246_854110988124236_1948357934681423872_n](https://user-images.githubusercontent.com/36990033/42279353-b52daf28-7fc7-11e8-94ca-9231f4d077ae.jpg)
+
 
 
 ```
@@ -43,3 +45,4 @@ Tieu đề: **Đóng tiền thực tập Đà Lạt**
 
 Kính mới quý thầy cô, nghiên cứu sinh, học viên cao học và sinh viên quan tâm đến tham dự.
 ```
+
