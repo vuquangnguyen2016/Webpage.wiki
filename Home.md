@@ -31,3 +31,9 @@ Tieu đề: **Đóng tiền thực tập Đà Lạt**
 
 ![screenshot_2018-07-04 chuyen nganh nuclear engineering 2015](https://user-images.githubusercontent.com/36990033/42265959-3d5fd566-7f9f-11e8-8c7b-2169add4a142.png)
 
+
+    Nghiên cứu sinh : Trần Xuân Hồi
+    Thời gian: 8h30 ngày 28/7/2018.
+    Địa điểm: Phòng F102, trường Đại học Khoa học Tự nhiên, 227 Nguyễn Văn Cừ, Q.5, Tp.HCM
+
+Kính mới quý thầy cô, nghiên cứu sinh, học viên cao học và sinh viên quan tâm đến tham dự.
