@@ -36,9 +36,10 @@ Tieu đề: **Đóng tiền thực tập Đà Lạt**
 ![36620569_674683659542620_4861480659232751616_n](https://user-images.githubusercontent.com/36990033/42267977-9a48d462-7fa4-11e8-87d2-a62637d04c20.jpg)
 
 
-
+```
     Nghiên cứu sinh : Trần Xuân Hồi
     Thời gian: 8h30 ngày 28/7/2018.
     Địa điểm: Phòng F102, trường Đại học Khoa học Tự nhiên, 227 Nguyễn Văn Cừ, Q.5, Tp.HCM
 
 Kính mới quý thầy cô, nghiên cứu sinh, học viên cao học và sinh viên quan tâm đến tham dự.
+```
