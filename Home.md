@@ -38,7 +38,7 @@ Tieu đề: **Đóng tiền thực tập Đà Lạt**
 
 
 
-##TEAM 01 
+## TEAM 01 
 ```
 Hoàng Thị Nhung	        01676035053	
 Nguyễn Thị Ngọc Mai	01286049185	
@@ -52,7 +52,9 @@ Phan Quốc Huy	        0981396948
 Nguyễn Ngọc Hàn Ny	0962106998	
 Nguyễn Phước Dư Sang	0948359934	
 Lê Ngọc Thái	        0949595844	
-``
+```
+
+
 ## TEAM 02
 ```
 Phan Thị Ngọc Hân	0963582427	
