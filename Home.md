@@ -172,6 +172,7 @@ Nguyễn Thị Thảo Vy	2.5	6	8.5
 ```
 [](It is a one comment)
 
+### Ban diem THUC TAP CHUYEN DE - UPDATE 1 - (Download links below)
 [2017-2018_HK2_Diem-cuoi-ky-ThucTapchuyende1.xlsx](https://github.com/vuquangnguyen2016/Webpage/files/2165822/2017-2018_HK2_Diem-cuoi-ky-ThucTapchuyende1.xlsx)
 
 ## Database contact
