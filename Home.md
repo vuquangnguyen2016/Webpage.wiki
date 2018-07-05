@@ -36,8 +36,10 @@ Tieu đề: **Đóng tiền thực tập Đà Lạt**
 ![36620569_674683659542620_4861480659232751616_n](https://user-images.githubusercontent.com/36990033/42267977-9a48d462-7fa4-11e8-87d2-a62637d04c20.jpg)
 ![36594246_854110988124236_1948357934681423872_n](https://user-images.githubusercontent.com/36990033/42279353-b52daf28-7fc7-11e8-94ca-9231f4d077ae.jpg)
 
-```
 
+
+##TEAM 01 
+```
 Hoàng Thị Nhung	        01676035053	
 Nguyễn Thị Ngọc Mai	01286049185	
 Huỳnh Lê Thu Thảo	0977809039	Nhóm trưởng
@@ -50,6 +52,9 @@ Phan Quốc Huy	        0981396948
 Nguyễn Ngọc Hàn Ny	0962106998	
 Nguyễn Phước Dư Sang	0948359934	
 Lê Ngọc Thái	        0949595844	
+``
+## TEAM 02
+```
 Phan Thị Ngọc Hân	0963582427	
 Nguyễn Thị Thùy Linh	01694679578	
 Nguyễn Thanh Luân	01647529397	Nhóm phó
