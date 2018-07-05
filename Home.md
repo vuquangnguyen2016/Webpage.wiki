@@ -2,7 +2,7 @@
 ###  HCMUS - Physics: Nuclear of Engineering - No. 1523030 &#169;2018 
 
 
-##### twitter.com/vuqnguyen2016 - vuquangnguyen2016@gmail.com - No. 01208611883
+##### [twitter](https://twitter.com/vuqnguyen2016) - [Linkedin](https://vn.linkedin.com/in/vuquangnguyen2016/) - [Youtube](https://www.youtube.com/channel/UCiL_KPDXYNx0IXU4r4iLIoQ) - [Facebook](https://www.facebook.com/vuquangnguyen2018a) - [Gmail](vuquangnguyen2016@gmail.com)  - Contact with us:  01208611883
 
 
 
