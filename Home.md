@@ -219,6 +219,7 @@ Nguyễn Thị Thảo Vy	2.5	6	8.5
 |--|MS.  Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
 |--|Ph.D Tran Thien Thanh |09 08 57 58 51 |  |
 |--|Ph.D Le Hong Hai |0903830100 |  |
+|--|Ph.D Trinh Hoa Lang |0938071516 |  |
 |--|Ph.D Nguyen Thanh Lam |+84 168 855 7403 |  |
 
 
