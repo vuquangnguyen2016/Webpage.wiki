@@ -1,1 +1,1 @@
-### Vu Quang Nguyen - facebook.com/vuquangnguyen2018a - 01208611883
+### Vu Quang Nguyen copyright 2018 &#174; - HCMUS - Physics: Nuclear of Engineering - 1523030 
