@@ -1,9 +1,9 @@
 # Vu Quang Nguyen 
-###  HCMUS - Physics: Nuclear of Engineering - No. 1523030 Vu Quang Nguyen Corp &#169;2018 
+###  HCMUS - Physics: Nuclear of Engineering - No. 1523030 
 
 
 ##### [twitter](https://twitter.com/vuqnguyen2016) - [Linkedin](https://vn.linkedin.com/in/vuquangnguyen2016/) - [Youtube](https://www.youtube.com/channel/UCiL_KPDXYNx0IXU4r4iLIoQ) - [Facebook](https://www.facebook.com/vuquangnguyen2018a) - [Gmail](vuquangnguyen2016@gmail.com)  - Contact with us:  01208611883
-
+#### Vu Quang Nguyen Corp &#169;2018 
 
 # TOP NEWS - 05.07.2018
 
