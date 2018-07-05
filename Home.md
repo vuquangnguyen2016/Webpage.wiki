@@ -106,6 +106,121 @@ A9		Phạm Hữu Tuấn
 ==================================
 
 ```
+#### AN TOAN BUC XA - 2018
+```htlm
+
+
+\\ LE NGOC THAI: 7.5/10.0
+\\ NGUYEN NGOC HAN NY: 6.5/10.0
+\\ DO LOC: 8.5/10.00
+\\ VU QUANG NGUYEN: 8.0/10.0
+\\ LA THANH TRUC: 03.00 / 10.00 
+```
+
+
+[](This is an ending)
+
+
+
+#### PHAN TICH XU LY SO LIEU
+```tex
+
+
+
+Lớp KTHN			
+			
+Họ Tên	                Điểm giữa kỳ 	Điểm cuối kỳ	Tổng
+Đỗ Thành Nhân	        2.5	4	6.5
+Trương Công Anh Tuấn	3	1.5	4.5
+Phan Thị Ngọc Diễm	3	4	7
+Lưu Chí Thanh	        Vắng		
+Trần Lê Quốc Đại	2.5	2.5	5
+Nguyễn Văn Giai	        3	4	7
+Phạm Duy Hân	        3	4	7
+Nguyễn Thị Thu Hiền	1	3	4
+Nguyễn Đoàn Hoàng Huy	3	5.5	8.5
+Phan Quốc Huy	        2	2	4
+Đỗ Văn Huỳnh	        3	4	7
+Nguyễn Thị Thuỳ Linh	2	4	6
+Đặng Văn Long	        1.5	6	7.5
+Lê Đỗ Lộc	        3	6	9
+Lý Nhật Minh	        3	6	9
+Nguyễn Nhật Nam	         1.5	3	4.5
+Vũ Quang Nguyên	         3	6	9
+Trịnh Nguyễn Yến Nhi	2.5	3.5	6
+Nguyễn Ngọc Hàn Ny	3	5	8
+Nguyễn Phước Dư Sang	3	4.5	7.5
+Nguyễn Tấn Sang	        1	5	6
+Lê Ngọc Thái	        2	5.5	7.5
+Trương Thị Tiến	        1	5.5	6.5
+Phạm Hữu Tuấn	        0	5	5
+Nguyễn Thị Huế	         1	3	4
+Hoàng Thị Nhung	         1	3.5	4.5
+Đặng Kế Quí	         1	4	5
+Phan Thị Ngọc Hân	2.5	4	6.5
+Nguyễn Thị THuỳ Linh	1.5	3.5	5
+Nguyễn Thanh Luân	2.5	3.5	6
+Nguyễn Thị Ngọc Mai	2	4.5	6.5
+Huỳnh Lê Thu Thảo	2.5	6.5	9
+Bùi Ngọc Thiện	        3	6.5	9.5
+Ngô Bảo Trâm	        1	4.5	5.5
+Trần Hữu Trọng	        1	vắng	
+Dương Hồng Trúc	        1.5	4	5.5
+Lã Thanh Trúc	        1.5	3.5	5
+Nguyễn Thị Thảo Vy	2.5	6	8.5
+
+```
+[](It is a one comment)
+
+
+## Database contact
+
+|MSSV| HO VA TEN | SDT | EMAIL|
+|:--:|:--:|:--:|:--:|
+|1423012| PHAN THI NGOC DIEM | 0968938247|  |
+|1323100| TRUONG CONG TUAN ANH | 01699359349|  |
+|1523006| TRAN LE QUOC DAI | 01684186971|  |
+|1523010| NGUYEN VAN GIAI |0165 266 6729 | nguyenvangiai93@gmail.com |
+|1523011| PHAM DUY HAN | 0981864445| phamduyhan2511@gmail.com |
+|1523014| NGUYEN THI THU HIEN | 01634868548|  |
+|1523017| NGUYEN DOAN HOANG HUY | (097)662-9070| nguyendoanhoanghuy1412@gmail.com |
+|1523019| DO VAN HUYNH |0163 677 6773 |  |
+|1523024| DANG VAN LONG | |  |
+|1523026| LE DO LOC | 0932619810|  |
+|1523027| LY NHAT MINH |0163 677 6773 | - VLYK |
+|1523029| NGUYEN NHAT NAM | |  |
+|1523030| VU QUANG NGUYEN | 01208611883|bitbucket.com/vuquangnguyen2018  |
+|1523032| TRINH NGUYEN YEN NHI | 0164 850 2709|  |
+|1523023| Nguyen Thi Thuy Linh | +84 96 756 90 04|  |
+|1523034| NGUYEN NGOC HAN NY |096 210 69 98 |  |
+|1523042| NGUYEN PHUOC DU SANG |0948359934 |sangkajyo97@gmail.com  |
+|1523043| NGUYEN TAN SANG|01637153114||
+|1523048| LE NGOC THAI |(094)959-5844 | 01677191008 |
+|1523056| TRUONG THI TIEN |0966806526 |  |
+|1523062| PHAM HUU TUAN | +84 96 756 90 04| phamhuutuan7443@gmail.com |
+|1413112| HOANG THI NHUNG | 01676035053|  |
+|1513096| NGUYEN THANH LUAN | |  |
+|1513103| NGUYEN THI NGOC MAI | |  |
+|1513171| HUYNH LE THU THAO | |  |
+|1513177| BUI NGOC THIEN | |  |
+|1513200| NGO BAO TRAM |01223895590 | khoahocsuyluan@gmail.com |
+|1513211| DUONG HONG TRUC | |  |
+|1513212| LA THANH TRUC | 0933810845| thanhtrucla270397@gmail.com |
+|1513230| NGUYEN THI THAO VY | |  |
+|1513052| Pham Thi Ngoc Hieu  |0164 332 3463 |VLUD|
+|---| Phan Luu Anh Nhan  |01223858312 |VLUD|
+|1513007| Tran Thi Thuy An |0944158316 | https://www.instagram.com/ahn.wii/ - VLCR |
+|1513007| Nguyen Thi Tuoi |+84 96 756 90 04|- VLCR |
+|--|MS. Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
+|--|MS. Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
+|--|MS.  Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
+|--|Ph.D Tran Thien Thanh |09 08 57 58 51 |  |
+|--|Ph.D Le Hong Hai |0903830100 |  |
+|--|Ph.D Nguyen Thanh Lam |+84 168 855 7403 |  |
+
+
+
+
 ```
     Nghiên cứu sinh : Trần Xuân Hồi
     Thời gian: 8h30 ngày 28/7/2018.
