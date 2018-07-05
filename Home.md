@@ -5,13 +5,7 @@
 ##### twitter.com/vuqnguyen2016 - vuquangnguyen2016@gmail.com - No. 01208611883
 
 
-[](---------------------------------------------------------------------
-COMMING UP.
-Đã có thông báo đăng ký học kỳ hè. Các bạn lưu ý theo dõi trong link dưới nhé
-* Thời gian đăng ký: 19/06 - 21/06
-* Thời gian học: 02/07 - 09-08
-* Dự kiến thi: 13/08 - 19/08
----------------------------------------------------------------------)
+
 ## DA LAT - 2018 
  Đà Lạt
 
