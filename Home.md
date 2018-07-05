@@ -36,7 +36,33 @@ Tieu đề: **Đóng tiền thực tập Đà Lạt**
 ![36620569_674683659542620_4861480659232751616_n](https://user-images.githubusercontent.com/36990033/42267977-9a48d462-7fa4-11e8-87d2-a62637d04c20.jpg)
 ![36594246_854110988124236_1948357934681423872_n](https://user-images.githubusercontent.com/36990033/42279353-b52daf28-7fc7-11e8-94ca-9231f4d077ae.jpg)
 
+```
 
+Hoàng Thị Nhung	        01676035053	
+Nguyễn Thị Ngọc Mai	01286049185	
+Huỳnh Lê Thu Thảo	0977809039	Nhóm trưởng
+Ngô Bảo Trâm	        01223895590	
+Trần Hữu Trọng	        01696528133	
+Lã Thanh Trúc	        0933810845	
+Nguyễn Thị Thảo Vy	01286389345	Nhóm phó
+Phạm Duy Hân	        0981864445	
+Phan Quốc Huy	        0981396948	
+Nguyễn Ngọc Hàn Ny	0962106998	
+Nguyễn Phước Dư Sang	0948359934	
+Lê Ngọc Thái	        0949595844	
+Phan Thị Ngọc Hân	0963582427	
+Nguyễn Thị Thùy Linh	01694679578	
+Nguyễn Thanh Luân	01647529397	Nhóm phó
+Bùi Ngọc Thiện	        0942276022	
+Dương Hồng Trúc	        01217837443	
+Phan Thị Ngọc Diễm	0968938247	
+Trần Lê Quốc Đại	01684186971	
+Nguyễn Văn Giai	        01652666729	Nhóm trưởng
+Vũ Quang Nguyên	        01208611883	
+Nguyễn Tấn Sang	        01637153114	
+Phạm Hữu Tuấn	        0981864491	
+
+```
 
 ```
     Nghiên cứu sinh : Trần Xuân Hồi
