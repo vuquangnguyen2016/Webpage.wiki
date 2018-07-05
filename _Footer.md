@@ -1,1 +1,1 @@
-### Vu Quang Nguyen copyright 2018 &#174; - HCMUS - Physics: Nuclear of Engineering - 1523030 
+### Vu Quang Nguyen copyright 2018 &#174; -  Nuclear of Engineering - 1523030 
