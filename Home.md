@@ -1,8 +1,8 @@
 # Vu Quang Nguyen 
-# Nuclear of Engineering - &#169;2018 
+###  HCMUS - Physics: Nuclear of Engineering - No. 1523030 &#169;2018 
 
-[VUQUANGNGUYEN - YOUTUBE](https://www.youtube.com/channel/UCupLBeTb9U5aXK3o8qIPR-g)
-## 01208611883 - Ki Thuat Hat Nhan
+
+### twitter.com/vuqnguyen2016 - vuquangnguyen2016@gmail.com - No. 01208611883
 
 [Studio](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio)
 ***
