@@ -68,6 +68,38 @@ Phạm Hữu Tuấn	        0981864491
 
 ```
 
+# Room
+
+```
+Phòng	Nam/Nữ	Họ tên
+
+A3	Nam	Phan Quốc Huy
+		Trần Hữu Trọng
+		Vũ Quang Nguyên
+		Nguyễn Tấn Sang
+		Nguyễn Thanh Luân
+		Bùi Ngọc Thiện
+		Lê Ngọc Thái
+
+A4	GV	
+A5	Nữ	Phan Thị Ngọc Hân
+		Nguyễn Thị Thùy Linh
+		Nguyễn Thị Thảo Vy
+A6		Hoàng Thị Nhung
+		Ngô Bảo Trâm
+		Dương Hồng Trúc
+		Phan Thị Ngọc Diễm
+A7		Nguyễn Thị Ngọc Mai
+		Huỳnh Lê Thu Thảo
+		Lã Thanh Trúc
+		Nguyễn Ngọc Hàn Ny
+A8	Nam	Trần Lê Quốc Đại
+		Nguyễn Phước Dư Sang
+		Phạm Duy Hân
+		Nguyễn Văn Giai
+A9		Phạm Hữu Tuấn
+
+```
 ```
     Nghiên cứu sinh : Trần Xuân Hồi
     Thời gian: 8h30 ngày 28/7/2018.
