@@ -11,20 +11,6 @@
 
 # TOP NEWS - 05.07.2018
 
-## DA LAT - 2018 
- Đà Lạt
-
-* #### 15.06 - 07.07.2018
-* #### NGUYEN DIEN QUOC BAO -  01238338567
-
-STK-Agribank Binh Thanh: **6380215012601** -> 2.800.000 VND
-
-
-* Phiếu thu 
-
-HovaTen_MSSV [VD: Nguyen Ngoc Han Ny_1523034]
-
-Tieu đề: **Đóng tiền thực tập Đà Lạt**
 
 ![screenshot_2018-07-04 chuyen nganh nuclear engineering 2015](https://user-images.githubusercontent.com/36990033/42265959-3d5fd566-7f9f-11e8-8c7b-2169add4a142.png)
 ![36646891_674683476209305_5804192153542328320_n](https://user-images.githubusercontent.com/36990033/42267974-9917f8ca-7fa4-11e8-857b-1ee9bd6e993d.jpg)
