@@ -12,7 +12,7 @@
 # TOP NEWS - 05.07.2018
 
 
-![screenshot_2018-07-04 chuyen nganh nuclear engineering 2015](https://user-images.githubusercontent.com/36990033/42265959-3d5fd566-7f9f-11e8-8c7b-2169add4a142.png)
+
 ![36646891_674683476209305_5804192153542328320_n](https://user-images.githubusercontent.com/36990033/42267974-9917f8ca-7fa4-11e8-857b-1ee9bd6e993d.jpg)
 ![36674978_674683792875940_3356036897624293376_n](https://user-images.githubusercontent.com/36990033/42267975-9993a6fa-7fa4-11e8-8b8d-e76d9ff81398.jpg)
 ![36615726_674683586209294_4839798191148761088_n](https://user-images.githubusercontent.com/36990033/42267976-9a12e5f0-7fa4-11e8-9887-b0664171e788.jpg)
