@@ -13,14 +13,6 @@
 
 
 
-![36646891_674683476209305_5804192153542328320_n](https://user-images.githubusercontent.com/36990033/42267974-9917f8ca-7fa4-11e8-857b-1ee9bd6e993d.jpg)
-![36674978_674683792875940_3356036897624293376_n](https://user-images.githubusercontent.com/36990033/42267975-9993a6fa-7fa4-11e8-8b8d-e76d9ff81398.jpg)
-![36615726_674683586209294_4839798191148761088_n](https://user-images.githubusercontent.com/36990033/42267976-9a12e5f0-7fa4-11e8-9887-b0664171e788.jpg)
-![36620569_674683659542620_4861480659232751616_n](https://user-images.githubusercontent.com/36990033/42267977-9a48d462-7fa4-11e8-87d2-a62637d04c20.jpg)
-![36594246_854110988124236_1948357934681423872_n](https://user-images.githubusercontent.com/36990033/42279353-b52daf28-7fc7-11e8-94ca-9231f4d077ae.jpg)
-
-
-
 ## TEAM 01 
 ```
 Hoàng Thị Nhung	        01676035053	
@@ -54,112 +46,6 @@ Phạm Hữu Tuấn	        0981864491
 
 ```
 
-# Room
-
-```
-
-Phòng	Nam/Nữ	Họ tên
-==================================
-A3	Nam	Phan Quốc Huy
-		Trần Hữu Trọng
-		Vũ Quang Nguyên
-		Nguyễn Tấn Sang
-		Nguyễn Thanh Luân
-		Bùi Ngọc Thiện
-		Lê Ngọc Thái
-==================================
-A4	GV	
-==================================
-A5	Nữ	Phan Thị Ngọc Hân
-		Nguyễn Thị Thùy Linh
-		Nguyễn Thị Thảo Vy
-==================================
-A6		Hoàng Thị Nhung
-		Ngô Bảo Trâm
-		Dương Hồng Trúc
-		Phan Thị Ngọc Diễm
-==================================
-A7		Nguyễn Thị Ngọc Mai
-		Huỳnh Lê Thu Thảo
-		Lã Thanh Trúc
-		Nguyễn Ngọc Hàn Ny
-==================================
-A8	Nam	Trần Lê Quốc Đại
-		Nguyễn Phước Dư Sang
-		Phạm Duy Hân
-		Nguyễn Văn Giai
-A9		Phạm Hữu Tuấn
-==================================
-
-```
-#### AN TOAN BUC XA - 2018
-```htlm
-
-
-\\ LE NGOC THAI: 7.5/10.0
-\\ NGUYEN NGOC HAN NY: 6.5/10.0
-\\ DO LOC: 8.5/10.00
-\\ VU QUANG NGUYEN: 8.0/10.0
-\\ LA THANH TRUC: 03.00 / 10.00 
-```
-
-
-[](This is an ending)
-
-
-
-#### PHAN TICH XU LY SO LIEU
-```tex
-
-
-
-Lớp KTHN			
-			
-Họ Tên	                Điểm giữa kỳ 	Điểm cuối kỳ	Tổng
-Đỗ Thành Nhân	        2.5	4	6.5
-Trương Công Anh Tuấn	3	1.5	4.5
-Phan Thị Ngọc Diễm	3	4	7
-Lưu Chí Thanh	        Vắng		
-Trần Lê Quốc Đại	2.5	2.5	5
-Nguyễn Văn Giai	        3	4	7
-Phạm Duy Hân	        3	4	7
-Nguyễn Thị Thu Hiền	1	3	4
-Nguyễn Đoàn Hoàng Huy	3	5.5	8.5
-Phan Quốc Huy	        2	2	4
-Đỗ Văn Huỳnh	        3	4	7
-Nguyễn Thị Thuỳ Linh	2	4	6
-Đặng Văn Long	        1.5	6	7.5
-Lê Đỗ Lộc	        3	6	9
-Lý Nhật Minh	        3	6	9
-Nguyễn Nhật Nam	         1.5	3	4.5
-Vũ Quang Nguyên	         3	6	9
-Trịnh Nguyễn Yến Nhi	2.5	3.5	6
-Nguyễn Ngọc Hàn Ny	3	5	8
-Nguyễn Phước Dư Sang	3	4.5	7.5
-Nguyễn Tấn Sang	        1	5	6
-Lê Ngọc Thái	        2	5.5	7.5
-Trương Thị Tiến	        1	5.5	6.5
-Phạm Hữu Tuấn	        0	5	5
-Nguyễn Thị Huế	         1	3	4
-Hoàng Thị Nhung	         1	3.5	4.5
-Đặng Kế Quí	         1	4	5
-Phan Thị Ngọc Hân	2.5	4	6.5
-Nguyễn Thị THuỳ Linh	1.5	3.5	5
-Nguyễn Thanh Luân	2.5	3.5	6
-Nguyễn Thị Ngọc Mai	2	4.5	6.5
-Huỳnh Lê Thu Thảo	2.5	6.5	9
-Bùi Ngọc Thiện	        3	6.5	9.5
-Ngô Bảo Trâm	        1	4.5	5.5
-Trần Hữu Trọng	        1	vắng	
-Dương Hồng Trúc	        1.5	4	5.5
-Lã Thanh Trúc	        1.5	3.5	5
-Nguyễn Thị Thảo Vy	2.5	6	8.5
-
-```
-[](It is a one comment)
-
-### Bang diem THUC TAP CHUYEN DE - UPDATE 1 - (Download links below)
-[2017-2018_HK2_Diem-cuoi-ky-ThucTapchuyende1.xlsx](https://github.com/vuquangnguyen2016/Webpage/files/2165822/2017-2018_HK2_Diem-cuoi-ky-ThucTapchuyende1.xlsx)
 
 ## Database contact
 
