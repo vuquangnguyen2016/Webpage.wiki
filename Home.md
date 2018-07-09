@@ -9,8 +9,11 @@
 
 <br />
 
-# TOP NEWS - 05.07.2018
+# TOP NEWS - 09.07.2018
 
+## KE HOACH THUC TAP DA LAT
+
+[KE HOACH THUC TAP DALAT.xlsx](https://github.com/vuquangnguyen2016/Webpage/files/2174796/KE.HOACH.THUC.TAP.DALAT.xlsx)
 
 
 ## TEAM 01 
