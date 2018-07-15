@@ -7,47 +7,7 @@
 
 
 
-<br />
 
-# TOP NEWS - 09.07.2018
-
-## KE HOACH THUC TAP DA LAT
-
-[KE HOACH THUC TAP DALAT.xlsx](https://github.com/vuquangnguyen2016/Webpage/files/2174796/KE.HOACH.THUC.TAP.DALAT.xlsx)
-
-
-## TEAM 01 
-```
-Hoàng Thị Nhung	        01676035053	
-Nguyễn Thị Ngọc Mai	01286049185	
-Huỳnh Lê Thu Thảo	0977809039	Nhóm trưởng
-Ngô Bảo Trâm	        01223895590	
-Trần Hữu Trọng	        01696528133	
-Lã Thanh Trúc	        0933810845	
-Nguyễn Thị Thảo Vy	01286389345	Nhóm phó
-Phạm Duy Hân	        0981864445	
-Phan Quốc Huy	        0981396948	
-Nguyễn Ngọc Hàn Ny	0962106998	
-Nguyễn Phước Dư Sang	0948359934	
-Lê Ngọc Thái	        0949595844	
-```
-
-
-## TEAM 02
-```
-Phan Thị Ngọc Hân	0963582427	
-Nguyễn Thị Thùy Linh	01694679578	
-Nguyễn Thanh Luân	01647529397	Nhóm phó
-Bùi Ngọc Thiện	        0942276022	
-Dương Hồng Trúc	        01217837443	
-Phan Thị Ngọc Diễm	0968938247	
-Trần Lê Quốc Đại	01684186971	
-Nguyễn Văn Giai	        01652666729	Nhóm trưởng
-Vũ Quang Nguyên	        01208611883	
-Nguyễn Tấn Sang	        01637153114	
-Phạm Hữu Tuấn	        0981864491	
-
-```
 
 
 ## Database contact
