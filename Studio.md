@@ -3,6 +3,7 @@
 
 |_TRUNG TAM_| _Direction_ |
 |:---: |:---:|
+|THUC TAP DA LAT |[Xem]()|
 |XUAN TINH NGUYEN 2018|[Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#xuan-tinh-nguyen-2018)|
 |HINH ANH NAM 2017|[LINK](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#hinh-anh-cua-nam-2017)|
 |TU THIEN TRA VINH|[link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#tra-vinh---tu-thien)|
@@ -11,7 +12,7 @@
 
 
 <!--NGO BAO TRAM - THUC TAP DA LAT-->
-# COPYRIGHT by Ngo Bao Tram - 1513200
+### COPYRIGHT by Ngo Bao Tram - 1513200
 ![dsc02722](https://user-images.githubusercontent.com/41269309/42737468-1be31c06-889e-11e8-8a86-e09c1c240d56.JPG)
 ![dsc02719](https://user-images.githubusercontent.com/41269309/42737469-1c16c740-889e-11e8-80ff-ec53572c1d27.JPG)
 ![dsc02547](https://user-images.githubusercontent.com/41269309/42737470-1c4a051a-889e-11e8-88b4-0e73b13965b9.JPG)
