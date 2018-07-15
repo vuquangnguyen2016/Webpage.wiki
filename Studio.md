@@ -8,18 +8,9 @@
 |TU THIEN TRA VINH|[link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#tra-vinh---tu-thien)|
 |THUC HANH | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#thuc-hanh-chuyen-de)|
 |Vu Quang Nguyen | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#vu-quang-nguyen----1523030)|
-## VU QUANG NGUYEN  - 1523030
-![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40307517-09827df0-5d2d-11e8-818c-42934c097ccc.jpg)
-![brand_name_vqn_16 04 2018](https://user-images.githubusercontent.com/36990033/40307518-09b5fd06-5d2d-11e8-86fe-4a38fedbcd62.png)
-![logo_bm_vi](https://user-images.githubusercontent.com/36990033/40307519-09eae408-5d2d-11e8-9563-30e583eff9d8.png)
-![logo-khtn](https://user-images.githubusercontent.com/36990033/40307520-0a1c4dea-5d2d-11e8-988c-4a411f58b579.png)
-![untitled-1](https://user-images.githubusercontent.com/36990033/40307521-0a4ce5ea-5d2d-11e8-945e-b0c64794d321.png)
-![signature](https://user-images.githubusercontent.com/36990033/40543739-ecbbeb68-604f-11e8-9375-5a3eda4c41bd.jpg)
 
 
-
-
-[](THUC TAP DA LAT )
+<!--NGO BAO TRAM - THUC TAP DA LAT-->
 # COPYRIGHT by Ngo Bao Tram - 1513200
 ![dsc02722](https://user-images.githubusercontent.com/41269309/42737468-1be31c06-889e-11e8-8a86-e09c1c240d56.JPG)
 ![dsc02719](https://user-images.githubusercontent.com/41269309/42737469-1c16c740-889e-11e8-80ff-ec53572c1d27.JPG)
@@ -50,7 +41,26 @@
 
 
 
-[](NGO BAO TRAm - ENDING)
+<!--ENDING -  NGO BAO TRAM-->
+
+
+
+
+
+
+
+## VU QUANG NGUYEN  - 1523030
+![21753039-603367200051267-6748639800835693957-o_orig](https://user-images.githubusercontent.com/36990033/40307517-09827df0-5d2d-11e8-818c-42934c097ccc.jpg)
+![brand_name_vqn_16 04 2018](https://user-images.githubusercontent.com/36990033/40307518-09b5fd06-5d2d-11e8-86fe-4a38fedbcd62.png)
+![logo_bm_vi](https://user-images.githubusercontent.com/36990033/40307519-09eae408-5d2d-11e8-9563-30e583eff9d8.png)
+![logo-khtn](https://user-images.githubusercontent.com/36990033/40307520-0a1c4dea-5d2d-11e8-988c-4a411f58b579.png)
+![untitled-1](https://user-images.githubusercontent.com/36990033/40307521-0a4ce5ea-5d2d-11e8-945e-b0c64794d321.png)
+![signature](https://user-images.githubusercontent.com/36990033/40543739-ecbbeb68-604f-11e8-9375-5a3eda4c41bd.jpg)
+
+
+
+
+
 
 
 <!--NHA TUI-->
