@@ -10,12 +10,12 @@
 
 
 ##### DE TAI KHOA LUAN SV 2014
-[De tai khoa luan SV2014 ](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/attachments/1/vuquangnguyen2018/tailieu_hoctap/1531799732.2/1/DeTaiKhoaLuan_K2014_upweb_2017-9-13.pdf)
+[Xem ](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/attachments/1/vuquangnguyen2018/tailieu_hoctap/1531799732.2/1/DeTaiKhoaLuan_K2014_upweb_2017-9-13.pdf)
 
 
 ##### DE TAI KHOA LUAN SV 2015
-[De tai khoa luan SV2015](vlhn-hcmus.com/thong-bao/bang-tin-bo-mon/787-danh-sach-d-tai-sinh-vien-khoa-2015.html)
-[Bieu Mau - Xin de tai](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/1/bieu-mau)
+[Xem](vlhn-hcmus.com/thong-bao/bang-tin-bo-mon/787-danh-sach-d-tai-sinh-vien-khoa-2015.html)
+[Download](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/1/bieu-mau)
 
 
 # Database contact
