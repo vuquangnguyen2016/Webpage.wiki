@@ -58,50 +58,7 @@
 |1513230| NGUYEN THI THAO VY | 01286389345	|  |
 |1513052| Pham Thi Ngoc Hieu  |0164 332 3463 |VLUD|
 ||Lam Hoang Nha| 01645175043|VLHN - K2014|
-|---| Phan Luu Anh Nhan  |01223858312 |VLUD|
-|1513007| Tran Thi Thuy An |0944158316 | https://www.instagram.com/ahn.wii/ - VLCR |
-|1513007| Nguyen Thi Tuoi |+84 96 756 90 04|- VLCR |
-|--|MS. Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
-|--|MS. Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
-|--|MS.  Huynh Nguyen Phong Thu |0903122520 | hnpthunel@gmail.com  -  hnpthu@hcmus.edu.vn | 
-|--|Assoc. Prof. Tran Thien Thanh |0908575851 | ttthanh@hcmus.edu.vn |
-|--|Ph.D Le Hong Hai |0903830100 | vhhai@hcmus.edu.vn |
-|--|Ph.D Trinh Hoa Lang |0938071516 | thlang@hcmus.edu.vn |
-|--|Ph.D Nguyen Thanh Lam |+84 168 855 7403 |  |
-|--|Assoc. Prof. Le Cong Hao |0917657009 | lchao@hcmus.edu.vn |
-|--|Assoc. Prof. Truong Thi Hong Loan |0903 380 476 | tthloan@hcmus.edu.vn |
-|--|Prof. Chau Van Tao | |  cvtao@hcmus.edu.vn|
-|--|Assoc. Prof. Huynh Truc Phuong  | |htphuong@hcmus.edu.vn  |
-|--|Ph.D Vo Hong Hai|0903 830 100 | vhhai@hcmus.edu.vn |
-|--|MS. Nguyen Quoc Hung |0997.249.996 - 01234.345.045|nqhung@hcmus.edu.vn  | 
-|--|Ph.D Hoàng Thị Kiều Trang| |htktrang@hcmus.edu.vn  |
-|--|Ph.D Tran Nhan Giang || trannhangiang@gmail.com |
-|--|MS. Nguyễn Thị Cẩm Thu |0903 089 569 | ntcthu@hcmus.edu.vn |
-|--|MS. Nguyễn Duy Thông | | ngdthong@hcmus.edu.vn |
-|--|MS. Le Hoang Chien | | lhchien@hcmus.edu.vn |
-|--|MS. Vo Hoang Nguyen | 0987645901| vhnguyen@hcmus.edu.vn |
-|--|MS. Nguyen Dien Quoc Bao | 01238338567 | ndqbao92@gmail.com|
-|--|MS. Huỳnh Thị Yến Hồng | 0168 996 0752 | htyhong@hcmus.edu.vn|
-|--|MS. Trương Hữu Ngân Thy |0168 863 6000| thnthy@hcmus.edu.vn|
-|--|MS. Nguyễn Văn Thắng |01203261636| nvthang@hcmus.edu.vn|
-|--|TS. BS. Nguyễn Xuân Cảnh * ThS. KS. Nguyễn Tấn Châu| |ntanchau@live.com|
-|--|Ths. KS. Nguyễn Thanh Hiển. * Ths. KS. Nguyễn Tấn Châu| 0989255890| nguyenthanhhienvl@gmail.com  - ntanchau@live.com|
-|--|Ths. Phan Long Hồ  | 0918563609 | phanlongho@iph.org.vn |
-|--| Ths. Lê Đình Hùng|  09077540674|  |
-|--|Ths. Phan Long Hồ -  Cn. Đỗ Quốc Trung |0918563609 - 0979849648| phanlongho@iph.org.vn |
-|--|ThS. Nguyễn Anh Tuấn| 0939 503466| natuan3584@gmail.com|
-||ThS. Nguyễn Anh Tuấn| 0939 503466| natuan3584@gmail.com|
-||ThS. Dương Thanh Tài Thanh|0945569139|tai_phys@yahoo.com |
-||ThS. Nguyễn Thị Trúc Linh | 01285097207 |nttlinh@hcmus.edu.vn|
-||ThS. Lê Quang Vương| 0976905317 |vuonglequangk23@gmail.com|
-||Ths. Đặng Quang Huy| |huybv175@yahoo.com|
-||Ths. Vũ Quân |0927667368 |vuquan0109@gmail.com|
-||Ths. Nguyễn Văn Hà |0984501929||
-|| ThS Dương Văn Đông -  KS. Nguyễn Thị Thuý Nhâm| |nguyennham08031982@gmail.com|
-||Ks. Ngô Trung Nghĩa| 0918218404 |ngtrngh@gmail.com|
-||Ths. Nguyễn Văn Hạnh | 0983665549||
-|| TS. Huỳnh Trúc Phương | 0974441865||
-||ThS. Đặng Thị Minh Tâm |0909661769 |mtampt@gmail.com|
+
 
 
 ```
