@@ -41,7 +41,7 @@
 |1513096| NGUYEN THANH LUAN | 01647529397|  |
 |1513103| NGUYEN THI NGOC MAI | 01286049185	|  |
 |1513171| HUYNH LE THU THAO | 0977809039	|  |
-|1513177| BUI NGOC THIEN |0942276022	 |  |
+|1513177| BUI NGOC THIEN |0942276022	 |   thienbui2191997@gmail.com|
 |1513200| NGO BAO TRAM |01223895590 | khoahocsuyluan@gmail.com |
 |1513211| DUONG HONG TRUC | 01217837443	|duonghongtruc1897@gmail.com  |
 |1513212| LA THANH TRUC | 0933810845| thanhtrucla270397@gmail.com |
@@ -63,7 +63,7 @@
 |--|Prof. Chau Van Tao | |  cvtao@hcmus.edu.vn|
 |--|Assoc. Prof. Huynh Truc Phuong  | |htphuong@hcmus.edu.vn  |
 |--|Ph.D Vo Hong Hai|0903 830 100 | vhhai@hcmus.edu.vn |
-|--|MS. Nguyen Quoc Hung |0997.249.996 - 01234.345.045|nqhung@hcmus.edu.vn  |
+|--|MS. Nguyen Quoc Hung |0997.249.996 - 01234.345.045|nqhung@hcmus.edu.vn  | 
 |--|Ph.D Hoàng Thị Kiều Trang| |htktrang@hcmus.edu.vn  |
 |--|Ph.D Tran Nhan Giang || trannhangiang@gmail.com |
 |--|MS. Nguyễn Thị Cẩm Thu |0903 089 569 | ntcthu@hcmus.edu.vn |
@@ -76,7 +76,8 @@
 |--|MS. Nguyễn Văn Thắng |01203261636| nvthang@hcmus.edu.vn|
 |--|TS. BS. Nguyễn Xuân Cảnh * ThS. KS. Nguyễn Tấn Châu| |ntanchau@live.com|
 |--|Ths. KS. Nguyễn Thanh Hiển. * Ths. KS. Nguyễn Tấn Châu| 0989255890| nguyenthanhhienvl@gmail.com  - ntanchau@live.com|
-|--|Ths. Phan Long Hồ  - Ths. Lê Đình Hùng| 0918563609 - 09077540674| phanlongho@iph.org.vn |
+|--|Ths. Phan Long Hồ  | 0918563609 | phanlongho@iph.org.vn |
+|--| Ths. Lê Đình Hùng|  09077540674|  |
 |--|Ths. Phan Long Hồ -  Cn. Đỗ Quốc Trung |0918563609 - 0979849648| phanlongho@iph.org.vn |
 |--|ThS. Nguyễn Anh Tuấn| 0939 503466| natuan3584@gmail.com|
 ||ThS. Nguyễn Anh Tuấn| 0939 503466| natuan3584@gmail.com|
@@ -87,7 +88,10 @@
 ||Ths. Vũ Quân |0927667368 |vuquan0109@gmail.com|
 ||Ths. Nguyễn Văn Hà |0984501929||
 || ThS Dương Văn Đông -  KS. Nguyễn Thị Thuý Nhâm| |nguyennham08031982@gmail.com|
-
+||Ks. Ngô Trung Nghĩa| 0918218404 |ngtrngh@gmail.com|
+||Ths. Nguyễn Văn Hạnh | 0983665549||
+|| TS. Huỳnh Trúc Phương | 0974441865||
+||ThS. Đặng Thị Minh Tâm |0909661769 |mtampt@gmail.com|
 
 
 ```
