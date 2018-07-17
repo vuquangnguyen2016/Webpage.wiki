@@ -6,6 +6,8 @@
 #### Vu Quang Nguyen Corp &#169;2018 
 
 
+# News update 17.07.2018
+
 
 ##### DE TAI KHOA LUAN SV 2014
 [De tai khoa luan SV2014 ](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/attachments/1/vuquangnguyen2018/tailieu_hoctap/1531799732.2/1/DeTaiKhoaLuan_K2014_upweb_2017-9-13.pdf)
