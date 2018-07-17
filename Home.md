@@ -15,7 +15,8 @@
 
 ##### DE TAI KHOA LUAN SV 2015
 [Xem](vlhn-hcmus.com/thong-bao/bang-tin-bo-mon/787-danh-sach-d-tai-sinh-vien-khoa-2015.html)
-[Download](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/1/bieu-mau)
+
+[Bieu mau](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/1/bieu-mau)
 
 
 # Database contact
