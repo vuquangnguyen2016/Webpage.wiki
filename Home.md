@@ -64,7 +64,6 @@
 |--|Assoc. Prof. Huynh Truc Phuong  | |htphuong@hcmus.edu.vn  |
 |--|Ph.D Vo Hong Hai|0903 830 100 | vhhai@hcmus.edu.vn |
 |--|MS. Nguyen Quoc Hung |0997.249.996 - 01234.345.045|nqhung@hcmus.edu.vn  |
-|--| |0917657009 |  |
 |--|Ph.D Hoàng Thị Kiều Trang| |htktrang@hcmus.edu.vn  |
 |--|Ph.D Tran Nhan Giang || trannhangiang@gmail.com |
 |--|MS. Nguyễn Thị Cẩm Thu |0903 089 569 | ntcthu@hcmus.edu.vn |
@@ -72,6 +71,11 @@
 |--|MS. Le Hoang Chien | | lhchien@hcmus.edu.vn |
 |--|MS. Vo Hoang Nguyen | 0987645901| vhnguyen@hcmus.edu.vn |
 |--|MS. Nguyen Dien Quoc Bao | 01238338567 | ndqbao92@gmail.com|
+|--|MS. Huỳnh Thị Yến Hồng | 0168 996 0752 | htyhong@hcmus.edu.vn|
+|--|MS. Trương Hữu Ngân Thy |0168 863 6000| thnthy@hcmus.edu.vn|
+|--|MS. Nguyễn Văn Thắng |01203261636| nvthang@hcmus.edu.vn|
+|--|TS. BS. Nguyễn Xuân Cảnh * ThS. KS. Nguyễn Tấn Châu| |ntanchau@live.com|
+||Ths. KS. Nguyễn Thanh Hiển. * Ths. KS. Nguyễn Tấn Châu| 0989255890| nguyenthanhhienvl|
 
 
 
