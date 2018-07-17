@@ -79,7 +79,6 @@
 |--|Ths. Phan Long Hồ  - Ths. Lê Đình Hùng| 0918563609 - 09077540674| phanlongho@iph.org.vn |
 |--|Ths. Phan Long Hồ -  Cn. Đỗ Quốc Trung |0918563609 - 0979849648| phanlongho@iph.org.vn |
 |--|ThS. Nguyễn Anh Tuấn| 0939 503466| natuan3584@gmail.com|
-
 ||ThS. Nguyễn Anh Tuấn| 0939 503466| natuan3584@gmail.com|
 ||ThS. Dương Thanh Tài Thanh|0945569139|tai_phys@yahoo.com |
 ||ThS. Nguyễn Thị Trúc Linh | 01285097207 |nttlinh@hcmus.edu.vn|
