@@ -54,11 +54,22 @@
 |--|MS. Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
 |--|MS. Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
 |--|MS.  Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
-|--|Ph.D Tran Thien Thanh |09 08 57 58 51 |  |
+|--|Assoc. Prof. Tran Thien Thanh |09 08 57 58 51 |  |
 |--|Ph.D Le Hong Hai |0903830100 |  |
 |--|Ph.D Trinh Hoa Lang |0938071516 |  |
 |--|Ph.D Nguyen Thanh Lam |+84 168 855 7403 |  |
+|--|Assoc. Prof. Le Cong Hao |0917657009 |  |
+|--|Assoc. Prof. Truong Thi Hong Loan |0903 380 476 | tthloan@hcmus.edu.vn |
+|--|Prof. Chau Van Tao | |  cvtao@hcmus.edu.vn|
+|--|Assoc. Prof. Huynh Truc Phuong  | |htphuong@hcmus.edu.vn  |
+|--|Ph.D Vo Hong Hai|0903 830 100 | vhhai@hcmus.edu.vn |
 |--|Ph.D Le Cong Hao |0917657009 |  |
+|--|Ph.D Le Cong Hao |0917657009 |  |
+|--|Ph.D Le Cong Hao |0917657009 |  |
+|--|Ph.D Le Cong Hao |0917657009 |  |
+|--|Ph.D Le Cong Hao |0917657009 |  |
+|--|Ph.D Le Cong Hao |0917657009 |  |
+
 
 
 
