@@ -75,7 +75,10 @@
 |--|MS. Trương Hữu Ngân Thy |0168 863 6000| thnthy@hcmus.edu.vn|
 |--|MS. Nguyễn Văn Thắng |01203261636| nvthang@hcmus.edu.vn|
 |--|TS. BS. Nguyễn Xuân Cảnh * ThS. KS. Nguyễn Tấn Châu| |ntanchau@live.com|
-||Ths. KS. Nguyễn Thanh Hiển. * Ths. KS. Nguyễn Tấn Châu| 0989255890| nguyenthanhhienvl|
+|--|Ths. KS. Nguyễn Thanh Hiển. * Ths. KS. Nguyễn Tấn Châu| 0989255890| nguyenthanhhienvl@gmail.com  - ntanchau@live.com|
+|--|Ths. Phan Long Hồ  - Ths. Lê Đình Hùng| 0918563609 - 09077540674| phanlongho@iph.org.vn |
+|--|Ths. Phan Long Hồ -  Cn. Đỗ Quốc Trung |0918563609 - 0979849648| phanlongho@iph.org.vn |
+|--|ThS. Nguyễn Anh Tuấn| 0939 503466| natuan3584@gmail.com|
 
 
 
