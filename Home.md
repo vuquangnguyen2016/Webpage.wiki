@@ -53,22 +53,29 @@
 |1513007| Nguyen Thi Tuoi |+84 96 756 90 04|- VLCR |
 |--|MS. Nguyen Dien Quoc Bao |01238338567 |STK - Agribank 6380215012601  |
 |--|MS. Huynh Thanh Nhan |0919 786 248 |Giao vu khoa  |
-|--|MS.  Huynh Nguyen Phong Thu |+84 90 312 25 20 | hnpthunel@gmail.com  |
-|--|Assoc. Prof. Tran Thien Thanh |09 08 57 58 51 |  |
-|--|Ph.D Le Hong Hai |0903830100 |  |
-|--|Ph.D Trinh Hoa Lang |0938071516 |  |
+|--|MS.  Huynh Nguyen Phong Thu |0903122520 | hnpthunel@gmail.com  -  hnpthu@hcmus.edu.vn | 
+|--|Assoc. Prof. Tran Thien Thanh |0908575851 | ttthanh@hcmus.edu.vn |
+|--|Ph.D Le Hong Hai |0903830100 | vhhai@hcmus.edu.vn |
+|--|Ph.D Trinh Hoa Lang |0938071516 | thlang@hcmus.edu.vn |
 |--|Ph.D Nguyen Thanh Lam |+84 168 855 7403 |  |
-|--|Assoc. Prof. Le Cong Hao |0917657009 |  |
+|--|Assoc. Prof. Le Cong Hao |0917657009 | lchao@hcmus.edu.vn |
 |--|Assoc. Prof. Truong Thi Hong Loan |0903 380 476 | tthloan@hcmus.edu.vn |
 |--|Prof. Chau Van Tao | |  cvtao@hcmus.edu.vn|
 |--|Assoc. Prof. Huynh Truc Phuong  | |htphuong@hcmus.edu.vn  |
 |--|Ph.D Vo Hong Hai|0903 830 100 | vhhai@hcmus.edu.vn |
-|--|Ph.D Le Cong Hao |0917657009 |  |
-|--|Ph.D Le Cong Hao |0917657009 |  |
-|--|Ph.D Le Cong Hao |0917657009 |  |
-|--|Ph.D Le Cong Hao |0917657009 |  |
-|--|Ph.D Le Cong Hao |0917657009 |  |
-|--|Ph.D Le Cong Hao |0917657009 |  |
+|--|MS. Nguyen Quoc Hung |0997.249.996 - 01234.345.045|nqhung@hcmus.edu.vn  |
+|--| |0917657009 |  |
+|--|Ph.D Hoàng Thị Kiều Trang| |htktrang@hcmus.edu.vn  |
+|--|Ph.D Tran Nhan Giang || trannhangiang@gmail.com |
+|--|MS. Nguyễn Thị Cẩm Thu |0903 089 569 | ntcthu@hcmus.edu.vn |
+|--|MS. Nguyễn Duy Thông | | ngdthong@hcmus.edu.vn |
+|--|MS. Le Hoang Chien | | lhchien@hcmus.edu.vn |
+|--|MS. Vo Hoang Nguyen | 0987645901| vhnguyen@hcmus.edu.vn |
+|--|MS. Nguyen Dien Quoc Bao | 01238338567 | ndqbao92@gmail.com|
+
+
+
+
 
 
 
