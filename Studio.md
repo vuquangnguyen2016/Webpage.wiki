@@ -10,6 +10,42 @@
 |THUC HANH | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#thuc-hanh-chuyen-de)|
 |Vu Quang Nguyen | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#vu-quang-nguyen----1523030)|
 
+## HINH ANH THUC TAP DA LAT - LE NGOC THAI
+![ttdl 337](https://user-images.githubusercontent.com/41269309/43073079-855c83fc-8ea2-11e8-87e7-7ced4ea54eeb.JPG)
+![ttdl 125](https://user-images.githubusercontent.com/41269309/43073080-8593143a-8ea2-11e8-961d-34ca8f8f9822.JPG)
+![ttdl 95](https://user-images.githubusercontent.com/41269309/43073082-85c9c390-8ea2-11e8-9a07-251dc023d1f5.JPG)
+![ttdl 678](https://user-images.githubusercontent.com/41269309/43073083-8609d26e-8ea2-11e8-8883-54018ecf6de0.JPG)
+![ttdl 153](https://user-images.githubusercontent.com/41269309/43073084-864d6916-8ea2-11e8-9f6a-c8f5ad88bf04.JPG)
+![ttdl 138](https://user-images.githubusercontent.com/41269309/43073085-8681100e-8ea2-11e8-81ea-efef89329b7d.JPG)
+![ttdl 481](https://user-images.githubusercontent.com/41269309/43073086-86b59a4a-8ea2-11e8-84e2-8d94d35dd140.JPG)
+![ttdl 101](https://user-images.githubusercontent.com/41269309/43073087-86ec27d6-8ea2-11e8-8c80-be477fdb5094.JPG)
+![ttdl 616](https://user-images.githubusercontent.com/41269309/43073088-8721af3c-8ea2-11e8-8a63-bf04dfdcc9c2.JPG)
+![ttdl 445](https://user-images.githubusercontent.com/41269309/43073090-8755f27e-8ea2-11e8-8c5e-11d78c5fc7bc.JPG)
+![ttdl 89](https://user-images.githubusercontent.com/41269309/43073091-878e662c-8ea2-11e8-89e7-db3bee2a9110.JPG)
+![ttdl 573](https://user-images.githubusercontent.com/41269309/43073092-87c2c0ac-8ea2-11e8-9ae7-6ff20bb79c8e.JPG)
+![ttdl 30](https://user-images.githubusercontent.com/41269309/43073093-87f97480-8ea2-11e8-92df-d2ae2f64d671.jpg)
+![ttdl 683](https://user-images.githubusercontent.com/41269309/43073094-882e039e-8ea2-11e8-9203-293a0e917387.JPG)
+![ttdl 10](https://user-images.githubusercontent.com/41269309/43073095-8862f61c-8ea2-11e8-8f18-cb58ed5c6180.JPG)
+![ttdl 12](https://user-images.githubusercontent.com/41269309/43073096-8896bc5e-8ea2-11e8-81aa-049b043a85af.JPG)
+![ttdl 11](https://user-images.githubusercontent.com/41269309/43073098-88cbc994-8ea2-11e8-938b-544a28073f5e.JPG)
+![ttdl 2](https://user-images.githubusercontent.com/41269309/43073099-88fdc0fc-8ea2-11e8-907b-128a1beb3cc2.JPG)
+![ttdl 13](https://user-images.githubusercontent.com/41269309/43073100-89319cd8-8ea2-11e8-9d9b-9ccc0c27bbe6.JPG)
+![ttdl 3](https://user-images.githubusercontent.com/41269309/43073101-89637b90-8ea2-11e8-871d-6815dc6025f2.JPG)
+![ttdl 14](https://user-images.githubusercontent.com/41269309/43073102-8994bca0-8ea2-11e8-8a24-4d1579145414.JPG)
+![ttdl 16](https://user-images.githubusercontent.com/41269309/43073103-89c71eca-8ea2-11e8-987d-1aca194fe5ce.jpg)
+![ttdl 130](https://user-images.githubusercontent.com/41269309/43073104-89fb62d4-8ea2-11e8-8051-0480b5f31d38.JPG)
+![ttdl 17](https://user-images.githubusercontent.com/41269309/43073105-8a2f314a-8ea2-11e8-9b8f-97986691cb8a.jpg)
+![ttdl 35](https://user-images.githubusercontent.com/41269309/43073106-8a610652-8ea2-11e8-8240-aca4802acbf5.JPG)
+![ttdl 41](https://user-images.githubusercontent.com/41269309/43073108-8a9460d8-8ea2-11e8-9bea-60c1bfbfd7d8.JPG)
+![ttdl 295](https://user-images.githubusercontent.com/41269309/43073109-8ac91c06-8ea2-11e8-98c2-5b9ae3aef47f.JPG)
+![ttdl 1](https://user-images.githubusercontent.com/41269309/43073111-8afd1470-8ea2-11e8-92e8-b647d2657276.JPG)
+![ttdl 93](https://user-images.githubusercontent.com/41269309/43073112-8b31cfee-8ea2-11e8-9c7e-3228052cdd0f.JPG)
+
+
+<!--LE NGOC THAI-->
+
+
+
 
 <!--NGO BAO TRAM - THUC TAP DA LAT-->
 ### COPYRIGHT by Ngo Bao Tram - 1513200
