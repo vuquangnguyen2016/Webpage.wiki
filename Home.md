@@ -12,6 +12,9 @@
 
 #### KTHN - 2015
 
+***
+
+
 |STT        |Thu 2 | Thu 3| Thu 5 | Thu 6 | 
 |:--:       |:--:  |:--:  |:--:   |:--:   |
 |07.30 - 09.30|<!--Thu 2-->|May Gia Toc   | UD Tin Hoc <br/> **H1** |UD  KTHN <br/> Cong nghiep <br/> **H2**|
@@ -19,7 +22,10 @@
 |13.00-17.00|Thuc tap KTHN <br/> **PTN - H2** |UD KTHN <br/>Nong Nghiep <br/> **P.NCS**|   |<!-- Thu 5-->|<!-- Thu 6-->|
 
 
+***
 
+<br/>
+<br/>
 # News update 17.07.2018
 
 
