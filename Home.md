@@ -6,6 +6,20 @@
 #### Vu Quang Nguyen Corp &#169;2018 
 
 
+# News update 15.08.2018
+
+### THOI KHOA BIEU 2018 - 2019
+
+#### KTHN - 2015
+
+|STT        |Thu 2 | Thu 3| Thu 5 | Thu 6 | 
+|:--:       |:--:  |:--:  |:--:   |:--:   |
+|07.30 - 09.30|<!--Thu 2-->|May Gia Toc|  |<!-- Thu 5-->|<!-- Thu 6-->|
+|09.30 - 11.30|Thuc tap KTHN|UDKTHN|  |<!-- Thu 5-->|<!-- Thu 6-->|
+|13.00-17.00|Thuc tap KTHN |UDKTHN|   |<!-- Thu 5-->|<!-- Thu 6-->|
+
+
+
 # News update 17.07.2018
 
 
