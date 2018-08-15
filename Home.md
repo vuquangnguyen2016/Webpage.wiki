@@ -9,7 +9,7 @@
 # News update 15.08.2018
 
 ### THOI KHOA BIEU 2018 - 2019
-**Download**: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage/files/2290715/TKB.HK1.2018-2019.pdf)
+_Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage/files/2290715/TKB.HK1.2018-2019.pdf)
 #### KTHN - 2015
 
 ***
