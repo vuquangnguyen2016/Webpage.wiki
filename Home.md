@@ -37,7 +37,7 @@
 |:--:       |:--:  |:--:  |:--:   |:--:   |
 |07.30 - 09.30|<!--Thu 2-->|May Gia Toc  <br/> **H2**   | VL Hat CB <br/> **H1** |UD  KTHN <br/> Cong nghiep <br/> **H2**|
 |09.30 - 11.30|<!--Thu 2-->|<!-- Thu 3--> | <!--Thu 5-->  | UD  KTHN <br/> Cong nghiep <br/> **H2**|
-|13.00 - 17.00|Thuc tap KTHN <br/> **PTN - H2** |<!-- Thu 3-->|   |PP Phan Tich <br/> Hat Nhan <br/> **H2**|<!-- Thu 6-->|
+|13.00 - 17.00|Thuc tap KTHN <br/> **PTN - H2** |<!-- Thu 3-->|PP Phan Tich <br/> Hat Nhan <br/> **H2**|<!-- Thu 6-->|
 
 
 ***
