@@ -144,3 +144,39 @@ _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage
 ||ThS. Đặng Thị Minh Tâm |0909661769 |mtampt@gmail.com|
 
 
+
+
+
+Người còn có thể sử dụng thông thạo khá nhiều ngoại ngữ khác nữa như: tiếng Thái, tiếng Tây Ban Nha, tiếng Ả Rập, tiếng của rất nhiều dân tộc thiểu số Việt Nam… Vốn ngoại ngữ đó của Bác tất cả đều xuất phát từ sự khổ công luyện tập. Vậy Người đã học ngôn ngữ nước ngoài bằng các phương pháp nào?
+
+Bác Hồ đã học ngoại ngữ: tiếng Pháp như thế nào?
+Tới Pháp, đối với Bác, kể từ thời điểm đó mọi việc từ sinh hoạt hàng ngày, tới công việc, nhằm mục đích tìm ra con đường cứu nước, cứu dân đều phải sử dụng bằng tiếng Pháp. Bác đặt mục tiêu học ngoại ngữ là Pháp. Vì thế, nếu không biết tiếng Pháp thì đó là “trở ngại lớn nhất trên con đường tìm đường cứu nước, cứu dân”. Bác đặt ra quyết tâm: “Nhất định phải học viết cho kỳ được”. Dù trong hoàn cảnh khó khăn, Người vẫn tìm ra phương pháp học ngôn ngữ nước ngoài này.
+
+Học tiếng Pháp từ người Pháp
+Trên chuyến tàu sang Pháp, mỗi lúc rảnh rỗi, Bác đều tìm đến hai người lính trẻ được giải ngũ đi cùng chuyến tàu để học đọc và viết tiếng Pháp. Họ cho Bác mượn những quyển sách nhỏ in tiếng Pháp. Cái này là gì? Đồ vật kia là gì?  Bác đều chỉ tay hỏi người Pháp để được giải thích về ngôn ngữ. Sau đó Bác viết vào một mẩu giấy, dán vào chỗ hay để ý nhất để tranh thủ vừa làm, vừa học. Có khi Bác viết hẳn vào cánh tay. Tối tối sau khi đi làm về, Bác rửa tay, rồi lại ghi những từ mới vào. Học được chữ nào, Bác ghép chúng lại thành câu thực hành ngay.
+
+Học tiếng Pháp từ nghề viết báo
+Ban đầu, Bác tập ghép một vài từ, sau ghép thành đoạn, dần dần Người tập viết thành bài dài. Một thời gian sau, Bác tìm đến các tờ báo của Pháp để xin được viết bài đăng báo. Sau mỗi bài báo viết bằng tiếng Pháp, Bác đều chép thành 2 bản.  Một bản Người lưu giữ lại, còn bản kia gửi cho Toà soạn.
+
+Bác nói với mọi người trong Toà soạn rằng: “Tôi rất sung sướng nếu bài viết này của tôi được đăng, nhưng dù thế nào cũng xin các đồng chí sửa lỗi tiếng Pháp cho tôi”. Sau mỗi lần bài viết của Bác được đăng báo, Bác vui mừng khôn xiết. Bên cạnh đó, Người lại cẩn thận xem lại từng câu từng chữ, xem bài viết của mình đúng sai chỗ nào, Toà soạn báo đã sửa lại cho mình như thế nào. Theo chỉ dẫn của những chủ bút, Bác tập viết đi viết lại, khi thì viết diễn giải ra cho dài, khi lại viết ngắn lại cho súc tích…
+
+Học tiếng Pháp từ thú vui đọc sách
+Sau mỗi ngày làm việc, Bác lại tranh thủ đọc vài trang tiểu thuyết. Điều đó giúp Bác vừa giải trí, thư giãn đầu óc lại vừa là tự trau dồi kiến thức. Bác thường tìm đọc những tác phẩm của Tônxtôi để học tập cách viết, cách lập luận. Sau đó Người tập viết những bài phóng sự. Sáng nào Bác cũng viết từ 5 giờ đến 6 giờ rưỡi, tới 7 giờ Bác lại bắt tay vào công việc. Dù trời nóng hay rét Bác cũng không nản chí.
+
+Năm 1922, Bác đã trở thành chủ bút của tờ báo “Người cùng khổ” viết bằng 3 thứ tiếng. Tên báo bằng tiếng Pháp đặt ở giữa. Chữ Ả Rập bên trái và bên phải là chữ Hán. Tất cả đều do Bác viết. Do Toà soạn báo không có Ban biên tập thường xuyên, nên nhiều khi Bác phải “cáng đáng” mọi việc từ khâu sửa chữa, biên tập bài vở, tới khâu bán báo.
+
+Bác Hồ đã học ngoại ngữ: Tiếng Anh như thế nào?
+Biết tiếng Pháp rồi, Bác đã tìm sang tận đất nước Anh. Đặt chân lên đất nước Anh Bác đã tìm ngay cho mình một công việc để làm.
+
+Thường ngày Bác phải làm từ 8 giờ sáng tới 12 giờ, chiều từ 5 giờ tới 10 giờ đêm. Bác dành dụm để có chút tiền mua sách vở. Phương tiện học duy nhất của Người cũng chỉ có vài quyển vở và một cây bút chì.
+
+Mỗi điểm đến đều là một trường Đại Học
+Sớm chiều Bác ra Vườn hoa Haydơ, nơi có nhiều cây to, cột đèn xưa để tự học. Bác thường ra đó để học “vì ở đó thời tiết thường rất lạnh, nên khi học sẽ không thể buồn ngủ được”. Dành dụm tất cả số tiền kiếm được Bác cùng với vị Giáo sư người Ý học thêm tiếng Anh vào buổi cuối tuần. Bác đã tận dụng mọi nơi, mọi lúc có thể để học tiếng Anh. Rơ-nê-Đi-pét đã viết về Bác trên tờ báo “Phong trào” rằng: “Trên đường đi tìm hiểu thế giới, ở mỗi nơi tàu dừng lại, đối với anh Ba đều là một trường Đại học. Ở đó, anh đã trực tiếp thu lượm được những hiểu biết.”
+
+Học tiếng Anh qua lịch sử đất nước
+Trong thời gian ở London, Bác đã làm nhiều nghề khác nhau để có tiền ăn học. Bác đã dành nhiều thời giờ để nghiên cứu lịch sử thế giới. Bác học tiếng Anh và suy nghĩ về tương lai của các dân tộc thuộc địa. Người thường tìm hiểu nền văn hoá và lịch sử nước Anh, Mỹ. Riêng tài liệu nói về Mỹ của Bác đã lên đến hàng mấy trăm bài. Trong đó có các thể loại khác nhau, đề cập toàn diện và sâu sắc đến nước Mỹ. Với Bác, việc đọc nhiều sách báo của Mỹ, học tiếng Anh để hiểu tường tận hơn thế giới và để lãnh đạo cách mạng một cách khoa học hơn…
+
+Kết Luận
+Học ngoại ngữ cần nhất là sự chăm chỉ luyện tập với sự ham học hỏi. Chúc các bạn luôn giữ được sự đam mê với ngôn ngữ để chinh phục nhiều hơn.
+
+Chúc các bạn học ngoại ngữ hiệu quả!
