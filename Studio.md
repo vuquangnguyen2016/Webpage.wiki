@@ -167,9 +167,12 @@
 ![logo-khtn](https://user-images.githubusercontent.com/36990033/40307520-0a1c4dea-5d2d-11e8-988c-4a411f58b579.png)
 ![untitled-1](https://user-images.githubusercontent.com/36990033/40307521-0a4ce5ea-5d2d-11e8-945e-b0c64794d321.png)
 ![signature](https://user-images.githubusercontent.com/36990033/40543739-ecbbeb68-604f-11e8-9375-5a3eda4c41bd.jpg)
+<!--Track3-->
 
 
 
+<!--UPDATE HINH ANH - VUQUANGNGUYEN2018-->
+![VU QUANG NGUYEN - UPDATE 2018.08.19](https://user-images.githubusercontent.com/36990033/44306816-75c9ae00-a3c0-11e8-9c96-6f84185c5a61.jpg)
 
 
 
