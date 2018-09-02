@@ -9,6 +9,7 @@
 |TU THIEN TRA VINH|[link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#tra-vinh---tu-thien)|
 |THUC HANH | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#thuc-hanh-chuyen-de)|
 |Vu Quang Nguyen | [Link](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#vu-quang-nguyen----1523030)|
+|Track - Secret|[Xem ngay](https://github.com/vuquangnguyen2016/Webpage/wiki/Studio#dim_hang)|
 
 ## HINH ANH THUC TAP DA LAT - LE NGOC THAI
 
@@ -883,6 +884,8 @@
 
 
 # Dim_hang
+
+01. Duong Hong Truc 
 <!--Track Duong Truc-->
 ![11251049_717234321755285_4421866398024097907_n](https://user-images.githubusercontent.com/41269309/44953198-f78b0280-aebb-11e8-9e63-0348ec1f8d4a.jpg)
 ![11351395_647422745393812_7384889490100851257_n](https://user-images.githubusercontent.com/41269309/44953199-f78b0280-aebb-11e8-9a66-7da92502adf6.jpg)
