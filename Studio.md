@@ -118,8 +118,24 @@
 
 <!--LE NGOC THAI-->
 
+<!--Track Bo sung - Le Ngoc Thai -->
+
+![ttdl 367](https://user-images.githubusercontent.com/41269309/44952294-7ecd7b80-aea6-11e8-9c53-3cd213b64220.JPG)
+![ttdl 404](https://user-images.githubusercontent.com/41269309/44952295-7ecd7b80-aea6-11e8-8ff0-1ce0c80f3b41.JPG)
+![ttdl 70](https://user-images.githubusercontent.com/41269309/44952296-7f661200-aea6-11e8-8c11-c14dd80c734b.JPG)
+![ttdl 149](https://user-images.githubusercontent.com/41269309/44952297-7f661200-aea6-11e8-9eed-ce12eeec767c.JPG)
+![ttdl 66](https://user-images.githubusercontent.com/41269309/44952298-7ffea880-aea6-11e8-9354-c4aa3e92bd0f.JPG)
+![ttdl 436](https://user-images.githubusercontent.com/41269309/44952299-7ffea880-aea6-11e8-92b5-d9404e74888b.JPG)
+![ttdl 600](https://user-images.githubusercontent.com/41269309/44952300-7ffea880-aea6-11e8-9091-dd4cb2f56138.JPG)
+![ttdl 408](https://user-images.githubusercontent.com/41269309/44952301-80973f00-aea6-11e8-845c-befb019e4f0b.JPG)
+![ttdl 480](https://user-images.githubusercontent.com/41269309/44952302-80973f00-aea6-11e8-800b-d2ad6cf00300.JPG)
+![ttdl 616](https://user-images.githubusercontent.com/41269309/44952303-80973f00-aea6-11e8-8e12-7328c224be17.JPG)
+![ttdl 414](https://user-images.githubusercontent.com/41269309/44952304-812fd580-aea6-11e8-8a46-86b79a768526.JPG)
+![ttdl 412](https://user-images.githubusercontent.com/41269309/44952305-812fd580-aea6-11e8-9ce0-52ee1cf73f33.JPG)
+![ttdl 676](https://user-images.githubusercontent.com/41269309/44952306-812fd580-aea6-11e8-8e77-ab918635cb43.JPG)
 
 
+<!--Ending Track Bo sung -->
 
 <!--NGO BAO TRAM - THUC TAP DA LAT-->
 ### COPYRIGHT by Ngo Bao Tram - 1513200
