@@ -28,6 +28,8 @@ Thoi khoa bieu khoa Toan :
 ### THOI KHOA BIEU 2018 - 2019
 _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage/files/2290715/TKB.HK1.2018-2019.pdf)
 #### KTHN - 2015
+**Download _ TBKhoa**: <!-- THOI KHOA BIEU KHOA Vat ly _2018-->
+[TKB_KhoaVatly](https://github.com/vuquangnguyen2018/Document_Main/files/2357273/TKB_HK_I__2018-2019_Vat_ly_va_KTHN_cap_nhat_28-08.1.xlsx)
 
 
 ***
