@@ -22,7 +22,7 @@ Thoi khoa bieu khoa Toan :
 |Wed 12.30-15.40|B43|Le Van Ngoc|VL-VLKT|Dien Dong Luc|
 |Wed 07.30-11.30|**E302**|DH KHXH NV |VL-VLKT|NL CN Mac Lenin|
 |Fri 09.30-11.30|E302|LT Cang & NH Nha|VL-VLKT|Cac PP Toan Ly|
-
+|Sun 09.00 - 11.30|E202B|Tran Tuan Anh|Toan Tin UD|Data Mining |
 
 ***
 # News update 15.08.2018
