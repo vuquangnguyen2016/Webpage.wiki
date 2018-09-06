@@ -19,7 +19,9 @@ Thoi khoa bieu khoa Toan :
 |Tue 12.30-15.00|E404|Tran Duy Hien|Tai Chinh|Mo Hinh tai chinh|
 |Tue 06.40-09.30|B37|Tran Anh Tuan (A)|Toan tin UD|Thiet ke web|
 |Wed 06.40-09.30|E302|Tran Anh Tuan (A)|Toan tin UD|Thiet ke mang|
-
+|Wed 12.30-15.40|B43|Le Van Ngoc|VL-VLKT|Dien Dong Luc|
+|Wed 07.30-11.30|E302|DH KHXH NV|VL-VLKT|NL CN Mac Lenin|
+|Fri 09.30-11.30|E302|LT Cang & NH Nha|VL-VLKT|Cac PP Toan Ly|
 
 
 ***
