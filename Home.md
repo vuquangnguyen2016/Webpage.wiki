@@ -5,12 +5,23 @@
 ##### [twitter](https://twitter.com/vuqnguyen2016) - [Linkedin](https://vn.linkedin.com/in/vuquangnguyen2016/) - [Youtube](https://www.youtube.com/channel/UCiL_KPDXYNx0IXU4r4iLIoQ) - [Facebook](https://www.facebook.com/vuquangnguyen2018a) - [Gmail](vuquangnguyen2016@gmail.com)  - Contact with us:  01208611883
 #### Vu Quang Nguyen Corp &#169;2018 
 
+# News update 06.09.2018
+Thoi khoa bieu khoa Toan : 
+[Download here](https://github.com/vuquangnguyen2018/Document_Main/files/2357179/TKB.HK1.2018.-2019.Khoa.Toan.-.Tin.hoc.xlsx)
 
+
+|Time|Room|Teacher|Class|Note|
+|:--:|:--:|:--:|
+|07.00 - 08.30|E302|Ta Thi Nguyet Nga|Su pham Toan|Toan bang tieng anh 1 |
+
+
+***
 # News update 15.08.2018
 
 ### THOI KHOA BIEU 2018 - 2019
 _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage/files/2290715/TKB.HK1.2018-2019.pdf)
 #### KTHN - 2015
+
 
 ***
 
