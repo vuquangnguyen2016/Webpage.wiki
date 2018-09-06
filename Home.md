@@ -13,6 +13,13 @@ Thoi khoa bieu khoa Toan :
 |Time|Room|Teacher|Class|Note|
 |:--:|:--:|:--:|:--:|:--:|
 |Fri 07.00 - 08.30|E302|Ta Thi Nguyet Nga|Su pham Toan|Toan bang tieng anh 1 |
+|Wed 07.30 - 09.30|E403|Ta Thi Nguyet Nga|Su pham Toan|UD Toan Cao cap |
+|Thus 06.40 - 09.30|B37|Tran Tuan Anh (A)|Phuong Phap toan|Nhan dang mau  |
+|Tue & Thus 09.00-11.00|F207|Vo Van Tan|Giai tich|Giai tich Ham|
+|Tue 12.30-15.00|E404|Tran Duy Hien|Tai Chinh|Mo Hinh tai chinh|
+|Tue 06.40-09.30|B37|Tran Anh Tuan (A)|Toan tin UD|Thiet ke web|
+|Wed 06.40-09.30|E302|Tran Anh Tuan (A)|Toan tin UD|Thiet ke mang|
+
 
 
 ***
