@@ -63,6 +63,10 @@ _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage
 
 
 ***
+#### THOI KHOA BIEU CD CNTT
+<!-- THOI KHOA BIEU CD CNTT-->
+
+![40202716_565162363899411_4845312357926174720_n](https://user-images.githubusercontent.com/41269309/45162193-424d9880-b1a2-11e8-9dcf-ee6133780e81.jpg)
 
 <br/>
 <br/>
@@ -71,10 +75,6 @@ _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage
 # News update 17.07.2018
 
 ***
-#### THOI KHOA BIEU CD CNTT
-<!-- THOI KHOA BIEU CD CNTT-->
-
-![40202716_565162363899411_4845312357926174720_n](https://user-images.githubusercontent.com/41269309/45162193-424d9880-b1a2-11e8-9dcf-ee6133780e81.jpg)
 
 ##### DE TAI KHOA LUAN SV 2014
 [Xem ](https://bitbucket.org/vuquangnguyen2018/tailieu_hoctap/issues/attachments/1/vuquangnguyen2018/tailieu_hoctap/1531799732.2/1/DeTaiKhoaLuan_K2014_upweb_2017-9-13.pdf)
