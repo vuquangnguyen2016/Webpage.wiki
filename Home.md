@@ -11,7 +11,7 @@ Thoi khoa bieu khoa Toan :
 
 
 |Time|Room|Teacher|Class|Note|
-|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--:|:--:|
 |07.00 - 08.30|E302|Ta Thi Nguyet Nga|Su pham Toan|Toan bang tieng anh 1 |
 
 
