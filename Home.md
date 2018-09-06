@@ -10,9 +10,9 @@ Thoi khoa bieu khoa Toan :
 [Download here](https://github.com/vuquangnguyen2018/Document_Main/files/2357179/TKB.HK1.2018.-2019.Khoa.Toan.-.Tin.hoc.xlsx)
 
 
-|Time|Room|Teacher|Class|Note|
-|:--:|:--:|:--:|:--:|:--:|
-|07.00 - 08.30|E302|Ta Thi Nguyet Nga|Su pham Toan|Toan bang tieng anh 1 |
+|Day|Time|Room|Teacher|Class|Note|
+|:--:|:--:|:--:|:--:|:--:|:--:|
+|Fri|07.00 - 08.30|E302|Ta Thi Nguyet Nga|Su pham Toan|Toan bang tieng anh 1 |
 
 
 ***
