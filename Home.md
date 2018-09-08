@@ -9,6 +9,8 @@
 ### News UPDATE - 08.09.2018
 ## Giao trinh va tai lieu HOC KI 7 - 2018 : [Xem Github ](https://github.com/vuquangnguyen2018/HocKi7---2018)
 ## My Repository: [Station](https://github.com/vuquangnguyen2016/station)
+## Trung tam du lieu [GoogleDrive](https://drive.google.com/open?id=0Bz6XJs6zpII1MVNyVGZiLXhkeUk)
+## Thu vien [Github](https://github.com/vuquangnguyen2016/Webpage/wiki/Thu-vien)
 ***
 
 
