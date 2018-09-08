@@ -1,8 +1,7 @@
 # Vu Quang Nguyen &#174; 2018 
 ###  HCMUS - Physics: Nuclear of Engineering - No. 1523030 
 
-##### [twitter](https://twitter.com/vuqnguyen2016) - [Linkedin](https://vn.linkedin.com/in/vuquangnguyen2016/) - [Youtube](https://www.youtube.com/channel/UCiL_KPDXYNx0IXU4r4iLIoQ) - [Facebook](https://www.facebook.com/vuquangnguyen2018a) - [Gmail](vuquangnguyen2016@gmail.com)  - Contact with us:  01208611883
-#### Vu Quang Nguyen Corp &#169;2018 
+
 
 
 ***
@@ -177,6 +176,10 @@ _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage
 || TS. Huỳnh Trúc Phương | 0974441865||
 ||ThS. Đặng Thị Minh Tâm |0909661769 |mtampt@gmail.com|
 
+
+***
+##### [twitter](https://twitter.com/vuqnguyen2016) - [Linkedin](https://vn.linkedin.com/in/vuquangnguyen2016/) - [Youtube](https://www.youtube.com/channel/UCiL_KPDXYNx0IXU4r4iLIoQ) - [Facebook](https://www.facebook.com/vuquangnguyen2018a) - [Gmail](vuquangnguyen2016@gmail.com)  - Contact with us:  01208611883
+#### Vu Quang Nguyen Corp &#169;2018 
 
 
 
