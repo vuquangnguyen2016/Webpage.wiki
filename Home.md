@@ -1,9 +1,18 @@
 # Vu Quang Nguyen &#174; 2018 
 ###  HCMUS - Physics: Nuclear of Engineering - No. 1523030 
 
-
 ##### [twitter](https://twitter.com/vuqnguyen2016) - [Linkedin](https://vn.linkedin.com/in/vuquangnguyen2016/) - [Youtube](https://www.youtube.com/channel/UCiL_KPDXYNx0IXU4r4iLIoQ) - [Facebook](https://www.facebook.com/vuquangnguyen2018a) - [Gmail](vuquangnguyen2016@gmail.com)  - Contact with us:  01208611883
 #### Vu Quang Nguyen Corp &#169;2018 
+
+
+***
+
+### GIAO TRINH - HOC KI 7: [View](https://drive.google.com/drive/u/1/folders/1LSMJvKOUMY5Ud94uWuMEMVRoc1Op7JTb)
+<br/>
+
+**Giao trinh Update Github**
+***
+
 
 # News update 06.09.2018
 Thoi khoa bieu khoa Toan : 
