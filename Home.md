@@ -8,8 +8,7 @@
 ***
 
 ### News UPDATE - 08.09.2018
-## Giao trinh va tai lieu HOC KI 7 - 2018 : 
-  [Xem Github ](https://github.com/vuquangnguyen2018/HocKi7---2018)
+## Giao trinh va tai lieu HOC KI 7 - 2018 : [Xem Github ](https://github.com/vuquangnguyen2018/HocKi7---2018)
 ***
 
 
