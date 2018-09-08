@@ -8,3 +8,4 @@
 |6|Giao trinh Vat ly phong xa|Truong Thi Hong Loan|VLHN|[Getlink](https://drive.google.com/open?id=1VKbwpnaswsTgYJxhji_5tZRrkpdfEF4e)|
 |7|Co hoc ly thuyet|Trinh Anh Ngoc|Toan-Tin|[Getlink](https://drive.google.com/open?id=1CGCAlfPrgi_3PC5lKz7oB7tWZd7LFsF0)|
 |8|Introduction_to_Quantum_mechanics_2nd_Ed|Griffiths-|VL|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1RGJtSm5qSFJFUEE)|
+|9|A_First_Course_in_Probability_8th_Edition|Rose|VL|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1eXIzekVtbWgwdW8)|
