@@ -10,7 +10,7 @@
 ### GIAO TRINH - HOC KI 7: [View](https://drive.google.com/drive/u/1/folders/1LSMJvKOUMY5Ud94uWuMEMVRoc1Op7JTb)
 <br/>
 
-**Giao trinh Update Github**
+## Giao trinh Update Github:  [Xem ](https://github.com/vuquangnguyen2018/HocKi7---2018)
 ***
 
 
