@@ -41,6 +41,8 @@ _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage
 
 **Download _ TBKhoa**: <!-- THOI KHOA BIEU KHOA Vat ly _2018-->
 [TKB_KhoaVatly](https://github.com/vuquangnguyen2018/Document_Main/files/2357273/TKB_HK_I__2018-2019_Vat_ly_va_KTHN_cap_nhat_28-08.1.xlsx)
+**Download Thoi khoa bieu CNTT**: <!--Thoi khoa bieu khoa CNTT-->
+[Download](https://github.com/vuquangnguyen2018/Studio/files/2363418/CQ_TKB_LT_va_TH_HK1_1819.pdf)
 
 #### KTHN - 2015
 ***
