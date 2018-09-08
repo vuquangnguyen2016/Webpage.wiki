@@ -4,3 +4,5 @@
 |2|THUC TAP CHUYEN DE 1|Bo mon VLHN|VLHN|[Getlink](https://drive.google.com/open?id=1r_ekll-QKGZwOqB4qY02_FvSzJ5aURY5)|
 |3|Mathematical Methods in the Physical Sciences| Mary Boas |VLHN|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1ejNLQ1FCc2hsbTg)|
 |4|Vector_calculus_4ed|Colley_S.J._|VLHN|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1elFMLVFyNnBGT1k)|
+|5|Introduction Electrodynamics-4ed|Griffiths-|VLHN|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1cU94eC1LZjhWZDA)|
+|6|Giao trinh Vat ly phong xa|Truong Thi Hong Loan|VLHN|[Getlink](https://drive.google.com/open?id=1VKbwpnaswsTgYJxhji_5tZRrkpdfEF4e)|
