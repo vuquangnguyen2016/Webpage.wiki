@@ -1,3 +1,6 @@
 |STT|TEN SACH|Tac gia|NGANH|DOWNLOAD|
 |:--:|:--:|:--:|:--:|:--:|
 |1|Cac phuong phap phan tich hat nhan|Huynh Truc Phuong|VLHN|[Getlink](https://drive.google.com/open?id=14OS7Mn819cPo41E78Glurvln6Mp_S73g)|
+|2|THUC TAP CHUYEN DE 1|Bo mon VLHN|VLHN|[Getlink](https://drive.google.com/open?id=1r_ekll-QKGZwOqB4qY02_FvSzJ5aURY5)|
+|3|Mathematical Methods in the Physical Sciences| Mary Boas |VLHN|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1ejNLQ1FCc2hsbTg)|
+|4|Vector_calculus_4ed|Colley_S.J._|VLHN|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1elFMLVFyNnBGT1k)|
