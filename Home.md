@@ -135,6 +135,11 @@ _Download_: [TKB HK1 2018-2019.pdf](https://github.com/vuquangnguyen2016/Webpage
 |1513212| LA THANH TRUC | 0933810845| thanhtrucla270397@gmail.com |
 |1513230| NGUYEN THI THAO VY | 01286389345	|  |
 |1513052| Pham Thi Ngoc Hieu  |0164 332 3463 |VLUD|
+||Le Van Phuong | 01687669491|phuongvanle007@gmail.com|
+||Tran Huu Nhan | 0973528120|huunhan179@gmail.com|
+||Nguyen Minh Hong Anh | 0944941876|ngocnga1803@gmail.com|
+||Nguyen Huu Nghia | 01226885086|huunghia010198@gmail.com|
+||Le Duc Truyen | 01632740519|leductruyenkl@gmail.com|
 ||Lam Hoang Nha| 01645175043|VLHN - K2014|
 |---| Phan Luu Anh Nhan  |01223858312 |VLUD|
 |1513007| Tran Thi Thuy An |0944158316 | https://www.instagram.com/ahn.wii/ - VLCR |
