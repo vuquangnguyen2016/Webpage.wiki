@@ -26,3 +26,4 @@
 |2|ĐÁNH GIÁ MỨC PHÔNG PHÓNG XẠ TRONG ĐẤT - RAU - PHÂN BÓN VỚI MÔ HÌNH NÔNG NGHIỆP TẠI HUYỆN HÓC MÔN SỬ DỤNG HỆ PHỔ KẾ GAMMA HPGe |Phan Thị Xuân Mai|2016|[Getlink](https://drive.google.com/open?id=1_PvZBg8jOaOl5snzoCBjdjA-LiadzxQN)|
 |3|Nghiên cứu phông phóng xạ môi trường trong mẫu đất của huyện Bình Chánh|Lê Hưng Phát|2016|[Getlink](https://drive.google.com/open?id=1sFF97pBYeOAqSnnLIi7YIWkJSmj3VveD)|
 |4|Đo mực Chất lỏng|Võ Hoàng Duy|2014|[Getlink](https://drive.google.com/open?id=1gAoQONDNc8KKPkrC7MTo_V5RnJ0og-0q)|
+|5|RAD7 Đánh giá nước giếng ở Thủ Đức|Huỳnh Nguyễn Phong Thu|2008|[Getlink](https://drive.google.com/open?id=1h78rowpbxr8gqlw_t3BniLNV676jU7Mw)|
