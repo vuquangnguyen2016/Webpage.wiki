@@ -15,6 +15,7 @@
 |12|Bai giải Các phuong phap Toán lý |Vl|VLKT|[Getlink](https://drive.google.com/open?id=1xqkobYUMqSKNE4ytHPSNFcGMjZOjFFbz)|
 |13|Tu hoc IELTS 8.5 |Kien Tran|--|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1Q1puRUdfREx4MDg)|
 |14|Use your Memory|Tony Buzan|--|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1QlRZUFp4UzNlWUE)|
+|15|TOEIC EXPLORATION - 2016|--|--|[Getlink](https://drive.google.com/open?id=1LgMgjw8cb0j1lbzsuXUDnApzGm1QB50e)|
 
 
 # LUAN VAN DH KHTN - Nganh VLHN
