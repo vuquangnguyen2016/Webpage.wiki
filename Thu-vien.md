@@ -16,7 +16,7 @@
 |13|Tu hoc IELTS 8.5 |Kien Tran|--|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1Q1puRUdfREx4MDg)|
 |14|Use your Memory|Tony Buzan|--|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1QlRZUFp4UzNlWUE)|
 |15|TOEIC EXPLORATION - 2016|--|--|[Getlink](https://drive.google.com/open?id=1LgMgjw8cb0j1lbzsuXUDnApzGm1QB50e)|
-
+|16|Python for Data Analysis|O'Reilly|--|[Getlink](https://drive.google.com/open?id=1ngnFPBx0OV11aZf_Nh1Z-ezTGorb3FZF)|
 
 # LUAN VAN DH KHTN - Nganh VLHN
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
