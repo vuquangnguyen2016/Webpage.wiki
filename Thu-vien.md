@@ -22,3 +22,5 @@
 |STT|TEN SACH|Tac gia|Nam|DOWNLOAD|
 |:--:|:--:|:--:|:--:|:--:|
 |1|TỔNG HOẠT ĐỘ BETA TRONG MẪU NƯỚC THẢI Y TẾ |Nguyen Thi Huế|2018|[Getlink](https://drive.google.com/open?id=1sFGPpMMzmtfhIZvjjWdIYI6xVOdJCz2A)|
+|2|ĐÁNH GIÁ MỨC PHÔNG PHÓNG XẠ TRONG ĐẤT - RAU - PHÂN BÓN VỚI MÔ HÌNH NÔNG NGHIỆP TẠI HUYỆN HÓC MÔN SỬ DỤNG HỆ PHỔ KẾ GAMMA HPGe |Nguyễn Thị Mai|2016|[Getlink](https://drive.google.com/open?id=1_PvZBg8jOaOl5snzoCBjdjA-LiadzxQN)|
+|3|Nghiên cứu phông phóng xạ môi trường trong mẫu đất của huyện Bình Chánh|Lê Hưng Phát|2016|[Getlink](https://drive.google.com/open?id=1sFF97pBYeOAqSnnLIi7YIWkJSmj3VveD)|
