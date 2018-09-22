@@ -21,4 +21,4 @@
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
 |STT|TEN SACH|Tac gia|Nam|DOWNLOAD|
 |:--:|:--:|:--:|:--:|:--:|
-|14|Use your Memory|Tony Buzan|--|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1QlRZUFp4UzNlWUE)|
+|1|TỔNG HOẠT ĐỘ BETA TRONG MẪU NƯỚC THẢI Y TẾ |Nguyen Thi Huế|2018|[Getlink](https://drive.google.com/open?id=1sFGPpMMzmtfhIZvjjWdIYI6xVOdJCz2A)|
