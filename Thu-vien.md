@@ -21,7 +21,7 @@
 |18|Truyen Kiều|Nguyễn Du|--|[Getlink](https://drive.google.com/open?id=1-AqoE7zg09VtnEqGK4FkJ1JIpxyuiIyh)|
 |19|Thơ Nguyễn Bính|Nguyễn Bính|--|[Getlink](https://drive.google.com/open?id=1szrag69xH5RTghO1sYOJU1ILuQbXAUIX)|
 |20|Accelerator |Piere|--|[Getlink](https://drive.google.com/open?id=1rVGoqdxJ0Y_blcnGE6qUfFoXDTrEuzq7)|
-
+|21|TU VUNG 25 NGAY |--|TOEIC|[Getlink](https://drive.google.com/open?id=1UNNbr8ZSouujmGc2RsXp-JJSiYcXKmHq)|
 
 
 # LUAN VAN DH KHTN - Nganh VLHN
@@ -40,4 +40,4 @@
 |10|PHÂN TÍCH CÁC NGUYÊN TỐ KIM LOẠI NẶNG TRONG PHÂN BÓN – ĐẤT – RAU TẠI HUYỆN HÓC MÔN, THÀNH PHỐ HỒ CHÍ MINH|Mai Thanh Mẫn|2017|[Getlink](https://drive.google.com/open?id=1Fy3lSPPTqwdT3CKgJnZlB7xS8U0JSSeX)|
 |11|PHÂN BỐ PHÓNG XẠ THEO ĐỘ SÂU TRONG ĐẤT SỬ DỤNG HỆ PHỔ KẾ GAMMA – HPGe |Nguyễn QUang Đạo|2018|[Getlink](https://drive.google.com/open?id=1a1fAB0IYQ41HlEzZBkDLE1n4nZj_ZGmd)|
 |12|NGHIÊN CỨU ẢNH HƯỞNG  CỦA LƯỢNG NƯỚC TRONG ĐẤT  VÀ KÍCH THƯỚC HẠT ĐẤT LÊN HỆ SỐ PHÁT RADON |Trân Thị Kim Yến |2018|[Getlink](https://drive.google.com/open?id=1LYh4bRaXSuPMUXXf3seEWmfmocFfKIIm)|
-
+|13|XÁC ĐỊNH HÀM LƯỢNG 210Po (210Pb) TRONG MẪU NƯỚC GIẾNG  TẠI QUẬN THỦ ĐỨC, TP.HCM|Nguyễn Anh Bằng |2018|[Getlink](https://drive.google.com/open?id=1WMD2rnZTKZEhmP8KoakCn8IBfi4loxo2)|
