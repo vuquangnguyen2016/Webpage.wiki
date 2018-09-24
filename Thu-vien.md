@@ -34,3 +34,9 @@
 |5|RAD7 Đánh giá nước giếng ở Thủ Đức|Huỳnh Nguyễn Phong Thu|2008|[Getlink](https://drive.google.com/open?id=1h78rowpbxr8gqlw_t3BniLNV676jU7Mw)|
 |6|ƯỚC LƯỢNG THÔNG LƯỢNG RADON GỬI QUA BỀ MẶT ĐẤT TẠI MỘT SỐ KHU VỰC THUỘC TỈNH NINH THUẬN|Tran Thi Lieu |2018|[Getlink](https://drive.google.com/open?id=1iP7M71akZ1BBM9oxCJYalO0rXKO-PVdJ)|
 |7|NGHIÊN CỨU XÁC ĐỊNH 222Rn TRONG MỘT SỐ MẪU ĐÁ GRANITE ỐP TƯỜNG THƯƠNG MẠI SỬ DỤNG RAD7|Nguyen Van Phap|2018|[Getlink](https://drive.google.com/open?id=1junRG7cq860assVFfkT2_V0cTVzNKrfh)|
+|8|PHÂN TÍCH CÁC ĐỒNG VỊ PHÓNG XẠ TỰ NHIÊN VÀ NHÂN TẠO TRONG CÁC MẪU THỰC VẬT|Nguyễn Thi Thuận An|2017|[Getlink](https://drive.google.com/open?id=147u51-x625je_IgwzeDaAocYoqCJbQfG)|
+|9|PHÂN TÍCH KHẢ NĂNG HẤP THỤ CÁC ĐỒNG VỊ PHÓNG XẠ TRONG RAU|Đặng Thị Hường|2017|[Getlink](https://drive.google.com/open?id=1khCGlo0RSOKWdVYiFJP8kg55tjbBaygv)|
+|10|PHÂN TÍCH CÁC NGUYÊN TỐ KIM LOẠI NẶNG TRONG PHÂN BÓN – ĐẤT – RAU TẠI HUYỆN HÓC MÔN, THÀNH PHỐ HỒ CHÍ MINH|Mai Thanh Mẫn|2017|[Getlink](https://drive.google.com/open?id=1Fy3lSPPTqwdT3CKgJnZlB7xS8U0JSSeX)|
+|11|PHÂN BỐ PHÓNG XẠ THEO ĐỘ SÂU TRONG ĐẤT SỬ DỤNG HỆ PHỔ KẾ GAMMA – HPGe |Nguyễn QUang Đạo|2018|[Getlink](https://drive.google.com/open?id=1a1fAB0IYQ41HlEzZBkDLE1n4nZj_ZGmd)|
+|12|NGHIÊN CỨU ẢNH HƯỞNG  CỦA LƯỢNG NƯỚC TRONG ĐẤT  VÀ KÍCH THƯỚC HẠT ĐẤT LÊN HỆ SỐ PHÁT RADON |Trân Thị Kim Yến |2018|[Getlink](https://drive.google.com/open?id=1LYh4bRaXSuPMUXXf3seEWmfmocFfKIIm)|
+
