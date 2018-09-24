@@ -33,5 +33,5 @@
 |4|Đo mực Chất lỏng|Võ Hoàng Duy|2014|[Getlink](https://drive.google.com/open?id=1gAoQONDNc8KKPkrC7MTo_V5RnJ0og-0q)|
 |5|RAD7 Đánh giá nước giếng ở Thủ Đức|Huỳnh Nguyễn Phong Thu|2008|[Getlink](https://drive.google.com/open?id=1h78rowpbxr8gqlw_t3BniLNV676jU7Mw)|
 |6|ƯỚC LƯỢNG THÔNG LƯỢNG RADON GỬI QUA BỀ MẶT ĐẤT TẠI MỘT SỐ KHU VỰC THUỘC TỈNH NINH THUẬN
-|Tran Thi Lieu |2018|[Getlink](https://drive.google.com/open?id=1iP7M71akZ1BBM9oxCJYalO0rXKO-PVdJ)|
-|7|NGHIÊN CỨU XÁC ĐỊNH 222Rn TRONG MỘT SỐ MẪU ĐÁ GRANITE ỐP TƯỜNG THƯƠNG MẠI SỬ DỤNG RAD7|Nguyen Van Phap|2018|[Getlink](https://drive.google.com/open?id=1junRG7cq860assVFfkT2_V0cTVzNKrfh)|
+|7|Tran Thi Lieu |2018|[Getlink](https://drive.google.com/open?id=1iP7M71akZ1BBM9oxCJYalO0rXKO-PVdJ)|
+|8|NGHIÊN CỨU XÁC ĐỊNH 222Rn TRONG MỘT SỐ MẪU ĐÁ GRANITE ỐP TƯỜNG THƯƠNG MẠI SỬ DỤNG RAD7|Nguyen Van Phap|2018|[Getlink](https://drive.google.com/open?id=1junRG7cq860assVFfkT2_V0cTVzNKrfh)|
