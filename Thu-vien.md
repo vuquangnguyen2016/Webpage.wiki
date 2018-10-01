@@ -49,8 +49,7 @@
 |:--:|:--:|:--:|:--:|
 |1|Soil radon gas in some soil types in the rainy season in Ho Chi Minh City Vietnam|Phong Thu Huynh Nguyen, Van Thang Nguyen, Ngoc Ba Vu, Van Dong Nguyen,Hao Le Cong||
 |2|Radioactivity in airborne particulate and rainwater samples and deposition to ground in Ho Chi Minh City (Vietnam)|Thang Nguyen Van-Ba Vu Ngoc-Thu Huynh Nguyen Phong- Hao Le Cong- Loan Truong Thi Hong||
-|3|Efficiency response of an aged PIPS detector used in high-resolution
-alpha-particle spectrometry|Huynh Nguyen Phong Thu , Nguyen Van Thang , Le Cong Hao||
+|3|Efficiency response of an aged PIPS detector used in high-resolution alpha-particle spectrometry|Huynh Nguyen Phong Thu , Nguyen Van Thang , Le Cong Hao||
 |4|MỘT SỐ KẾT QUẢ BAN ĐẦU CỦA VIỆC NGHIÊN CỨU KHẢ NĂNG TẨY XẠ PHÓNG XẠ BỀ MẶT TRÊN MỘT SỐ VẬT LIỆU|Huynh Nguyen Phong Thu ||
 |5|NGHIÊN CỨU TẠO MẪU ĐO ALPHA RADIUM BẰNG PHƯƠNG PHÁP MẠ ĐIỆN PHÂN KẾT TỦA|Le Cong Hao ||
 |6|PHÂN BỐ NỒNG ĐỘ PHÓNG XẠ RADON VÀ RADIUM TRONG
