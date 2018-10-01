@@ -41,3 +41,18 @@
 |11|PHÂN BỐ PHÓNG XẠ THEO ĐỘ SÂU TRONG ĐẤT SỬ DỤNG HỆ PHỔ KẾ GAMMA – HPGe |Nguyễn QUang Đạo|2018|[Getlink](https://drive.google.com/open?id=1a1fAB0IYQ41HlEzZBkDLE1n4nZj_ZGmd)|
 |12|NGHIÊN CỨU ẢNH HƯỞNG  CỦA LƯỢNG NƯỚC TRONG ĐẤT  VÀ KÍCH THƯỚC HẠT ĐẤT LÊN HỆ SỐ PHÁT RADON |Trân Thị Kim Yến |2018|[Getlink](https://drive.google.com/open?id=1LYh4bRaXSuPMUXXf3seEWmfmocFfKIIm)|
 |13|XÁC ĐỊNH HÀM LƯỢNG 210Po (210Pb) TRONG MẪU NƯỚC GIẾNG  TẠI QUẬN THỦ ĐỨC, TP.HCM|Nguyễn Anh Bằng |2018|[Getlink](https://drive.google.com/open?id=1WMD2rnZTKZEhmP8KoakCn8IBfi4loxo2)|
+
+
+# Bai bao cua bo mon
+
+|STT| TEN BAI BAO | TAC GIA | Link |
+|:--:|:--:|:--:|:--:|
+|1|Soil radon gas in some soil types in the rainy season in Ho Chi Minh City Vietnam|Phong Thu Huynh Nguyen, Van Thang Nguyen, Ngoc Ba Vu, Van Dong Nguyen,Hao Le Cong||
+|2|Radioactivity in airborne particulate and rainwater samples and deposition to ground in Ho Chi Minh City (Vietnam)|Thang Nguyen Van-Ba Vu Ngoc-Thu Huynh Nguyen Phong- Hao Le Cong- Loan Truong Thi Hong||
+|3|Efficiency response of an aged PIPS detector used in high-resolution
+alpha-particle spectrometry|Huynh Nguyen Phong Thu , Nguyen Van Thang , Le Cong Hao||
+|4|MỘT SỐ KẾT QUẢ BAN ĐẦU CỦA VIỆC NGHIÊN CỨU KHẢ NĂNG TẨY XẠ PHÓNG XẠ BỀ MẶT TRÊN MỘT SỐ VẬT LIỆU|Huynh Nguyen Phong Thu ||
+|5|NGHIÊN CỨU TẠO MẪU ĐO ALPHA RADIUM BẰNG PHƯƠNG PHÁP MẠ ĐIỆN PHÂN KẾT TỦA|Le Cong Hao ||
+|6|PHÂN BỐ NỒNG ĐỘ PHÓNG XẠ RADON VÀ RADIUM TRONG
+MỘT SỐ LOẠI ĐẤT TẠI THÀNH PHỐ HỒ CHÍ MINH|Huynh Nguyen Phong Thu ||
+|7|MỘT SỐ KẾT QUẢ BAN ĐẦU CỦA VIỆC NGHIÊN CỨU KHẢ NĂNG TẦY XẠ PHÓNG XẠ BỀ MẶT 99mTc TRÊN MỘT SỐ VẬT LIỆU|Le Tran Tuan ||
