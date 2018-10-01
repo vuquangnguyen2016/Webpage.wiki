@@ -53,4 +53,4 @@
 |4|MỘT SỐ KẾT QUẢ BAN ĐẦU CỦA VIỆC NGHIÊN CỨU KHẢ NĂNG TẨY XẠ PHÓNG XẠ BỀ MẶT TRÊN MỘT SỐ VẬT LIỆU|Huynh Nguyen Phong Thu ||
 |5|NGHIÊN CỨU TẠO MẪU ĐO ALPHA RADIUM BẰNG PHƯƠNG PHÁP MẠ ĐIỆN PHÂN KẾT TỦA|Le Cong Hao ||
 |6|PHÂN BỐ NỒNG ĐỘ PHÓNG XẠ RADON VÀ RADIUM TRONG MỘT SỐ LOẠI ĐẤT TẠI THÀNH PHỐ HỒ CHÍ MINH|Huynh Nguyen Phong Thu ||
-|7|MỘT SỐ KẾT QUẢ BAN ĐẦU CỦA VIỆC NGHIÊN CỨU KHẢ NĂNG TẦY XẠ PHÓNG XẠ BỀ MẶT 99mTc TRÊN MỘT SỐ VẬT LIỆU|Le Tran Tuan ||
+|7|MỘT SỐ KẾT QUẢ BAN ĐẦU CỦA VIỆC NGHIÊN CỨU KHẢ NĂNG TẦY XẠ PHÓNG XẠ BỀ MẶT 99mTc TRÊN MỘT SỐ VẬT LIỆU|Le Tran Tuan |[Getlink](https://github.com/vuquangnguyen2018/Document_Main/files/2432631/10.Le.Tran.Tuan.Cuong.-.M.T.S.K.T.QU.BAN.D.U.C.A.VI.C.NGHIEN.C.U.KH.NANG.T.Y.X.PHONG.X.B.M.T.99mTc.TREN.M.T.S.V.T.LI.U.pdf)|
