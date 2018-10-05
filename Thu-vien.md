@@ -31,7 +31,7 @@
 |29|Python for Data Analysis  |  Wes McKinney|O'Reilly |[Getlink](https://drive.google.com/open?id=1TnsK6IoAkPJd4l5YkL4bCYKb1YpVHNKJ)|
 |30|Numerical Methods For Scientists And Engineers_2ed_ | Hamming| |[Getlink](https://drive.google.com/open?id=1lGUPsS9eoQ6DfnbX1r2WZYiHbixq3U4R)|
 |31| Numerical Analysis (Graduate Texts in Mathematics) , ISBN 038798408| Rainer Kress, 344s|Springer - |[Getlink](https://drive.google.com/open?id=1cc0BOcmRNOU5XURgsUiDxf5IrC8bYaAn)|
-
+|32| Introduction to numerical analysis, Bulirsch , ISBN 0387978|Stoer|Springer - |[Getlink](https://drive.google.com/open?id=12zWpN2NSCU8GGG2rVVBVC_buDW-vhYK0)|
 
 
 # LUAN VAN DH KHTN - Nganh VLHN
