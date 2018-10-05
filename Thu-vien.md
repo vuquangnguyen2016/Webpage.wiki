@@ -9,7 +9,6 @@
 |7|Co hoc ly thuyet|Trinh Anh Ngoc|Toan-Tin|[Getlink](https://drive.google.com/open?id=1CGCAlfPrgi_3PC5lKz7oB7tWZd7LFsF0)|
 |8|Introduction_to_Quantum_mechanics_2nd_Ed|Griffiths-|VL|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1RGJtSm5qSFJFUEE)|
 |9|A_First_Course_in_Probability_8th_Edition|Rose|VL|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1eXIzekVtbWgwdW8)|
-|9|A_First_Course_in_Probability_8th_Edition|Rose|VL|[Getlink](https://drive.google.com/open?id=0Bz6XJs6zpII1eXIzekVtbWgwdW8)|
 |10|Bo giao trinh On TOEIC|--|--|[Getlink](https://drive.google.com/drive/folders/0ByBCPwzpb4jkdkJlT1FOdzl4Mk0) |
 |11|Sách ETS Toeic 2016 |--|--|[Getlink](https://sachtoeic.com/sach-toeic/download-sach-ets-toeic-2016-full-rc-lc-moi-nhat.html)  + [Bai Giai](https://drive.google.com/open?id=1LlDhOblNHkRUp3mQfu9bQJNuHBkbNlTE)|
 |12|Bai giải Các phuong phap Toán lý |Vl|VLKT|[Getlink](https://drive.google.com/open?id=1xqkobYUMqSKNE4ytHPSNFcGMjZOjFFbz)|
@@ -24,6 +23,11 @@
 |21|TU VUNG 25 NGAY |--|TOEIC|[Getlink](https://drive.google.com/open?id=1UNNbr8ZSouujmGc2RsXp-JJSiYcXKmHq)|
 |22|Physis of Collective Beam Instablities in High Energy Accelerators |--|Weiley|[Getlink](https://drive.google.com/open?id=1xgNY6X6ruaUuFHm0ousv_sWUwR8JZ8pc)|
 |23|Applied Charged Particle Optics |--|Springer|[Getlink](https://drive.google.com/open?id=1lWuDugMutR8d7ovPcrTpXi4M0TzxxFgN)|
+|24|Fundamentals of Beam Physis  |--|J.B. Rosenzweig|[Getlink](https://drive.google.com/open?id=1PJXd77w6ZSLHZsBBM0luhgpRH06pjffC)|
+|25|Electrostatic accelerators  | R.Hellborg|Springer|[Getlink](https://drive.google.com/open?id=1gwbmAz7OcxfLamJqlNWkmjpwptbXboFa)|
+|26|Charged Particle Beams - BeamsChargedParticle_5562 -  | Stanley Humphries, Jr.|--|[Getlink](https://drive.google.com/open?id=1Tf_u-_lt-9ll3XUdP66hZ2J6JXpHOv9V)|
+|27|Principles of charged particle accelerator   |  Stanley Humphries, Jr|--|[Getlink](https://drive.google.com/open?id=1sti24Hh17ARQPF8tkTa_shOXyYDWK248)|
+|28|Theory and design charged particle beam  |   Martin Reiser|--|[Getlink](https://drive.google.com/open?id=1bKqRcuURpGMozEu7A8799MWGAxy1A9v3)|
 
 # LUAN VAN DH KHTN - Nganh VLHN
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
