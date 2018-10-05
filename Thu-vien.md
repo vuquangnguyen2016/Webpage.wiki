@@ -28,6 +28,7 @@
 |26|Charged Particle Beams - BeamsChargedParticle_5562 -  | Stanley Humphries, Jr.|--|[Getlink](https://drive.google.com/open?id=1Tf_u-_lt-9ll3XUdP66hZ2J6JXpHOv9V)|
 |27|Principles of charged particle accelerator   |  Stanley Humphries, Jr|--|[Getlink](https://drive.google.com/open?id=1sti24Hh17ARQPF8tkTa_shOXyYDWK248)|
 |28|Theory and design charged particle beam  |   Martin Reiser|--|[Getlink](https://drive.google.com/open?id=1bKqRcuURpGMozEu7A8799MWGAxy1A9v3)|
+|29|Python for Data Analysis  |  Wes McKinney|O'Reilly |[Getlink](https://drive.google.com/open?id=1TnsK6IoAkPJd4l5YkL4bCYKb1YpVHNKJ)|
 
 # LUAN VAN DH KHTN - Nganh VLHN
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
