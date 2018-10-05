@@ -23,7 +23,7 @@
 |20|Accelerator |Piere|--|[Getlink](https://drive.google.com/open?id=1rVGoqdxJ0Y_blcnGE6qUfFoXDTrEuzq7)|
 |21|TU VUNG 25 NGAY |--|TOEIC|[Getlink](https://drive.google.com/open?id=1UNNbr8ZSouujmGc2RsXp-JJSiYcXKmHq)|
 |22|Physis of Collective Beam Instablities in High Energy Accelerators |--|Weiley|[Getlink](https://drive.google.com/open?id=1xgNY6X6ruaUuFHm0ousv_sWUwR8JZ8pc)|
-
+|23Applied Charged Particle Optics |--|Springer|[Getlink](https://drive.google.com/open?id=1lWuDugMutR8d7ovPcrTpXi4M0TzxxFgN)|
 
 # LUAN VAN DH KHTN - Nganh VLHN
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
