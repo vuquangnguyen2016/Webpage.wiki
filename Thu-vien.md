@@ -47,7 +47,8 @@
 |11|PHÂN BỐ PHÓNG XẠ THEO ĐỘ SÂU TRONG ĐẤT SỬ DỤNG HỆ PHỔ KẾ GAMMA – HPGe |Nguyễn QUang Đạo|2018|[Getlink](https://drive.google.com/open?id=1a1fAB0IYQ41HlEzZBkDLE1n4nZj_ZGmd)|
 |12|NGHIÊN CỨU ẢNH HƯỞNG  CỦA LƯỢNG NƯỚC TRONG ĐẤT  VÀ KÍCH THƯỚC HẠT ĐẤT LÊN HỆ SỐ PHÁT RADON |Trân Thị Kim Yến |2018|[Getlink](https://drive.google.com/open?id=1LYh4bRaXSuPMUXXf3seEWmfmocFfKIIm)|
 |13|XÁC ĐỊNH HÀM LƯỢNG 210Po (210Pb) TRONG MẪU NƯỚC GIẾNG  TẠI QUẬN THỦ ĐỨC, TP.HCM|Nguyễn Anh Bằng |2018|[Getlink](https://drive.google.com/open?id=1WMD2rnZTKZEhmP8KoakCn8IBfi4loxo2)|
-
+|30|Numerical Methods For Scientists And Engineers_2ed_ | Hamming| |[Getlink](https://drive.google.com/open?id=1lGUPsS9eoQ6DfnbX1r2WZYiHbixq3U4R)|
+|31| Numerical Analysis (Graduate Texts in Mathematics) , ISBN 038798408| Rainer Kress, 344s|Springer - |[Getlink](https://drive.google.com/open?id=1cc0BOcmRNOU5XURgsUiDxf5IrC8bYaAn)|
 
 # Bai bao cua bo mon
 
