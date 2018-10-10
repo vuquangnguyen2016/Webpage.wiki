@@ -31,14 +31,13 @@
 |29|Python for Data Analysis  |  Wes McKinney|O'Reilly |[Getlink](https://drive.google.com/open?id=1TnsK6IoAkPJd4l5YkL4bCYKb1YpVHNKJ)|
 |30|Numerical Methods For Scientists And Engineers_2ed_ | Hamming| |[Getlink](https://drive.google.com/open?id=1lGUPsS9eoQ6DfnbX1r2WZYiHbixq3U4R)|
 |31| Numerical Analysis (Graduate Texts in Mathematics) , ISBN 038798408| Rainer Kress, 344s|Springer - |[Getlink](https://drive.google.com/open?id=1cc0BOcmRNOU5XURgsUiDxf5IrC8bYaAn)|
-|32| Introduction to numerical analysis, Bulirsch , ISBN 0387978|Stoer|Springer - |[Getlink](https://drive.google.com/open?id=12zWpN2NSCU8GGG2rVVBVC_buDW-vhYK0)|
-|33|Programming in Matlab|Danilo Šćepanović| |[Getlink](https://drive.google.com/open?id=1kjmm0yMFK85nUFvCo-m92ScC0FVjstpR)|
-|34|Introduction to Matlab|Ross L. Spencer and MichaelWare|  |[Getlink](https://drive.google.com/open?id=1Z5n0dJdU8BqHAIkrKZoyqH9ZePbjrx3R)|
-|35|Computation Physisc | Morten Hjorth-Jensen |[Getlink](https://drive.google.com/open?id=1HsVRTEupcJQ0OXxIeUfO2KfgqtshNnjp)|
-|36|Computation Physisc | Peter Hertel|[Getlink](https://drive.google.com/open?id=1CJUj10lyDCNv8NZjOX93tObJahDZe4LW)|
-|37|Light Yield Nonuniformity in PWO Scintillators | María Marteinsdóttir|[Getlink](https://drive.google.com/open?id=10qElQa3ol53_D5sVmG2BGgFknDLdZG8P)|
-|38|PROBABILITY AND MATHEMATICAL STATISTICS | Prasanna Sahoo |[Getlink](https://drive.google.com/open?id=1gzZ3aD_QtrnMm2ydNU2Tpg_9YeJ_LOlN)|
-
+|32| Introduction to numerical analysis, Bulirsch , ISBN 0387978|Stoer|Springer |[Getlink](https://drive.google.com/open?id=12zWpN2NSCU8GGG2rVVBVC_buDW-vhYK0)|
+|33|Programming in Matlab|Danilo Šćepanović|                                    |[Getlink](https://drive.google.com/open?id=1kjmm0yMFK85nUFvCo-m92ScC0FVjstpR)|
+|34|Introduction to Matlab|Ross L. Spencer and MichaelWare|                     |[Getlink](https://drive.google.com/open?id=1Z5n0dJdU8BqHAIkrKZoyqH9ZePbjrx3R)|
+|35|Computation Physisc | Morten Hjorth-Jensen|                                 |[Getlink](https://drive.google.com/open?id=1HsVRTEupcJQ0OXxIeUfO2KfgqtshNnjp)|
+|36|Computation Physisc | Peter Hertel|                                         |[Getlink](https://drive.google.com/open?id=1CJUj10lyDCNv8NZjOX93tObJahDZe4LW)|
+|37|Light Yield Nonuniformity in PWO Scintillators | María Marteinsdóttir|      |[Getlink](https://drive.google.com/open?id=10qElQa3ol53_D5sVmG2BGgFknDLdZG8P)|
+|38|PROBABILITY AND MATHEMATICAL STATISTICS | Prasanna Sahoo |                  |[Getlink](https://drive.google.com/open?id=1gzZ3aD_QtrnMm2ydNU2Tpg_9YeJ_LOlN)|
 
 
 # LUAN VAN DH KHTN - Nganh VLHN
