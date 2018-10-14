@@ -75,3 +75,6 @@
 |8|Chemical fractionation of radium-226 in NORM contaminated soil|Jamal Al Abdullah*, Mohammad Said Al-Masri, Yusr Amin, Ibrahim Awad, Zuhair Sheaib|[Getlink](https://github.com/vuquangnguyen2018/Document_Main/files/2432693/Bai.08.-.Chemical.fractionation.of.radium-226.in.NORM.contaminated.soil.pdf)|
 |9|Use of the modified BCR three-step sequential extraction procedure|M. Pueyo, J. Mateu, A. Rigol, M. Vidal, J.F. Lo´pez-Sa´nchez*, G. Rauret |[Getlink](https://github.com/vuquangnguyen2018/Document_Main/files/2432694/Bai.10.-Use.of.the.modified.BCR.three-step.sequential.extraction.procedure.pdf)|
 
+
+## Tai lieu khoa luan
+CBHD. ThS Huynh Nguyen Phong Thu: [Getlink](https://drive.google.com/open?id=1H6Th9Avtb-rU2H_wowtvBIXriCZhz3b4)
