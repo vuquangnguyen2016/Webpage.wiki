@@ -34,11 +34,12 @@
 |32| Introduction to numerical analysis, Bulirsch , ISBN 0387978|Stoer|Springer |[Getlink](https://drive.google.com/open?id=12zWpN2NSCU8GGG2rVVBVC_buDW-vhYK0)|
 |33|Programming in Matlab|Danilo Šćepanović|                                    |[Getlink](https://drive.google.com/open?id=1kjmm0yMFK85nUFvCo-m92ScC0FVjstpR)|
 |34|Introduction to Matlab|Ross L. Spencer and MichaelWare|                     |[Getlink](https://drive.google.com/open?id=1Z5n0dJdU8BqHAIkrKZoyqH9ZePbjrx3R)|
-|35|Computation Physisc | Morten Hjorth-Jensen|                                 |[Getlink](https://drive.google.com/open?id=1HsVRTEupcJQ0OXxIeUfO2KfgqtshNnjp)|
-|36|Computation Physisc | Peter Hertel|                                         |[Getlink](https://drive.google.com/open?id=1CJUj10lyDCNv8NZjOX93tObJahDZe4LW)|
+|35|Computation Physics | Morten Hjorth-Jensen|     Phuong phap tinh                             |[Getlink](https://drive.google.com/open?id=1HsVRTEupcJQ0OXxIeUfO2KfgqtshNnjp)|
+|36|Computation Physics | Peter Hertel|      Phuong phap tinh                                   |[Getlink](https://drive.google.com/open?id=1CJUj10lyDCNv8NZjOX93tObJahDZe4LW)|
 |37|Light Yield Nonuniformity in PWO Scintillators | María Marteinsdóttir|      |[Getlink](https://drive.google.com/open?id=10qElQa3ol53_D5sVmG2BGgFknDLdZG8P)|
 |38|PROBABILITY AND MATHEMATICAL STATISTICS | Prasanna Sahoo |                  |[Getlink](https://drive.google.com/open?id=1gzZ3aD_QtrnMm2ydNU2Tpg_9YeJ_LOlN)|
-|39|Chicken soup for Souls|  |                  |[Getlink](https://drive.google.com/open?id=11IB6YRIGwH-_vn4blLRQZN6Ls1uGIAm-)|
+|39|Chicken soup for Souls|  |                |[Getlink](https://drive.google.com/open?id=11IB6YRIGwH-_vn4blLRQZN6Ls1uGIAm-)|
+|40|Scientific Computing with Partial Differential Equations.pdf|  |        PP Tinh          |[Getlink](https://drive.google.com/open?id=1q0lscwkhurw7RBOtRfER8HtIcHpkVhzD)|
 
 # LUAN VAN DH KHTN - Nganh VLHN
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
