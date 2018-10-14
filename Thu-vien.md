@@ -38,7 +38,7 @@
 |36|Computation Physisc | Peter Hertel|                                         |[Getlink](https://drive.google.com/open?id=1CJUj10lyDCNv8NZjOX93tObJahDZe4LW)|
 |37|Light Yield Nonuniformity in PWO Scintillators | María Marteinsdóttir|      |[Getlink](https://drive.google.com/open?id=10qElQa3ol53_D5sVmG2BGgFknDLdZG8P)|
 |38|PROBABILITY AND MATHEMATICAL STATISTICS | Prasanna Sahoo |                  |[Getlink](https://drive.google.com/open?id=1gzZ3aD_QtrnMm2ydNU2Tpg_9YeJ_LOlN)|
-
+|39|Chicken soup for Souls|  |                  |[Getlink](https://drive.google.com/open?id=11IB6YRIGwH-_vn4blLRQZN6Ls1uGIAm-)|
 
 # LUAN VAN DH KHTN - Nganh VLHN
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
