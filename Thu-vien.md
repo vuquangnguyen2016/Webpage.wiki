@@ -40,6 +40,25 @@
 |38|PROBABILITY AND MATHEMATICAL STATISTICS | Prasanna Sahoo |                  |[Getlink](https://drive.google.com/open?id=1gzZ3aD_QtrnMm2ydNU2Tpg_9YeJ_LOlN)|
 |39|Chicken soup for Souls|  |                |[Getlink](https://drive.google.com/open?id=11IB6YRIGwH-_vn4blLRQZN6Ls1uGIAm-)|
 |40|Scientific Computing with Partial Differential Equations.pdf|  |        PP Tinh          |[Getlink](https://drive.google.com/open?id=1q0lscwkhurw7RBOtRfER8HtIcHpkVhzD)|
+|41|Chicken Soup for Soul                                          |  Jark Canfield             |       Sach tam ly         |[Getlink](https://drive.google.com/open?id=1_KlMZtZdjMwR_XmJb3Ir_4URzrXmFC3H)|
+|42|Computational Physics-Problem Solving with Computers (Python)  |  RUBIN H. LANDAU           |      Sach toan      |[Getlink](https://drive.google.com/open?id=1Pbp1v22BCGR_hVr1Kc6M79VC2ldhzimd)|
+|43|Computation Physics                                           |   KONSTANTINOS N. ANAGNOSTOPOULOS             |      Sach toan     |[Getlink](https://drive.google.com/open?id=1xR7BElaMS46ukillC9ZiD_8ECEmXJ1Lp)|
+|44|Fundamentals of Programming Python                             |  Richard L. Halterman            |      Sach toan     |[Getlink](https://drive.google.com/open?id=1S8h5xaV_b41TtXUMxHwJfWBjDgAaPvAb)|
+|45|Numerical Methods for Physics                           |  - Alejandro L. Garcia            |      Sach toan     |[Getlink](https://drive.google.com/open?id=1y-GRQYrHDXyvzqfAUOJ8tfmnM2B1BlUc)|
+|46| Being Peace                          |  Thich Nhat Hanh -          |      Sach tam li     |[Getlink](https://drive.google.com/open?id=11o4OLUQIJav2dq9tg734uWhXmzRiOBZf)|
+|46| Think Python- How to Think Like a Computer Scientist                       |  Allen Downey         |      Sach toan     |[Getlink](https://drive.google.com/open?id=1Ulw0Ss9bH0IzMQOmXgpWuYOhZwlJkQ2S)|
+
+
+
+
+
+
+
+
+
+
+
+
 
 # LUAN VAN DH KHTN - Nganh VLHN
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
