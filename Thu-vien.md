@@ -47,6 +47,8 @@
 |45|Numerical Methods for Physics                           |  - Alejandro L. Garcia            |      Sach toan     |[Getlink](https://drive.google.com/open?id=1y-GRQYrHDXyvzqfAUOJ8tfmnM2B1BlUc)|
 |46| Being Peace                          |  Thich Nhat Hanh -          |      Sach tam li     |[Getlink](https://drive.google.com/open?id=11o4OLUQIJav2dq9tg734uWhXmzRiOBZf)|
 |46| Think Python- How to Think Like a Computer Scientist                       |  Allen Downey         |      Sach toan     |[Getlink](https://drive.google.com/open?id=1Ulw0Ss9bH0IzMQOmXgpWuYOhZwlJkQ2S)|
+|47| An toan buc xa - DH KHTN                      |  Chau Van Tao  - DH KHTN        |      SACH LY   |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCYcflcIeLA0w0ys)|
+|48| Thuc tap chuyen de 2                   | DH KHTN     |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCW7_dOi7Cb_aT4e)|
 
 
 
