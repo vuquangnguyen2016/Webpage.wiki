@@ -49,6 +49,13 @@
 |46| Think Python- How to Think Like a Computer Scientist                       |  Allen Downey         |      Sach toan     |[Getlink](https://drive.google.com/open?id=1Ulw0Ss9bH0IzMQOmXgpWuYOhZwlJkQ2S)|
 |47| An toan buc xa - DH KHTN                      |  Chau Van Tao  - DH KHTN        |      SACH LY   |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCYcflcIeLA0w0ys)|
 |48| Thuc tap chuyen de 2                   | DH KHTN     |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCW7_dOi7Cb_aT4e)|
+|48| Computational Physics and C++              | David Yevick    |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCebuVaeTmH4-agr)|
+|49| Computational Physics                |  Thijssen    |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCgaPA5PQzU8vwvp)|
+|50| Computational Physics Monte Carlo Simulations                |   Badis Ydri      |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCkCLeJsx8J1PFUE)|
+|51| Numerical Methods in Engineering with MATLAB                |    Jaan Kiusalaas    |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCpWQK1n9eL13FXG)|
+|52|Partial Differential Equations           |   Eutiquio C. Young    |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCvl29gkvRuZK5fh)|
+|53|Partial Differential Equations           |   Lecture Notes - Erich Miersemann |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCwMsgf16r1YPqUg)|
+|54|Partial Differential Equations           |   Water A. Strauss |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoC03F9hCIBPYRXEk)|
 
 
 
