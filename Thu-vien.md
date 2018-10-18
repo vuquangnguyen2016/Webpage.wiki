@@ -56,6 +56,8 @@
 |52|Partial Differential Equations           |   Eutiquio C. Young    |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCvl29gkvRuZK5fh)|
 |53|Partial Differential Equations           |   Lecture Notes - Erich Miersemann |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoCwMsgf16r1YPqUg)|
 |54|Partial Differential Equations           |   Water A. Strauss |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoC03F9hCIBPYRXEk)|
+|55|Numerical Methods for Physicts        |  Volker Hohmann |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoC-DaphwX7A8ua4c)|
+|56|Computational Physics     |   Prof. Matthias Troyer    |     Sach Vat ly     |[Getlink](https://1drv.ms/b/s!ApOiZKqX46AKoDCVWoX161EKuuLH)|
 
 
 
