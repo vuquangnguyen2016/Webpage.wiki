@@ -89,6 +89,12 @@
 |12|NGHIÊN CỨU ẢNH HƯỞNG  CỦA LƯỢNG NƯỚC TRONG ĐẤT  VÀ KÍCH THƯỚC HẠT ĐẤT LÊN HỆ SỐ PHÁT RADON |Trân Thị Kim Yến |2018|[Getlink](https://drive.google.com/open?id=1LYh4bRaXSuPMUXXf3seEWmfmocFfKIIm)|
 |13|XÁC ĐỊNH HÀM LƯỢNG 210Po (210Pb) TRONG MẪU NƯỚC GIẾNG  TẠI QUẬN THỦ ĐỨC, TP.HCM|Nguyễn Anh Bằng |2018|[Getlink](https://drive.google.com/open?id=1WMD2rnZTKZEhmP8KoakCn8IBfi4loxo2)|
 
+# LUAN VAN TIEN SI - VLHN
+|STT|TEN SACH|Tac gia|Nam|DOWNLOAD|
+|:--:|:--:|:--:|:--:|:--:|
+|1|Nghien cuu phan ra Alpha cac dong vi tu nhien |LE CONG HAO|2013|[Getlink](https://drive.google.com/open?id=1ffAu3tBzuMxk0F8PGuoaClRnYBMnG0vd)|
+
+
 
 # Bai bao cua bo mon
 
