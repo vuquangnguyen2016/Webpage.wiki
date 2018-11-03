@@ -6,7 +6,10 @@
 |3|Accelerators                 |Pierre M. Lapostolle  - Sach Vat li                        |[Get](https://drive.google.com/open?id=1gcGXSWIT6IOxc3Heoyo0tNsFnRWIAWLD)|
 |4|Thuc tap chuyen de 2         |Bo mon VLHN      - Sach Vat li                             |[Get](https://drive.google.com/open?id=1bcB_2HBLqLuco2bTjaSxq2oD_3hFx91P)|
 |5|Being Peace                  |Thich Nhat Hanh      - Sach Tam li                         |[Get](https://drive.google.com/open?id=1CcP4JrVEIYeDyN5WRkJPX25pxKrN2T2R)|
-
+|6|Introduction Electrodynamics - 4th Edition   |Griffiths      - Sach Vat li               |[Get](https://drive.google.com/open?id=1h1O2iwsjLZ-gqAiLSwHYY9lmuYWWIKPT)|
+|7|An Toan Buc xa - Lieu luong  |Chau Van Tao     - Sach Vat li                             |[Get](https://drive.google.com/open?id=1IAPo3Fxa8K0g7cQbjBrSQ2ljQIIoz5HA)|
+|8|Cac phuong phap kich hat nhan nguyen tu  |Huynh Truc Phuong     - Sach Vat li            |[Get](https://drive.google.com/open?id=1OII0BxB2pPHSXNDxN39S1U4aUJ1ES2B8)|
+|9|Vat li phong xa              |Truong Thi Hong Loan     - Sach Vat li                     |[Get](https://drive.google.com/open?id=1aQdScSjPF6z2WdncxE8DGG7SfMdG6AQ3)|
 
 
 
