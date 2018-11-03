@@ -92,7 +92,7 @@
 # LUAN VAN TIEN SI - VLHN
 |STT|TEN SACH|Tac gia|Nam|DOWNLOAD|
 |:--:|:--:|:--:|:--:|:--:|
-|1|Nghien cuu phan ra Alpha cac dong vi tu nhien |LE CONG HAO|2013|[Getlink](https://drive.google.com/open?id=1ffAu3tBzuMxk0F8PGuoaClRnYBMnG0vd)|
+|1|Nghien cuu phan ra Alpha cac dong vi tu nhien |LE CONG HAO|2013|[Getlink](https://drive.google.com/open?id=1aNber1eAb9EOV3nMoo44KWM4iG3yzzJo)|
 
 
 
