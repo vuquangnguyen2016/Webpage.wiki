@@ -41,7 +41,7 @@
 # Luan Van Thac si - VLHN 
 |STT|TEN SACH|Tac gia|Nam|DOWNLOAD|
 |:--:|:--:|:--:|:--:|:--:|
-|1|NXac dinh mat do chat long bang phuong phap gamma tan xa va truyen qua |Vo Thach Trung Kien|2016|[Getlink](https://drive.google.com/open?id=14hjs3ll5Nl1Z-L63Sax2xjDQPUprvnzu)|
+|1|Xac dinh mat do chat long bang phuong phap gamma tan xa va truyen qua |Vo Thach Trung Kien|2016|[Getlink](https://drive.google.com/open?id=14hjs3ll5Nl1Z-L63Sax2xjDQPUprvnzu)|
 
 # LUAN VAN TIEN SI - VLHN
 |STT|TEN SACH|Tac gia|Nam|DOWNLOAD|
