@@ -10,6 +10,7 @@
 |7|An Toan Buc xa - Lieu luong  |Chau Van Tao     - Sach Vat li                             |[Get](https://drive.google.com/open?id=1IAPo3Fxa8K0g7cQbjBrSQ2ljQIIoz5HA)|
 |8|Cac phuong phap kich hat nhan nguyen tu  |Huynh Truc Phuong     - Sach Vat li            |[Get](https://drive.google.com/open?id=1OII0BxB2pPHSXNDxN39S1U4aUJ1ES2B8)|
 |9|Vat li phong xa              |Truong Thi Hong Loan     - Sach Vat li                     |[Get](https://drive.google.com/open?id=1aQdScSjPF6z2WdncxE8DGG7SfMdG6AQ3)|
+|10|Thuc tap chuyen de 1 - 2018          |Bo Mon VLHN    - Sach Vat li                     |[Get](https://drive.google.com/open?id=181KP_nt7yu2Ijf20uE6LA5IvzTEWoC2c)|
 
 
 
