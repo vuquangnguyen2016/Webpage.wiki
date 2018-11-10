@@ -1,4 +1,6 @@
 # Thu Vien Tong hop
+
+<!-- https://github.com/vuquangnguyen2016/Webpage/wiki/Thu-vien -->
 |STT|TEN SACH|Tac gia|DOWNLOAD|
 |:--:|:--:|:--:|:--:|
 |1|Great Writing                |Keith S Folse  - Sach Tieng Anh                            |[Get](https://drive.google.com/open?id=1oj6sEAO6FFoKid7vBXhf1xTTFDpaVoMI)|
@@ -10,7 +12,15 @@
 |7|An Toan Buc xa - Lieu luong  |Chau Van Tao     - Sach Vat li                             |[Get](https://drive.google.com/open?id=1IAPo3Fxa8K0g7cQbjBrSQ2ljQIIoz5HA)|
 |8|Cac phuong phap kich hat nhan nguyen tu  |Huynh Truc Phuong     - Sach Vat li            |[Get](https://drive.google.com/open?id=1OII0BxB2pPHSXNDxN39S1U4aUJ1ES2B8)|
 |9|Vat li phong xa              |Truong Thi Hong Loan     - Sach Vat li                     |[Get](https://drive.google.com/open?id=1aQdScSjPF6z2WdncxE8DGG7SfMdG6AQ3)|
-|10|Thuc tap chuyen de 1 - 2018          |Bo Mon VLHN    - Sach Vat li                     |[Get](https://drive.google.com/open?id=181KP_nt7yu2Ijf20uE6LA5IvzTEWoC2c)|
+|10|Thuc tap chuyen de 1 - 2018          |Bo Mon VLHN    - Sach Vat li                      |[Get](https://drive.google.com/open?id=181KP_nt7yu2Ijf20uE6LA5IvzTEWoC2c)|
+|11|How Successful People Think          |John C. Maxwell    - Sach Tam li                  |[Get](https://drive.google.com/open?id=192u58V6ScFjtla7_BxSnm8EiD2B0zYwg)|
+|11|How to Talk to Anyone - 92 Little Tricks for Big Success in Relationships          |Leil Lowndes    - Sach Tam li                           |[Get](https://drive.google.com/open?id=1c_45BUvPlC_4tFVsMXpM13buBtRji7OF)|
+|11|Never Eat Alone: And Other Secrets to Success, One Relationship at a Time          |Keith Ferrazzi    - Sach Tam li                         |[Get](https://drive.google.com/open?id=1tN3WqRT3uZ3FuoqA0cCZFy5SUSIvstY5)|
+|11|Lonely Planet - Celebrate Autumn            |Lonely Planet    - Sach Du lich                                                                |[Get](https://drive.google.com/open?id=1Bwjol0_bX3LFtYm48lfEfs1hQcqjIc9U)|
+|11|Rich Dad's Conspiracy of The rich           |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1WeavjloOnRaIaDJo_QSoAAwAuOY8HMi6)|
+|11|Rich Dad and Poor Dad                       |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1pzAYYyGlI_GXvh8oRO9pnvnjvU52dsTV)|
+|11|Think and Grow Rich                         |Napoleon Hill - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=13qlyPONNRW7fpWQ3dX1IoGM8eA8KTLQA)|
+|11|The 80/20 Principle The Secret of Achieving More with Less                        |Richard Koch - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=1d2y0fX71bxwlsdo4ELGCjR7mhtZ16ULY)|
 
 
 
