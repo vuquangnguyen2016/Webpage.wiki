@@ -15,12 +15,16 @@
 |10|Thuc tap chuyen de 1 - 2018          |Bo Mon VLHN    - Sach Vat li                      |[Get](https://drive.google.com/open?id=181KP_nt7yu2Ijf20uE6LA5IvzTEWoC2c)|
 |11|How Successful People Think          |John C. Maxwell    - Sach Tam li                  |[Get](https://drive.google.com/open?id=192u58V6ScFjtla7_BxSnm8EiD2B0zYwg)|
 |11|How to Talk to Anyone - 92 Little Tricks for Big Success in Relationships          |Leil Lowndes    - Sach Tam li                           |[Get](https://drive.google.com/open?id=1c_45BUvPlC_4tFVsMXpM13buBtRji7OF)|
-|11|Never Eat Alone: And Other Secrets to Success, One Relationship at a Time          |Keith Ferrazzi    - Sach Tam li                         |[Get](https://drive.google.com/open?id=1tN3WqRT3uZ3FuoqA0cCZFy5SUSIvstY5)|
-|11|Lonely Planet - Celebrate Autumn            |Lonely Planet    - Sach Du lich                                                                |[Get](https://drive.google.com/open?id=1Bwjol0_bX3LFtYm48lfEfs1hQcqjIc9U)|
-|11|Rich Dad's Conspiracy of The rich           |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1WeavjloOnRaIaDJo_QSoAAwAuOY8HMi6)|
-|11|Rich Dad and Poor Dad                       |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1pzAYYyGlI_GXvh8oRO9pnvnjvU52dsTV)|
-|11|Think and Grow Rich                         |Napoleon Hill - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=13qlyPONNRW7fpWQ3dX1IoGM8eA8KTLQA)|
-|11|The 80/20 Principle The Secret of Achieving More with Less                        |Richard Koch - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=1d2y0fX71bxwlsdo4ELGCjR7mhtZ16ULY)|
+|12|Never Eat Alone: And Other Secrets to Success, One Relationship at a Time          |Keith Ferrazzi    - Sach Tam li                         |[Get](https://drive.google.com/open?id=1tN3WqRT3uZ3FuoqA0cCZFy5SUSIvstY5)|
+|13|Lonely Planet - Celebrate Autumn            |Lonely Planet    - Sach Du lich                                                                |[Get](https://drive.google.com/open?id=1Bwjol0_bX3LFtYm48lfEfs1hQcqjIc9U)|
+|14|Rich Dad's Conspiracy of The rich           |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1WeavjloOnRaIaDJo_QSoAAwAuOY8HMi6)|
+|15|Rich Dad and Poor Dad                       |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1pzAYYyGlI_GXvh8oRO9pnvnjvU52dsTV)|
+|16|Think and Grow Rich                         |Napoleon Hill - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=13qlyPONNRW7fpWQ3dX1IoGM8eA8KTLQA)|
+|17|The 80/20 Principle The Secret of Achieving More with Less                        |Richard Koch - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=1d2y0fX71bxwlsdo4ELGCjR7mhtZ16ULY)|
+|18|Good Morning, Holy Spirit                       |Benny Hinn - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=1sqjj3Cxbnzy6g-mv3gTMzwqHwuZWT1Mz)|
+|19|Lonely Planet China (Travel Guide)              |Lonely Planet - Sach Du lich                                                        |[Get](https://drive.google.com/open?id=1Zi-G5azSPAOUB_6jUi-kQ6hnKFw-mJVR)|
+|20|Lonely Planet Vietnam (Travel Guide)              |Lonely Planet - Sach Du lich                                                       |[Get](https://drive.google.com/open?id=1pk2vMO9jx_yMcURd31hRyRqqkZff9pAE)|
+|21|Lonely Planet Viet Nam (Ha Noi - HCMC)          |Lonely Planet - Sach Du lich                                                        |[Get](https://drive.google.com/open?id=1NQrrzth5e-3wYb_1G2QzpybJrxOl7GZ7)|
 
 
 
