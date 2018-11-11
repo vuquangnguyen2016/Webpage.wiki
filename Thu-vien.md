@@ -27,7 +27,7 @@
 |19|Lonely Planet China (Travel Guide)              |Lonely Planet - Sach Du lich                                                         |[Get](https://drive.google.com/open?id=1Zi-G5azSPAOUB_6jUi-kQ6hnKFw-mJVR)|
 |20|Lonely Planet Vietnam (Travel Guide)              |Lonely Planet - Sach Du lich                                                       |[Get](https://drive.google.com/open?id=1pk2vMO9jx_yMcURd31hRyRqqkZff9pAE)|
 |21|Lonely Planet Viet Nam (Ha Noi - HCMC)          |Lonely Planet - Sach Du lich                                                         |[Get](https://drive.google.com/open?id=1NQrrzth5e-3wYb_1G2QzpybJrxOl7GZ7)|
-|22|Phrasal Verbs in use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                                    |[Get](https://drive.google.com/open?id=1NGUqvb7hUFS2TO1AmiZkkyrkkMDK5a-N)|
+|22|Phrasal Verbs in use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                                    |[Get](https://drive.google.com/open?id=1d-o41HzRgiX63wMtCz-dOZ4rjLF0UAQ9)|
 |21|Advanced English Phrasal Verbs in Use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                   |[Get](https://drive.google.com/open?id=15s1Cbwr4cMpYNUB3aexXJJO8IPMJPFGm)|
 |23|Lessons for IELTS Advanced Writing Student Book               |  Sach Tieng anh                                                       |[Get](https://drive.google.com/open?id=16m8icAV7jxWdI3pd7_Z74yDUDqRviQ1h)|
 |24|Lessons for IELTS -  Writing Student Book                     |  Sach Tieng anh                                                       |[Get](https://drive.google.com/open?id=1WNYnL3qjtDms6oc7pokWo8IaoWi-eJmE)|
@@ -38,6 +38,16 @@
 |29|Tu Tuong Dao Duc Phong Cach Ho Chi Minh                   | (Nxb.CTQG-2010)   - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=17ItXm20kYiKtGN_0aZ7Af_MtgXo_Wjhz)|
 |30|Ho Chi Minh toan tap                                      | (Nxb.CTQG-2010)   - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=1Vg_2g3ZevOI2vvBDBxkiKWzGusl3brU_)|
 |31|Tu Nhan dan ma ra                                         | Vo Nguyen Giap    - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=173UI-JHP708Olf2Pe6hBHf33IR4rz6OW)|
+|32|Oxford Guide To English Gammar                            | John Eastwood     - Sach Tieng Anh                         |[Get](https://drive.google.com/open?id=1C8seLp2ET0r1rSrG9Ia8tiPzdKLpGiK2)|
+|33|Longman Essay Activator                            |Longman   - Sach Tieng Anh                         |[Get](https://drive.google.com/open?id=19dqhQd-fVzrCgI-PkMcjzMfDmoEYF46Q)|
+|34|Academic Writing - from Paragraph to essay          |Dorothy E Zemach - Lisa A Rumisek    - Sach Tieng Anh                         |[Get](https://drive.google.com/open?id=1zcA0r9TVWHM1Lx-i9aWYnU9ovpObqvfW)|
+|35|Oxford Learner's Pocket Word Skills Wordlist          |Oxford  - Sach Tieng Anh                         |[Get](https://drive.google.com/open?id=1riY0zquqDa_0QsU799OiSXPnMpYdvfJ9)|
+|36|College Essay Writing Skills with Readings         |John Langan    - Sach Tieng Anh                         |[Get](https://drive.google.com/open?id=1-CSOnttnNEWTHvPGPlTDgE6dbYKGXBqm)|
+|37|Phrasal Verbs and Idoms - Upper-Intermediate      |Graham Workman   - Sach Tieng Anh                        |[Get](https://drive.google.com/open?id=1wXbrxtB9AtOG0wgSFWvnzPeJUy0hCZeI)|
+|38|Thanh Ngu Viet Anh      |  Sach Tieng Anh                        |[Get](https://drive.google.com/open?id=19rSSGNzzkprJ7uegqxRb83OQGU9doZ--)|
+|39|Ngu Phap tieng anh      |  Sach Tieng Anh                        |[Get](https://drive.google.com/open?id=19i0x9OUCQW0wFpU_lEet6kUygjff9IkV)|
+|40|Hanh Phuc mong va thuc     |  Thich Nhat Hanh - Sach Tam li                        |[Get](https://drive.google.com/open?id=1Eu27AleldOxkH6bKbsvuuYVvHULOzXur)|
+|41|The Power of Positive Thinking    | Norman Vincent Peale   - Sach Tam li                        |[Get](https://drive.google.com/open?id=1ezpdAHr1XdZgaOtGbM6zXw1iT1mBUWIl)|
 <!-- |21|Phrasal Verbs in use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                                                       |[Get]()| -->
  
 
