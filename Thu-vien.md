@@ -16,18 +16,28 @@
 |9|Vat li phong xa              |Truong Thi Hong Loan     - Sach Vat li                     |[Get](https://drive.google.com/open?id=1aQdScSjPF6z2WdncxE8DGG7SfMdG6AQ3)|
 |10|Thuc tap chuyen de 1 - 2018          |Bo Mon VLHN    - Sach Vat li                      |[Get](https://drive.google.com/open?id=181KP_nt7yu2Ijf20uE6LA5IvzTEWoC2c)|
 |11|How Successful People Think          |John C. Maxwell    - Sach Tam li                  |[Get](https://drive.google.com/open?id=192u58V6ScFjtla7_BxSnm8EiD2B0zYwg)|
-|11|How to Talk to Anyone - 92 Little Tricks for Big Success in Relationships          |Leil Lowndes    - Sach Tam li                           |[Get](https://drive.google.com/open?id=1c_45BUvPlC_4tFVsMXpM13buBtRji7OF)|
-|12|Never Eat Alone: And Other Secrets to Success, One Relationship at a Time          |Keith Ferrazzi    - Sach Tam li                         |[Get](https://drive.google.com/open?id=1tN3WqRT3uZ3FuoqA0cCZFy5SUSIvstY5)|
-|13|Lonely Planet - Celebrate Autumn            |Lonely Planet    - Sach Du lich                                                                |[Get](https://drive.google.com/open?id=1Bwjol0_bX3LFtYm48lfEfs1hQcqjIc9U)|
-|14|Rich Dad's Conspiracy of The rich           |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1WeavjloOnRaIaDJo_QSoAAwAuOY8HMi6)|
-|15|Rich Dad and Poor Dad                       |Robert T. Kiyosaki - Sach Tam li                                                               |[Get](https://drive.google.com/open?id=1pzAYYyGlI_GXvh8oRO9pnvnjvU52dsTV)|
-|16|Think and Grow Rich                         |Napoleon Hill - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=13qlyPONNRW7fpWQ3dX1IoGM8eA8KTLQA)|
-|17|The 80/20 Principle The Secret of Achieving More with Less                        |Richard Koch - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=1d2y0fX71bxwlsdo4ELGCjR7mhtZ16ULY)|
-|18|Good Morning, Holy Spirit                       |Benny Hinn - Sach Tam li                                                                    |[Get](https://drive.google.com/open?id=1sqjj3Cxbnzy6g-mv3gTMzwqHwuZWT1Mz)|
-|19|Lonely Planet China (Travel Guide)              |Lonely Planet - Sach Du lich                                                        |[Get](https://drive.google.com/open?id=1Zi-G5azSPAOUB_6jUi-kQ6hnKFw-mJVR)|
+|11|How to Talk to Anyone - 92 Little Tricks for Big Success in Relationships          |Leil Lowndes    - Sach Tam li                   |[Get](https://drive.google.com/open?id=1c_45BUvPlC_4tFVsMXpM13buBtRji7OF)|
+|12|Never Eat Alone: And Other Secrets to Success, One Relationship at a Time          |Keith Ferrazzi    - Sach Tam li                 |[Get](https://drive.google.com/open?id=1tN3WqRT3uZ3FuoqA0cCZFy5SUSIvstY5)|
+|13|Lonely Planet - Celebrate Autumn            |Lonely Planet    - Sach Du lich                                                        |[Get](https://drive.google.com/open?id=1Bwjol0_bX3LFtYm48lfEfs1hQcqjIc9U)|
+|14|Rich Dad's Conspiracy of The rich           |Robert T. Kiyosaki - Sach Tam li                                                       |[Get](https://drive.google.com/open?id=1WeavjloOnRaIaDJo_QSoAAwAuOY8HMi6)|
+|15|Rich Dad and Poor Dad                       |Robert T. Kiyosaki - Sach Tam li                                                        |[Get](https://drive.google.com/open?id=1pzAYYyGlI_GXvh8oRO9pnvnjvU52dsTV)|
+|16|Think and Grow Rich                         |Napoleon Hill - Sach Tam li                                                             |[Get](https://drive.google.com/open?id=13qlyPONNRW7fpWQ3dX1IoGM8eA8KTLQA)|
+|17|The 80/20 Principle The Secret of Achieving More with Less                        |Richard Koch - Sach Tam li                         |[Get](https://drive.google.com/open?id=1d2y0fX71bxwlsdo4ELGCjR7mhtZ16ULY)|
+|18|Good Morning, Holy Spirit                       |Benny Hinn - Sach Tam li                                                             |[Get](https://drive.google.com/open?id=1sqjj3Cxbnzy6g-mv3gTMzwqHwuZWT1Mz)|
+|19|Lonely Planet China (Travel Guide)              |Lonely Planet - Sach Du lich                                                         |[Get](https://drive.google.com/open?id=1Zi-G5azSPAOUB_6jUi-kQ6hnKFw-mJVR)|
 |20|Lonely Planet Vietnam (Travel Guide)              |Lonely Planet - Sach Du lich                                                       |[Get](https://drive.google.com/open?id=1pk2vMO9jx_yMcURd31hRyRqqkZff9pAE)|
-|21|Lonely Planet Viet Nam (Ha Noi - HCMC)          |Lonely Planet - Sach Du lich                                                        |[Get](https://drive.google.com/open?id=1NQrrzth5e-3wYb_1G2QzpybJrxOl7GZ7)|
-|22|Phrasal Verbs in use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                                                       |[Get](https://drive.google.com/open?id=1NGUqvb7hUFS2TO1AmiZkkyrkkMDK5a-N)|
+|21|Lonely Planet Viet Nam (Ha Noi - HCMC)          |Lonely Planet - Sach Du lich                                                         |[Get](https://drive.google.com/open?id=1NQrrzth5e-3wYb_1G2QzpybJrxOl7GZ7)|
+|22|Phrasal Verbs in use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                                    |[Get](https://drive.google.com/open?id=1NGUqvb7hUFS2TO1AmiZkkyrkkMDK5a-N)|
+|21|Advanced English Phrasal Verbs in Use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                   |[Get](https://drive.google.com/open?id=15s1Cbwr4cMpYNUB3aexXJJO8IPMJPFGm)|
+|23|Lessons for IELTS Advanced Writing Student Book               |  Sach Tieng anh                                                       |[Get](https://drive.google.com/open?id=16m8icAV7jxWdI3pd7_Z74yDUDqRviQ1h)|
+|24|Lessons for IELTS -  Writing Student Book                     |  Sach Tieng anh                                                       |[Get](https://drive.google.com/open?id=1WNYnL3qjtDms6oc7pokWo8IaoWi-eJmE)|
+|25|Longman - Advanced Learners' Grammar                          | Mark Foley and Diane Hall - Sach Tieng anh                            |[Get](https://drive.google.com/open?id=1pGtG89lGomPkPy5Bs3UhioA_qq1YjJ2V)|
+|26|Con Duong Theo Bac                        |  Hoang Quoc Viet  - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=1AXbo9tBvl053gT4gr0CBMc1mSLplpEOB)|
+|27|Phong trao Dong Khoi - 50 nam nhin lai                      | (Nxb.CTQG-2010)   - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=1qVRtgOi395C9_cC4e6j52XZuqTJx7LZ4)|
+|28|Tieu su Nguyen Van Cu                                       | (Nxb.CTQG-2010)   - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=1ZscVKoYaqfTFKHSoQr4OOHdyQttKKrLv)|
+|29|Tu Tuong Dao Duc Phong Cach Ho Chi Minh                   | (Nxb.CTQG-2010)   - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=17ItXm20kYiKtGN_0aZ7Af_MtgXo_Wjhz)|
+|30|Ho Chi Minh toan tap                                      | (Nxb.CTQG-2010)   - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=1Vg_2g3ZevOI2vvBDBxkiKWzGusl3brU_)|
+|31|Tu Nhan dan ma ra                                         | Vo Nguyen Giap    - Sach Chinh tri                          |[Get](https://drive.google.com/open?id=173UI-JHP708Olf2Pe6hBHf33IR4rz6OW)|
 <!-- |21|Phrasal Verbs in use - 1st and Keys          |Michael McCarthy and Felicity ODell - Sach Tieng anh                                                       |[Get]()| -->
  
 
