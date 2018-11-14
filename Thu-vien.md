@@ -99,8 +99,6 @@
 |  7  |       MỘT SỐ KẾT QUẢ BAN ĐẦU CỦA VIỆC NGHIÊN CỨU KHẢ NĂNG TẦY XẠ PHÓNG XẠ BỀ MẶT 99mTc TRÊN MỘT SỐ VẬT LIỆU        |                                     Le Tran Tuan                                      | [Getlink](https://drive.google.com/open?id=1lDoKIzwPClB_3i_W7WJcch14TdhEiV2D) |
 |  8  |                           Chemical fractionation of radium-226 in NORM contaminated soil                           |  Jamal Al Abdullah\*, Mohammad Said Al-Masri, Yusr Amin, Ibrahim Awad, Zuhair Sheaib  | [Getlink](https://drive.google.com/open?id=18_cCT5ilpNx-yBu1k3A1D5tfydSTbwrF) |
 |  9  |                         Use of the modified BCR three-step sequential extraction procedure                         |       M. Pueyo, J. Mateu, A. Rigol, M. Vidal, J.F. Lo´pez-Sa´nchez\*, G. Rauret       | [Getlink](https://drive.google.com/open?id=1EqB6Uw2y3XvkgLFcfn9LBQCGYr8xRoos) |
-| 10  |   Radon and radium concentrations in drinkable water supplies of the Thu Duc region in Ho Chi Minh City, Vietnam   |                       Van Thang Nguyen, Nguyen Huynh Phong Thu                        | [Getlink](https://drive.google.com/open?id=12sdRiaeRr1j-ZtXweRYSF7VqEI1isXky) |
-| 11  |         Gross alpha and beta radioactivity in food crops and surface soil from Ho Chi Minh City, Vietnam.          |                       Van Thang Nguyen, Nguyen Huynh Phong Thu                        | [Getlink](https://drive.google.com/open?id=1iddqlOKbZzaupRpqI3U2rXSQpgW8IIUu) |
 
 # Tieu luan - Research Gate
 
