@@ -54,6 +54,12 @@
 | 44  |                           Grimms's Fairy Tales                            |         The Brothers Grimm- Sach Truyen Ngan         | [Get](https://drive.google.com/open?id=1hRrBXcrHJBuOHX6sxcBULyyOhl1d4Od7) |
 | 45  |                             A Christmas Carol                             |          Charles Dickens - Sach Truyen Ngan          | [Get](https://drive.google.com/open?id=1IO0GKFavpgm6DHqDRLVEjCFveuRpFRW8) |
 
+# Bieu mau - Bang bieu
+
+| STT |                   ID                   |                                 Get link                                  |
+| :-: | :------------------------------------: | :-----------------------------------------------------------------------: |
+|  1  | Hinh thuc trinh bay Luan van - DH KHTN | [Get](https://drive.google.com/open?id=1y6qC3BxeeTHhop5O8wYzATpcLiE15vER) |
+
 # LUAN VAN DH KHTN - Nganh VLHN
 
 <!-- Luan van DH KHTN - nganh VLHN - KTHN -->
